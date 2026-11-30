@@ -1,6 +1,6 @@
 {
   "source": "500.com_local",
-  "scrape_time": "2026-11-30T14:00:28.466338",
+  "scrape_time": "2026-11-30T14:30:25.710367",
   "matches": {
     "1414274": {
       "match_name": "卡利亚里 vs AC米兰",
@@ -35,7 +35,7 @@
           ],
           "kelly": [
             0.91,
-            0.94,
+            0.95,
             0.95
           ],
           "payout": 0.9399,
@@ -53,7 +53,7 @@
           ],
           "kelly": [
             0.96,
-            0.94,
+            0.95,
             0.94
           ],
           "payout": 0.9444,
@@ -97,101 +97,6 @@
         }
       }
     },
-    "1414329": {
-      "match_name": "莱切 vs 亚特兰大",
-      "fixture_id": "1414329",
-      "league": "意甲",
-      "jingcai_id": "周一001",
-      "match_time": "12-01 01:30",
-      "companies": {
-        "william_hill": {
-          "latest_odds": [
-            3.8,
-            3.75,
-            1.8
-          ],
-          "kelly": [
-            0.91,
-            0.93,
-            0.93
-          ],
-          "payout": 0.9213,
-          "initial_odds": [
-            3.3,
-            3.5,
-            2.0
-          ]
-        },
-        "libo": {
-          "latest_odds": [
-            3.8,
-            3.8,
-            1.83
-          ],
-          "kelly": [
-            0.91,
-            0.94,
-            0.94
-          ],
-          "payout": 0.9322,
-          "initial_odds": [
-            3.5,
-            3.75,
-            1.95
-          ]
-        },
-        "bet365": {
-          "latest_odds": [
-            4.33,
-            3.7,
-            1.8
-          ],
-          "kelly": [
-            1.03,
-            0.92,
-            0.93
-          ],
-          "payout": 0.9463,
-          "initial_odds": [
-            4.33,
-            3.75,
-            1.73
-          ]
-        },
-        "weide": {
-          "latest_odds": [
-            3.9,
-            3.8,
-            1.8
-          ],
-          "kelly": [
-            0.93,
-            0.94,
-            0.93
-          ],
-          "payout": 0.9301,
-          "initial_odds": [
-            3.7,
-            3.8,
-            1.85
-          ]
-        }
-      },
-      "macau_yapan": {
-        "live": {
-          "home_water": 1.05,
-          "handicap": -0.5,
-          "handicap_raw": "受半球",
-          "away_water": 0.79
-        },
-        "initial": {
-          "home_water": 0.91,
-          "handicap": -0.5,
-          "handicap_raw": "受半球",
-          "away_water": 0.93
-        }
-      }
-    },
     "1364387": {
       "match_name": "利勒斯特 vs 汉坎",
       "fixture_id": "1364387",
@@ -206,9 +111,9 @@
             4.4
           ],
           "kelly": [
-            0.92,
-            0.94,
-            0.91
+            0.93,
+            0.93,
+            0.9
           ],
           "payout": 0.9232,
           "initial_odds": [
@@ -243,8 +148,8 @@
           ],
           "kelly": [
             0.94,
-            0.94,
-            0.93
+            0.93,
+            0.92
           ],
           "payout": 0.9342,
           "initial_odds": [
@@ -262,7 +167,7 @@
           "kelly": [
             0.9,
             0.86,
-            0.95
+            0.94
           ],
           "payout": 0.8988,
           "initial_odds": [
@@ -274,16 +179,206 @@
       },
       "macau_yapan": {
         "live": {
-          "home_water": 1.0,
+          "home_water": 0.97,
           "handicap": 1.0,
           "handicap_raw": "一球升",
-          "away_water": 0.78
+          "away_water": 0.81
         },
         "initial": {
           "home_water": 0.81,
           "handicap": 0.75,
           "handicap_raw": "半球/一球",
           "away_water": 0.97
+        }
+      }
+    },
+    "1414329": {
+      "match_name": "莱切 vs 亚特兰大",
+      "fixture_id": "1414329",
+      "league": "意甲",
+      "jingcai_id": "周一001",
+      "match_time": "12-01 01:30",
+      "companies": {
+        "william_hill": {
+          "latest_odds": [
+            3.8,
+            3.75,
+            1.8
+          ],
+          "kelly": [
+            0.91,
+            0.93,
+            0.92
+          ],
+          "payout": 0.9213,
+          "initial_odds": [
+            3.3,
+            3.5,
+            2.0
+          ]
+        },
+        "libo": {
+          "latest_odds": [
+            3.8,
+            3.8,
+            1.83
+          ],
+          "kelly": [
+            0.91,
+            0.94,
+            0.94
+          ],
+          "payout": 0.9322,
+          "initial_odds": [
+            3.5,
+            3.75,
+            1.95
+          ]
+        },
+        "bet365": {
+          "latest_odds": [
+            4.2,
+            3.75,
+            1.8
+          ],
+          "kelly": [
+            1.01,
+            0.93,
+            0.92
+          ],
+          "payout": 0.9431,
+          "initial_odds": [
+            4.33,
+            3.75,
+            1.73
+          ]
+        },
+        "weide": {
+          "latest_odds": [
+            3.75,
+            3.8,
+            1.83
+          ],
+          "kelly": [
+            0.9,
+            0.94,
+            0.94
+          ],
+          "payout": 0.9291,
+          "initial_odds": [
+            3.7,
+            3.8,
+            1.85
+          ]
+        }
+      },
+      "macau_yapan": {
+        "live": {
+          "home_water": 1.05,
+          "handicap": -0.5,
+          "handicap_raw": "受半球",
+          "away_water": 0.79
+        },
+        "initial": {
+          "home_water": 0.91,
+          "handicap": -0.5,
+          "handicap_raw": "受半球",
+          "away_water": 0.93
+        }
+      }
+    },
+    "1438204": {
+      "match_name": "卡萨皮亚 vs 布拉加",
+      "fixture_id": "1438204",
+      "league": "葡超",
+      "jingcai_id": "周一005",
+      "match_time": "12-01 04:15",
+      "companies": {
+        "william_hill": {
+          "latest_odds": [
+            6.5,
+            4.0,
+            1.44
+          ],
+          "kelly": [
+            0.9,
+            0.89,
+            0.92
+          ],
+          "payout": 0.9105,
+          "initial_odds": [
+            6.5,
+            4.0,
+            1.44
+          ]
+        },
+        "libo": {
+          "latest_odds": [
+            6.5,
+            4.2,
+            1.48
+          ],
+          "kelly": [
+            0.9,
+            0.93,
+            0.95
+          ],
+          "payout": 0.9367,
+          "initial_odds": [
+            7.0,
+            4.4,
+            1.44
+          ]
+        },
+        "bet365": {
+          "latest_odds": [
+            7.0,
+            4.0,
+            1.45
+          ],
+          "kelly": [
+            0.96,
+            0.89,
+            0.93
+          ],
+          "payout": 0.9238,
+          "initial_odds": [
+            7.0,
+            4.33,
+            1.42
+          ]
+        },
+        "weide": {
+          "latest_odds": [
+            6.5,
+            4.0,
+            1.45
+          ],
+          "kelly": [
+            0.9,
+            0.89,
+            0.93
+          ],
+          "payout": 0.9145,
+          "initial_odds": [
+            7.0,
+            4.1,
+            1.4
+          ]
+        }
+      },
+      "macau_yapan": {
+        "live": {
+          "home_water": 0.98,
+          "handicap": -1.0,
+          "handicap_raw": "受一球",
+          "away_water": 0.8
+        },
+        "initial": {
+          "home_water": 1.04,
+          "handicap": -1.0,
+          "handicap_raw": "受一球",
+          "away_water": 0.74
         }
       }
     },
@@ -350,16 +445,16 @@
         },
         "weide": {
           "latest_odds": [
-            1.9,
-            3.13,
+            1.87,
+            3.2,
             4.1
           ],
           "kelly": [
-            0.92,
-            0.92,
+            0.9,
+            0.94,
             0.92
           ],
-          "payout": 0.9177,
+          "payout": 0.9165,
           "initial_odds": [
             2.1,
             3.0,
@@ -477,98 +572,98 @@
         }
       }
     },
-    "1438204": {
-      "match_name": "卡萨皮亚 vs 布拉加",
-      "fixture_id": "1438204",
-      "league": "葡超",
-      "jingcai_id": "周一005",
-      "match_time": "12-01 04:15",
+    "1422979": {
+      "match_name": "凯尔采科罗纳 vs 克拉科维亚",
+      "fixture_id": "1422979",
+      "league": "波兰甲",
+      "beidan_id": "北单005",
+      "match_time": "11-30 01:50",
       "companies": {
         "william_hill": {
           "latest_odds": [
-            6.5,
-            4.0,
-            1.44
+            2.05,
+            3.3,
+            3.3
           ],
           "kelly": [
-            0.9,
+            0.91,
             0.89,
-            0.92
+            0.94
           ],
-          "payout": 0.9105,
+          "payout": 0.9142,
           "initial_odds": [
-            6.5,
-            4.0,
-            1.44
+            2.05,
+            3.3,
+            3.3
           ]
         },
         "libo": {
           "latest_odds": [
-            6.5,
-            4.2,
-            1.48
+            2.05,
+            3.3,
+            3.1
           ],
           "kelly": [
-            0.9,
-            0.93,
-            0.95
+            0.91,
+            0.89,
+            0.88
           ],
-          "payout": 0.9367,
+          "payout": 0.8981,
           "initial_odds": [
-            7.0,
-            4.4,
-            1.44
+            2.0,
+            3.4,
+            3.1
           ]
         },
         "bet365": {
           "latest_odds": [
-            7.0,
-            4.0,
-            1.45
+            2.1,
+            3.3,
+            3.2
           ],
           "kelly": [
-            0.96,
+            0.93,
             0.89,
-            0.93
+            0.91
           ],
-          "payout": 0.9238,
+          "payout": 0.916,
           "initial_odds": [
-            7.0,
-            4.33,
-            1.42
+            2.1,
+            3.3,
+            3.2
           ]
         },
         "weide": {
           "latest_odds": [
-            6.5,
-            4.0,
-            1.45
+            2.05,
+            3.4,
+            3.25
           ],
           "kelly": [
-            0.9,
-            0.89,
+            0.91,
+            0.92,
             0.93
           ],
-          "payout": 0.9145,
+          "payout": 0.9178,
           "initial_odds": [
-            7.0,
-            4.1,
-            1.4
+            2.0,
+            3.5,
+            3.25
           ]
         }
       },
       "macau_yapan": {
         "live": {
-          "home_water": 0.98,
-          "handicap": -1.0,
-          "handicap_raw": "受一球",
-          "away_water": 0.8
+          "home_water": 0.75,
+          "handicap": 0.25,
+          "handicap_raw": "平手/半球",
+          "away_water": 0.95
         },
         "initial": {
-          "home_water": 1.04,
-          "handicap": -1.0,
-          "handicap_raw": "受一球",
-          "away_water": 0.74
+          "home_water": 0.72,
+          "handicap": 0.25,
+          "handicap_raw": "平手/半球",
+          "away_water": 0.98
         }
       }
     },
@@ -617,16 +712,16 @@
         },
         "bet365": {
           "latest_odds": [
-            1.67,
+            1.7,
             3.4,
-            4.5
+            4.33
           ],
           "kelly": [
-            0.89,
+            0.91,
             0.88,
-            0.93
+            0.9
           ],
-          "payout": 0.8967,
+          "payout": 0.8982,
           "initial_odds": [
             1.8,
             3.4,
@@ -650,6 +745,101 @@
             3.3,
             3.3
           ]
+        }
+      }
+    },
+    "1417442": {
+      "match_name": "欧登塞 vs 北西兰",
+      "fixture_id": "1417442",
+      "league": "丹超",
+      "beidan_id": "北单003",
+      "match_time": "11-30 01:50",
+      "companies": {
+        "william_hill": {
+          "latest_odds": [
+            3.4,
+            3.9,
+            1.85
+          ],
+          "kelly": [
+            0.9,
+            0.92,
+            0.93
+          ],
+          "payout": 0.9165,
+          "initial_odds": [
+            3.8,
+            3.8,
+            1.75
+          ]
+        },
+        "libo": {
+          "latest_odds": [
+            3.4,
+            3.6,
+            1.83
+          ],
+          "kelly": [
+            0.9,
+            0.85,
+            0.92
+          ],
+          "payout": 0.8942,
+          "initial_odds": [
+            3.4,
+            3.7,
+            1.83
+          ]
+        },
+        "bet365": {
+          "latest_odds": [
+            3.6,
+            4.0,
+            1.81
+          ],
+          "kelly": [
+            0.95,
+            0.94,
+            0.91
+          ],
+          "payout": 0.9257,
+          "initial_odds": [
+            3.9,
+            4.0,
+            1.69
+          ]
+        },
+        "weide": {
+          "latest_odds": [
+            3.5,
+            3.9,
+            1.8
+          ],
+          "kelly": [
+            0.92,
+            0.92,
+            0.9
+          ],
+          "payout": 0.911,
+          "initial_odds": [
+            3.8,
+            4.0,
+            1.73
+          ]
+        }
+      },
+      "macau_yapan": {
+        "live": {
+          "home_water": 0.95,
+          "handicap": -0.5,
+          "handicap_raw": "受半球",
+          "away_water": 0.83
+        },
+        "initial": {
+          "home_water": 0.95,
+          "handicap": -0.5,
+          "handicap_raw": "受半球",
+          "away_water": 0.83
         }
       }
     },
@@ -768,7 +958,7 @@
           "kelly": [
             0.91,
             0.86,
-            0.84
+            0.85
           ],
           "payout": 0.8904,
           "initial_odds": [
@@ -779,16 +969,16 @@
         },
         "bet365": {
           "latest_odds": [
-            1.53,
-            4.1,
-            6.0
+            1.51,
+            4.0,
+            5.75
           ],
           "kelly": [
-            0.93,
-            0.91,
-            1.01
+            0.92,
+            0.89,
+            0.97
           ],
-          "payout": 0.9397,
+          "payout": 0.9207,
           "initial_odds": [
             1.46,
             4.0,
@@ -921,109 +1111,6 @@
           "handicap": 0,
           "handicap_raw": "平手",
           "away_water": 0.94
-        }
-      }
-    },
-    "1417442": {
-      "match_name": "欧登塞 vs 北西兰",
-      "fixture_id": "1417442",
-      "league": "丹超",
-      "beidan_id": "北单003",
-      "match_time": "11-30 01:50",
-      "companies": {
-        "william_hill": {
-          "latest_odds": [
-            3.4,
-            3.9,
-            1.85
-          ],
-          "kelly": [
-            0.9,
-            0.92,
-            0.93
-          ],
-          "payout": 0.9165,
-          "initial_odds": [
-            3.8,
-            3.8,
-            1.75
-          ]
-        },
-        "libo": {
-          "latest_odds": [
-            3.4,
-            3.6,
-            1.83
-          ],
-          "kelly": [
-            0.9,
-            0.85,
-            0.92
-          ],
-          "payout": 0.8942,
-          "initial_odds": [
-            3.4,
-            3.7,
-            1.83
-          ]
-        },
-        "bet365": {
-          "latest_odds": [
-            3.6,
-            4.0,
-            1.81
-          ],
-          "kelly": [
-            0.95,
-            0.94,
-            0.91
-          ],
-          "payout": 0.9257,
-          "initial_odds": [
-            3.9,
-            4.0,
-            1.69
-          ]
-        },
-        "weide": {
-          "latest_odds": [
-            3.5,
-            3.9,
-            1.8
-          ],
-          "kelly": [
-            0.93,
-            0.92,
-            0.9
-          ],
-          "payout": 0.911,
-          "initial_odds": [
-            3.8,
-            4.0,
-            1.73
-          ]
-        }
-      }
-    },
-    "1422979": {
-      "match_name": "凯尔采科罗纳 vs 克拉科维亚",
-      "fixture_id": "1422979",
-      "league": "波兰甲",
-      "beidan_id": "北单005",
-      "match_time": "11-30 01:50",
-      "companies": {},
-      "macau_yapan": {
-        "live": {
-          "home_water": 0.75,
-          "handicap": 0.25,
-          "handicap_raw": "平手/半球",
-          "away_water": 0.95
-        },
-        "initial": {
-          "home_water": 0.72,
-          "handicap": 0.25,
-          "handicap_raw": "平手/半球",
-          "away_water": 0.98
         }
       }
     }
