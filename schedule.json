@@ -1,12 +1,14 @@
 {
-  "generated_at": "2026-12-25T12:11:18.398223+08:00",
+  "generated_at": "2026-12-28T12:11:59.545212+08:00",
   "dates": [
     "20261226",
     "20261227",
     "20261228",
-    "20261229"
+    "20261229",
+    "20261230",
+    "20261231"
   ],
-  "total_matches": 83,
+  "total_matches": 109,
   "matches": [
     {
       "id": "246339fb5",
@@ -19,37 +21,28 @@
       "leagueName": "澳超",
       "leagueShort": "澳超",
       "status": "12/26 周六 16:40",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 4,
+      "awayScore": 2,
       "weight": 3,
       "odds": {
-        "w": 1.64,
-        "d": 4.37,
-        "l": 4.14
+        "w": 1.73,
+        "d": 4.36,
+        "l": 3.73
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周六001",
+      "jcNum": null,
       "bdNum": 26128,
       "handicap": -1,
-      "jcSP": {
-        "w": 1.49,
-        "d": 4.4,
-        "l": 4.15
-      },
-      "jcRqSP": {
-        "w": 2.4,
-        "d": 3.8,
-        "l": 2.18
-      },
+      "jcSP": null,
+      "jcRqSP": null,
       "bdSP": {
-        "w": 2.28,
-        "d": 4.21,
-        "l": 3.06
+        "w": 3.01,
+        "d": 3.8,
+        "l": 2.46
       }
     },
     {
@@ -63,73 +56,28 @@
       "leagueName": "英超",
       "leagueShort": "英超",
       "status": "12/26 周六 20:30",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 2.13,
-        "d": 3.43,
-        "l": 3.28
+        "w": 2.12,
+        "d": 3.46,
+        "l": 3.34
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周六002",
-      "bdNum": 26128,
-      "handicap": -1,
-      "jcSP": {
-        "w": 2.0,
-        "d": 3.2,
-        "l": 3.06
-      },
-      "jcRqSP": {
-        "w": 4.25,
-        "d": 3.58,
-        "l": 1.6
-      },
-      "bdSP": {
-        "w": 1.59,
-        "d": 4.28,
-        "l": 7.14
-      }
-    },
-    {
-      "id": "77d4ccf8e",
-      "home": "谢菲联",
-      "away": "米堡",
-      "homeEN": "",
-      "awayEN": "",
-      "date": "2026-12-26T20:30:00+08:00",
-      "league": "eng.2",
-      "leagueName": "英冠",
-      "leagueShort": "英冠",
-      "status": "12/26 周六 20:30",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
-      "weight": 3,
-      "odds": {
-        "w": 3.11,
-        "d": 3.43,
-        "l": 2.16
-      },
-      "source": [
-        "竞彩",
-        "北单"
-      ],
-      "jcNum": "周六003",
+      "jcNum": null,
       "bdNum": 26128,
       "handicap": 0,
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 8.3,
-        "d": 5.64,
-        "l": 1.42
+        "w": 2.13,
+        "d": 3.26,
+        "l": 4.44
       }
     },
     {
@@ -143,29 +91,63 @@
       "leagueName": "英冠",
       "leagueShort": "英冠",
       "status": "12/26 周六 20:30",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 2.24,
+        "w": 2.25,
         "d": 3.58,
-        "l": 2.85
+        "l": 2.88
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周六004",
+      "jcNum": null,
       "bdNum": 26128,
       "handicap": 0,
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 4.46,
-        "d": 4.39,
-        "l": 1.82
+        "w": 2.43,
+        "d": 3.94,
+        "l": 2.97
+      }
+    },
+    {
+      "id": "77d4ccf8e",
+      "home": "谢菲联",
+      "away": "米堡",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-26T20:30:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/26 周六 20:30",
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 3.29,
+        "d": 3.54,
+        "l": 2.06
+      },
+      "source": [
+        "北单"
+      ],
+      "jcNum": null,
+      "bdNum": 26128,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": {
+        "w": 4.09,
+        "d": 3.69,
+        "l": 2.06
       }
     },
     {
@@ -179,15 +161,15 @@
       "leagueName": "比甲",
       "leagueShort": "比甲",
       "status": "12/26 周六 20:30",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
+      "awayScore": 2,
       "weight": 3,
       "odds": {
-        "w": 1.34,
-        "d": 5.26,
-        "l": 6.83
+        "w": 1.32,
+        "d": 5.32,
+        "l": 7.17
       },
       "source": [
         "北单"
@@ -198,9 +180,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.87,
-        "d": 2.77,
-        "l": 9.47
+        "w": 1.86,
+        "d": 3.78,
+        "l": 4.98
       }
     },
     {
@@ -214,81 +196,28 @@
       "leagueName": "英超",
       "leagueShort": "英超",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 2,
       "weight": 3,
       "odds": {
-        "w": 1.86,
-        "d": 3.42,
-        "l": 4.33
+        "w": 1.79,
+        "d": 3.5,
+        "l": 4.64
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周六005",
+      "jcNum": null,
       "bdNum": 26128,
-      "handicap": -1,
-      "jcSP": {
-        "w": 1.61,
-        "d": 3.3,
-        "l": 4.65
-      },
-      "jcRqSP": {
-        "w": 3.12,
-        "d": 3.2,
-        "l": 1.98
-      },
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
       "bdSP": {
-        "w": 1.57,
-        "d": 4.43,
-        "l": 7.25
-      }
-    },
-    {
-      "id": "e2a99cb3a",
-      "home": "热刺",
-      "away": "伯恩茅斯",
-      "homeEN": "",
-      "awayEN": "",
-      "date": "2026-12-26T23:00:00+08:00",
-      "league": "eng.1",
-      "leagueName": "英超",
-      "leagueShort": "英超",
-      "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
-      "weight": 3,
-      "odds": {
-        "w": 2.23,
-        "d": 3.49,
-        "l": 3.05
-      },
-      "source": [
-        "竞彩",
-        "北单"
-      ],
-      "jcNum": "周六006",
-      "bdNum": 26128,
-      "handicap": -1,
-      "jcSP": {
-        "w": 2.05,
-        "d": 3.15,
-        "l": 2.99
-      },
-      "jcRqSP": {
-        "w": 4.25,
-        "d": 3.8,
-        "l": 1.56
-      },
-      "bdSP": {
-        "w": 2.35,
-        "d": 3.11,
-        "l": 3.93
+        "w": 1.83,
+        "d": 3.56,
+        "l": 5.74
       }
     },
     {
@@ -302,217 +231,63 @@
       "leagueName": "英超",
       "leagueShort": "英超",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 4.54,
-        "d": 4.1,
-        "l": 1.68
+        "w": 4.6,
+        "d": 4.14,
+        "l": 1.67
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周六007",
+      "jcNum": null,
       "bdNum": 26128,
       "handicap": 1,
-      "jcSP": {
-        "w": 4.5,
-        "d": 3.85,
-        "l": 1.52
-      },
-      "jcRqSP": {
-        "w": 2.15,
-        "d": 3.45,
-        "l": 2.6
-      },
+      "jcSP": null,
+      "jcRqSP": null,
       "bdSP": {
-        "w": 5.04,
-        "d": 2.83,
-        "l": 2.22
+        "w": 2.77,
+        "d": 3.61,
+        "l": 2.75
       }
     },
     {
-      "id": "c12ab736a",
-      "home": "普雷斯顿",
-      "away": "德比郡",
+      "id": "e2a99cb3a",
+      "home": "热刺",
+      "away": "伯恩茅斯",
       "homeEN": "",
       "awayEN": "",
       "date": "2026-12-26T23:00:00+08:00",
-      "league": "eng.2",
-      "leagueName": "英冠",
-      "leagueShort": "英冠",
+      "league": "eng.1",
+      "leagueName": "英超",
+      "leagueShort": "英超",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 2.4,
-        "d": 3.26,
-        "l": 2.82
+        "w": 2.19,
+        "d": 3.5,
+        "l": 3.16
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周六008",
+      "jcNum": null,
       "bdNum": 26128,
       "handicap": 0,
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 4.54,
-        "d": 4.21,
-        "l": 1.84
-      }
-    },
-    {
-      "id": "39784f2c6",
-      "home": "斯托克城",
-      "away": "雷克瑟姆",
-      "homeEN": "",
-      "awayEN": "",
-      "date": "2026-12-26T23:00:00+08:00",
-      "league": "eng.2",
-      "leagueName": "英冠",
-      "leagueShort": "英冠",
-      "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
-      "weight": 3,
-      "odds": {
-        "w": 2.2,
-        "d": 3.02,
-        "l": 3.42
-      },
-      "source": [
-        "竞彩",
-        "北单"
-      ],
-      "jcNum": "周六009",
-      "bdNum": 26128,
-      "handicap": 0,
-      "jcSP": null,
-      "jcRqSP": null,
-      "bdSP": {
-        "w": 1.28,
-        "d": 6.65,
-        "l": 13.65
-      }
-    },
-    {
-      "id": "0784180d1",
-      "home": "西汉姆联",
-      "away": "诺维奇",
-      "homeEN": "",
-      "awayEN": "",
-      "date": "2026-12-26T23:00:00+08:00",
-      "league": "eng.2",
-      "leagueName": "英冠",
-      "leagueShort": "英冠",
-      "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
-      "weight": 3,
-      "odds": {
-        "w": 1.7,
-        "d": 3.89,
-        "l": 4.27
-      },
-      "source": [
-        "竞彩",
-        "北单"
-      ],
-      "jcNum": "周六010",
-      "bdNum": 26128,
-      "handicap": 0,
-      "jcSP": null,
-      "jcRqSP": null,
-      "bdSP": {
-        "w": 3.25,
-        "d": 4.76,
-        "l": 2.07
-      }
-    },
-    {
-      "id": "88c0d09be",
-      "home": "狼队",
-      "away": "斯旺西",
-      "homeEN": "",
-      "awayEN": "",
-      "date": "2026-12-26T23:00:00+08:00",
-      "league": "eng.2",
-      "leagueName": "英冠",
-      "leagueShort": "英冠",
-      "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
-      "weight": 3,
-      "odds": {
-        "w": 1.51,
-        "d": 4.22,
-        "l": 5.54
-      },
-      "source": [
-        "竞彩",
-        "北单"
-      ],
-      "jcNum": "周六011",
-      "bdNum": 26128,
-      "handicap": 0,
-      "jcSP": null,
-      "jcRqSP": null,
-      "bdSP": {
-        "w": 3.5,
-        "d": 2.98,
-        "l": 2.63
-      }
-    },
-    {
-      "id": "7effb4609",
-      "home": "卡迪夫城",
-      "away": "米尔沃尔",
-      "homeEN": "",
-      "awayEN": "",
-      "date": "2026-12-26T23:00:00+08:00",
-      "league": "eng.2",
-      "leagueName": "英冠",
-      "leagueShort": "英冠",
-      "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
-      "weight": 3,
-      "odds": {
-        "w": 2.06,
-        "d": 3.79,
-        "l": 3.04
-      },
-      "source": [
-        "竞彩",
-        "北单"
-      ],
-      "jcNum": "周六012",
-      "bdNum": 26128,
-      "handicap": 0,
-      "jcSP": null,
-      "jcRqSP": null,
-      "bdSP": {
-        "w": 1.37,
-        "d": 6.1,
-        "l": 9.13
+        "w": 2.23,
+        "d": 3.57,
+        "l": 3.66
       }
     },
     {
@@ -526,35 +301,34 @@
       "leagueName": "英冠",
       "leagueShort": "英冠",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 2,
       "weight": 3,
       "odds": {
-        "w": 3.35,
-        "d": 3.48,
-        "l": 2.04
+        "w": 3.31,
+        "d": 3.43,
+        "l": 2.08
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周六013",
+      "jcNum": null,
       "bdNum": 26128,
       "handicap": 0,
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 5.9,
-        "d": 4.88,
-        "l": 1.59
+        "w": 3.94,
+        "d": 3.87,
+        "l": 2.04
       }
     },
     {
-      "id": "7e3ee2a23",
-      "home": "林肯城",
-      "away": "西布罗姆",
+      "id": "7effb4609",
+      "home": "卡迪夫城",
+      "away": "米尔沃尔",
       "homeEN": "",
       "awayEN": "",
       "date": "2026-12-26T23:00:00+08:00",
@@ -562,29 +336,28 @@
       "leagueName": "英冠",
       "leagueShort": "英冠",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 3.8,
-        "d": 3.29,
-        "l": 1.95
+        "w": 1.91,
+        "d": 3.97,
+        "l": 3.37
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周六014",
+      "jcNum": null,
       "bdNum": 26128,
       "handicap": 0,
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 9.25,
-        "d": 9.62,
-        "l": 1.26
+        "w": 1.91,
+        "d": 4.3,
+        "l": 4.07
       }
     },
     {
@@ -598,29 +371,63 @@
       "leagueName": "英冠",
       "leagueShort": "英冠",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 3.63,
-        "d": 3.67,
-        "l": 1.89
+        "w": 3.62,
+        "d": 3.77,
+        "l": 1.88
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周六015",
+      "jcNum": null,
       "bdNum": 26128,
       "handicap": 0,
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 9.25,
-        "d": 7.81,
-        "l": 1.3
+        "w": 4.99,
+        "d": 3.9,
+        "l": 1.83
+      }
+    },
+    {
+      "id": "7e3ee2a23",
+      "home": "林肯城",
+      "away": "西布罗姆",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-26T23:00:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/26 周六 23:00",
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 3.76,
+        "d": 3.26,
+        "l": 2.0
+      },
+      "source": [
+        "北单"
+      ],
+      "jcNum": null,
+      "bdNum": 26128,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": {
+        "w": 5.35,
+        "d": 3.44,
+        "l": 1.91
       }
     },
     {
@@ -634,15 +441,15 @@
       "leagueName": "英冠",
       "leagueShort": "英冠",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 4,
+      "awayScore": 4,
       "weight": 3,
       "odds": {
-        "w": 1.91,
-        "d": 3.41,
-        "l": 3.84
+        "w": 2.02,
+        "d": 3.29,
+        "l": 3.68
       },
       "source": [
         "北单"
@@ -653,9 +460,44 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 2.45,
-        "d": 2.1,
-        "l": 8.43
+        "w": 2.04,
+        "d": 3.68,
+        "l": 4.15
+      }
+    },
+    {
+      "id": "c12ab736a",
+      "home": "普雷斯顿",
+      "away": "德比郡",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-26T23:00:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/26 周六 23:00",
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 1,
+      "weight": 3,
+      "odds": {
+        "w": 2.38,
+        "d": 3.19,
+        "l": 2.95
+      },
+      "source": [
+        "北单"
+      ],
+      "jcNum": null,
+      "bdNum": 26128,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": {
+        "w": 3.1,
+        "d": 2.93,
+        "l": 2.95
       }
     },
     {
@@ -669,15 +511,15 @@
       "leagueName": "英冠",
       "leagueShort": "英冠",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 1.64,
-        "d": 3.9,
-        "l": 4.72
+        "w": 1.61,
+        "d": 3.97,
+        "l": 5.02
       },
       "source": [
         "北单"
@@ -688,9 +530,114 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 2.26,
-        "d": 2.52,
-        "l": 6.19
+        "w": 2.7,
+        "d": 3.4,
+        "l": 2.97
+      }
+    },
+    {
+      "id": "39784f2c6",
+      "home": "斯托克城",
+      "away": "雷克瑟姆",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-26T23:00:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/26 周六 23:00",
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 2,
+      "weight": 3,
+      "odds": {
+        "w": 2.21,
+        "d": 3.04,
+        "l": 3.45
+      },
+      "source": [
+        "北单"
+      ],
+      "jcNum": null,
+      "bdNum": 26128,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": {
+        "w": 1.96,
+        "d": 3.34,
+        "l": 5.22
+      }
+    },
+    {
+      "id": "0784180d1",
+      "home": "西汉姆联",
+      "away": "诺维奇",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-26T23:00:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/26 周六 23:00",
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 1,
+      "weight": 3,
+      "odds": {
+        "w": 1.75,
+        "d": 3.81,
+        "l": 4.17
+      },
+      "source": [
+        "北单"
+      ],
+      "jcNum": null,
+      "bdNum": 26128,
+      "handicap": -1,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": {
+        "w": 3.13,
+        "d": 3.54,
+        "l": 2.5
+      }
+    },
+    {
+      "id": "88c0d09be",
+      "home": "狼队",
+      "away": "斯旺西",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-26T23:00:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/26 周六 23:00",
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
+      "awayScore": 2,
+      "weight": 3,
+      "odds": {
+        "w": 1.57,
+        "d": 4.19,
+        "l": 5.11
+      },
+      "source": [
+        "北单"
+      ],
+      "jcNum": null,
+      "bdNum": 26128,
+      "handicap": -1,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": {
+        "w": 2.51,
+        "d": 3.32,
+        "l": 3.32
       }
     },
     {
@@ -704,14 +651,14 @@
       "leagueName": "英甲",
       "leagueShort": "英甲",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 2,
       "weight": 3,
       "odds": {
-        "w": 3.11,
-        "d": 3.38,
+        "w": 3.14,
+        "d": 3.37,
         "l": 2.13
       },
       "source": [
@@ -723,9 +670,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.64,
-        "d": 3.38,
-        "l": 10.16
+        "w": 3.09,
+        "d": 3.42,
+        "l": 2.6
       }
     },
     {
@@ -739,15 +686,15 @@
       "leagueName": "英甲",
       "leagueShort": "英甲",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 3.32,
-        "d": 3.51,
-        "l": 2.0
+        "w": 3.4,
+        "d": 3.5,
+        "l": 1.99
       },
       "source": [
         "北单"
@@ -758,9 +705,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.64,
-        "d": 10.94,
-        "l": 3.33
+        "w": 3.79,
+        "d": 3.92,
+        "l": 2.07
       }
     },
     {
@@ -774,15 +721,15 @@
       "leagueName": "英甲",
       "leagueShort": "英甲",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 2.11,
-        "d": 3.39,
-        "l": 3.13
+        "w": 2.12,
+        "d": 3.38,
+        "l": 3.16
       },
       "source": [
         "北单"
@@ -793,9 +740,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 2.06,
-        "d": 5.06,
-        "l": 3.15
+        "w": 2.46,
+        "d": 3.41,
+        "l": 3.32
       }
     },
     {
@@ -809,15 +756,15 @@
       "leagueName": "英甲",
       "leagueShort": "英甲",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 1.33,
-        "d": 5.04,
-        "l": 7.19
+        "w": 1.3,
+        "d": 5.26,
+        "l": 8.17
       },
       "source": [
         "北单"
@@ -828,9 +775,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 6.11,
-        "d": 13.48,
-        "l": 1.31
+        "w": 3.28,
+        "d": 4.53,
+        "l": 2.1
       }
     },
     {
@@ -844,15 +791,15 @@
       "leagueName": "英甲",
       "leagueShort": "英甲",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 4,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
         "w": 1.27,
-        "d": 5.46,
-        "l": 8.52
+        "d": 5.62,
+        "l": 8.62
       },
       "source": [
         "北单"
@@ -863,9 +810,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 19.57,
-        "d": 13.7,
-        "l": 1.14
+        "w": 2.76,
+        "d": 4.35,
+        "l": 2.44
       }
     },
     {
@@ -879,15 +826,15 @@
       "leagueName": "英甲",
       "leagueShort": "英甲",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 5,
       "awayScore": 0,
       "weight": 3,
       "odds": {
         "w": 1.23,
-        "d": 6.07,
-        "l": 9.42
+        "d": 6.09,
+        "l": 9.61
       },
       "source": [
         "北单"
@@ -898,9 +845,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 2.5,
-        "d": 11.55,
-        "l": 1.94
+        "w": 2.78,
+        "d": 4.66,
+        "l": 2.34
       }
     },
     {
@@ -914,15 +861,15 @@
       "leagueName": "英甲",
       "leagueShort": "英甲",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 3,
       "weight": 3,
       "odds": {
-        "w": 1.95,
-        "d": 3.71,
-        "l": 3.28
+        "w": 1.86,
+        "d": 3.82,
+        "l": 3.49
       },
       "source": [
         "北单"
@@ -933,9 +880,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.6,
-        "d": 2.8,
-        "l": 51.33
+        "w": 1.95,
+        "d": 4.42,
+        "l": 3.81
       }
     },
     {
@@ -949,15 +896,15 @@
       "leagueName": "英甲",
       "leagueShort": "英甲",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 3,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 1.81,
-        "d": 3.63,
-        "l": 3.85
+        "w": 1.89,
+        "d": 3.61,
+        "l": 3.6
       },
       "source": [
         "北单"
@@ -968,9 +915,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 2.57,
-        "d": 1.63,
-        "l": 0.0
+        "w": 1.95,
+        "d": 3.86,
+        "l": 4.37
       }
     },
     {
@@ -984,15 +931,15 @@
       "leagueName": "英甲",
       "leagueShort": "英甲",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 1.88,
-        "d": 3.36,
-        "l": 3.89
+        "w": 2.06,
+        "d": 3.16,
+        "l": 3.58
       },
       "source": [
         "北单"
@@ -1003,9 +950,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.4,
-        "d": 6.33,
-        "l": 7.6
+        "w": 2.41,
+        "d": 3.6,
+        "l": 3.24
       }
     },
     {
@@ -1019,15 +966,15 @@
       "leagueName": "英甲",
       "leagueShort": "英甲",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 2,
       "weight": 3,
       "odds": {
-        "w": 1.88,
-        "d": 3.61,
-        "l": 3.62
+        "w": 1.87,
+        "d": 3.72,
+        "l": 3.56
       },
       "source": [
         "北单"
@@ -1038,9 +985,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.54,
-        "d": 35.0,
-        "l": 3.08
+        "w": 3.06,
+        "d": 3.95,
+        "l": 2.37
       }
     },
     {
@@ -1054,15 +1001,15 @@
       "leagueName": "英甲",
       "leagueShort": "英甲",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 2.6,
-        "d": 3.56,
-        "l": 2.37
+        "w": 2.78,
+        "d": 3.58,
+        "l": 2.26
       },
       "source": [
         "北单"
@@ -1073,9 +1020,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 5.3,
-        "d": 6.62,
-        "l": 1.51
+        "w": 3.03,
+        "d": 4.03,
+        "l": 2.36
       }
     },
     {
@@ -1089,15 +1036,15 @@
       "leagueName": "英甲",
       "leagueShort": "英甲",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 3,
       "weight": 3,
       "odds": {
-        "w": 3.28,
-        "d": 3.44,
-        "l": 2.03
+        "w": 3.37,
+        "d": 3.36,
+        "l": 2.04
       },
       "source": [
         "北单"
@@ -1108,9 +1055,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 10.81,
-        "d": 34.6,
-        "l": 1.13
+        "w": 4.34,
+        "d": 3.84,
+        "l": 1.96
       }
     },
     {
@@ -1124,15 +1071,15 @@
       "leagueName": "英乙",
       "leagueShort": "英乙",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 1.49,
-        "d": 4.23,
-        "l": 5.5
+        "w": 1.48,
+        "d": 4.21,
+        "l": 5.66
       },
       "source": [
         "北单"
@@ -1143,9 +1090,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.96,
-        "d": 5.36,
-        "l": 3.28
+        "w": 2.17,
+        "d": 3.79,
+        "l": 3.6
       }
     },
     {
@@ -1159,15 +1106,15 @@
       "leagueName": "英乙",
       "leagueShort": "英乙",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 2,
       "weight": 3,
       "odds": {
-        "w": 2.44,
-        "d": 3.4,
-        "l": 2.57
+        "w": 2.45,
+        "d": 3.5,
+        "l": 2.53
       },
       "source": [
         "北单"
@@ -1178,9 +1125,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.08,
-        "d": 12.36,
-        "l": 0.0
+        "w": 2.58,
+        "d": 3.97,
+        "l": 2.76
       }
     },
     {
@@ -1194,15 +1141,15 @@
       "leagueName": "英乙",
       "leagueShort": "英乙",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 3.81,
-        "d": 3.47,
-        "l": 1.85
+        "w": 4.07,
+        "d": 3.61,
+        "l": 1.77
       },
       "source": [
         "北单"
@@ -1213,9 +1160,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 2.93,
-        "d": 2.93,
-        "l": 3.13
+        "w": 3.96,
+        "d": 4.3,
+        "l": 1.93
       }
     },
     {
@@ -1229,15 +1176,15 @@
       "leagueName": "英乙",
       "leagueShort": "英乙",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 3,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 1.56,
-        "d": 3.96,
-        "l": 5.07
+        "w": 1.53,
+        "d": 4.02,
+        "l": 5.35
       },
       "source": [
         "北单"
@@ -1248,9 +1195,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.0,
-        "d": 0.0,
-        "l": 0.0
+        "w": 2.26,
+        "d": 4.04,
+        "l": 3.2
       }
     },
     {
@@ -1264,15 +1211,15 @@
       "leagueName": "英乙",
       "leagueShort": "英乙",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
+      "awayScore": 2,
       "weight": 3,
       "odds": {
-        "w": 2.87,
-        "d": 3.28,
-        "l": 2.28
+        "w": 2.88,
+        "d": 3.3,
+        "l": 2.29
       },
       "source": [
         "北单"
@@ -1283,9 +1230,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 10.5,
-        "d": 0.0,
-        "l": 1.1
+        "w": 2.95,
+        "d": 3.92,
+        "l": 2.45
       }
     },
     {
@@ -1299,15 +1246,15 @@
       "leagueName": "英乙",
       "leagueShort": "英乙",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 2,
       "weight": 3,
       "odds": {
-        "w": 2.39,
+        "w": 2.47,
         "d": 3.08,
-        "l": 2.87
+        "l": 2.8
       },
       "source": [
         "北单"
@@ -1318,44 +1265,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 0.0,
-        "d": 1.0,
-        "l": 0.0
-      }
-    },
-    {
-      "id": "b1d3de206",
-      "home": "福利特",
-      "away": "克鲁",
-      "homeEN": "",
-      "awayEN": "",
-      "date": "2026-12-26T23:00:00+08:00",
-      "league": "eng.4",
-      "leagueName": "英乙",
-      "leagueShort": "英乙",
-      "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
-      "weight": 3,
-      "odds": {
-        "w": 1.87,
-        "d": 3.55,
-        "l": 3.65
-      },
-      "source": [
-        "北单"
-      ],
-      "jcNum": null,
-      "bdNum": 26128,
-      "handicap": 0,
-      "jcSP": null,
-      "jcRqSP": null,
-      "bdSP": {
-        "w": 1.25,
-        "d": 9.8,
-        "l": 9.8
+        "w": 2.61,
+        "d": 3.07,
+        "l": 3.42
       }
     },
     {
@@ -1369,15 +1281,15 @@
       "leagueName": "英乙",
       "leagueShort": "英乙",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 5,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 2.69,
-        "d": 3.42,
-        "l": 2.33
+        "w": 2.71,
+        "d": 3.44,
+        "l": 2.34
       },
       "source": [
         "北单"
@@ -1388,9 +1300,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 13.4,
-        "d": 4.78,
-        "l": 1.39
+        "w": 2.94,
+        "d": 4.07,
+        "l": 2.41
       }
     },
     {
@@ -1404,15 +1316,15 @@
       "leagueName": "英乙",
       "leagueShort": "英乙",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
+      "awayScore": 3,
       "weight": 3,
       "odds": {
-        "w": 1.89,
-        "d": 3.54,
-        "l": 3.59
+        "w": 1.98,
+        "d": 3.52,
+        "l": 3.39
       },
       "source": [
         "北单"
@@ -1423,9 +1335,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 4.38,
-        "d": 30.66,
-        "l": 1.35
+        "w": 2.0,
+        "d": 4.23,
+        "l": 3.76
       }
     },
     {
@@ -1439,15 +1351,15 @@
       "leagueName": "英乙",
       "leagueShort": "英乙",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
         "w": 2.27,
-        "d": 3.4,
-        "l": 2.81
+        "d": 3.54,
+        "l": 2.75
       },
       "source": [
         "北单"
@@ -1458,9 +1370,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 2.69,
-        "d": 2.69,
-        "l": 3.88
+        "w": 2.47,
+        "d": 3.98,
+        "l": 2.89
       }
     },
     {
@@ -1474,15 +1386,15 @@
       "leagueName": "英乙",
       "leagueShort": "英乙",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 1.98,
-        "d": 3.43,
-        "l": 3.41
+        "w": 2.07,
+        "d": 3.35,
+        "l": 3.3
       },
       "source": [
         "北单"
@@ -1493,9 +1405,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.22,
-        "d": 8.25,
-        "l": 16.5
+        "w": 2.11,
+        "d": 3.85,
+        "l": 3.72
       }
     },
     {
@@ -1509,15 +1421,15 @@
       "leagueName": "英乙",
       "leagueShort": "英乙",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 3,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 1.99,
-        "d": 3.4,
-        "l": 3.42
+        "w": 2.2,
+        "d": 3.38,
+        "l": 2.97
       },
       "source": [
         "北单"
@@ -1528,9 +1440,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.97,
-        "d": 3.03,
-        "l": 6.07
+        "w": 2.08,
+        "d": 3.59,
+        "l": 4.11
       }
     },
     {
@@ -1544,15 +1456,15 @@
       "leagueName": "苏超",
       "leagueShort": "苏超",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
         "w": 1.18,
-        "d": 7.03,
-        "l": 10.95
+        "d": 7.14,
+        "l": 11.64
       },
       "source": [
         "北单"
@@ -1563,9 +1475,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 2.42,
-        "d": 4.52,
-        "l": 2.73
+        "w": 2.07,
+        "d": 4.34,
+        "l": 3.48
       }
     },
     {
@@ -1579,15 +1491,15 @@
       "leagueName": "苏超",
       "leagueShort": "苏超",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 3,
+      "awayScore": 2,
       "weight": 3,
       "odds": {
-        "w": 2.48,
-        "d": 3.4,
-        "l": 2.59
+        "w": 2.51,
+        "d": 3.28,
+        "l": 2.64
       },
       "source": [
         "北单"
@@ -1598,9 +1510,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 79.16,
-        "d": 0.0,
-        "l": 1.01
+        "w": 2.78,
+        "d": 3.49,
+        "l": 2.82
       }
     },
     {
@@ -1614,15 +1526,15 @@
       "leagueName": "苏超",
       "leagueShort": "苏超",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 2.55,
+        "w": 2.62,
         "d": 3.55,
-        "l": 2.43
+        "l": 2.41
       },
       "source": [
         "北单"
@@ -1633,9 +1545,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.85,
-        "d": 2.6,
-        "l": 13.0
+        "w": 2.75,
+        "d": 3.92,
+        "l": 2.61
       }
     },
     {
@@ -1649,15 +1561,15 @@
       "leagueName": "苏超",
       "leagueShort": "苏超",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
+      "awayScore": 3,
       "weight": 3,
       "odds": {
-        "w": 2.34,
-        "d": 3.43,
-        "l": 2.74
+        "w": 2.26,
+        "d": 3.46,
+        "l": 2.87
       },
       "source": [
         "北单"
@@ -1668,9 +1580,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 2.96,
-        "d": 3.8,
-        "l": 2.5
+        "w": 2.41,
+        "d": 3.71,
+        "l": 3.16
       }
     },
     {
@@ -1684,15 +1596,15 @@
       "leagueName": "比甲",
       "leagueShort": "比甲",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 2.41,
-        "d": 3.48,
-        "l": 2.63
+        "w": 2.75,
+        "d": 3.41,
+        "l": 2.37
       },
       "source": [
         "北单"
@@ -1703,9 +1615,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 0.0,
-        "d": 2.0,
-        "l": 2.0
+        "w": 3.4,
+        "d": 3.36,
+        "l": 2.44
       }
     },
     {
@@ -1719,15 +1631,15 @@
       "leagueName": "苏冠",
       "leagueShort": "苏冠",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 1.63,
-        "d": 3.55,
-        "l": 4.81
+        "w": 1.51,
+        "d": 3.75,
+        "l": 5.87
       },
       "source": [
         "北单"
@@ -1738,9 +1650,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.94,
-        "d": 2.9,
-        "l": 7.04
+        "w": 2.19,
+        "d": 4.12,
+        "l": 3.31
       }
     },
     {
@@ -1754,15 +1666,15 @@
       "leagueName": "苏冠",
       "leagueShort": "苏冠",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 3,
+      "awayScore": 2,
       "weight": 3,
       "odds": {
-        "w": 1.3,
-        "d": 4.8,
-        "l": 8.05
+        "w": 1.31,
+        "d": 4.64,
+        "l": 8.13
       },
       "source": [
         "北单"
@@ -1773,9 +1685,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.25,
-        "d": 6.0,
-        "l": 30.0
+        "w": 2.16,
+        "d": 4.07,
+        "l": 3.41
       }
     },
     {
@@ -1789,15 +1701,15 @@
       "leagueName": "苏冠",
       "leagueShort": "苏冠",
       "status": "12/26 周六 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 3,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 1.24,
-        "d": 5.43,
-        "l": 9.14
+        "w": 1.21,
+        "d": 5.81,
+        "l": 10.26
       },
       "source": [
         "北单"
@@ -1808,9 +1720,44 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.51,
-        "d": 17.57,
-        "l": 3.55
+        "w": 2.82,
+        "d": 4.66,
+        "l": 2.31
+      }
+    },
+    {
+      "id": "b08593e1d",
+      "home": "福利特",
+      "away": "克鲁",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-26T23:30:00+08:00",
+      "league": "eng.4",
+      "leagueName": "英乙",
+      "leagueShort": "英乙",
+      "status": "12/26 周六 23:30",
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 1,
+      "weight": 3,
+      "odds": {
+        "w": 1.84,
+        "d": 3.6,
+        "l": 3.75
+      },
+      "source": [
+        "北单"
+      ],
+      "jcNum": null,
+      "bdNum": 26128,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": {
+        "w": 1.97,
+        "d": 3.92,
+        "l": 4.17
       }
     },
     {
@@ -1824,15 +1771,15 @@
       "leagueName": "意乙",
       "leagueShort": "意乙",
       "status": "12/27 周日 00:15",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 6,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 1.85,
-        "d": 3.51,
-        "l": 3.83
+        "w": 1.79,
+        "d": 3.52,
+        "l": 4.12
       },
       "source": [
         "北单"
@@ -1843,9 +1790,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.52,
-        "d": 4.28,
-        "l": 9.0
+        "w": 1.89,
+        "d": 3.5,
+        "l": 5.33
       }
     },
     {
@@ -1859,15 +1806,15 @@
       "leagueName": "比甲",
       "leagueShort": "比甲",
       "status": "12/27 周日 01:15",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 1.93,
-        "d": 3.74,
-        "l": 3.39
+        "w": 1.99,
+        "d": 3.58,
+        "l": 3.33
       },
       "source": [
         "北单"
@@ -1878,9 +1825,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 2.17,
-        "d": 6.45,
-        "l": 2.59
+        "w": 2.37,
+        "d": 4.01,
+        "l": 3.02
       }
     },
     {
@@ -1894,37 +1841,28 @@
       "leagueName": "英超",
       "leagueShort": "英超",
       "status": "12/27 周日 01:30",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 5.58,
-        "d": 4.41,
-        "l": 1.52
+        "w": 5.13,
+        "d": 4.35,
+        "l": 1.58
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周六016",
+      "jcNum": null,
       "bdNum": 26128,
       "handicap": 1,
-      "jcSP": {
-        "w": 5.65,
-        "d": 4.4,
-        "l": 1.36
-      },
-      "jcRqSP": {
-        "w": 2.54,
-        "d": 3.65,
-        "l": 2.12
-      },
+      "jcSP": null,
+      "jcRqSP": null,
       "bdSP": {
-        "w": 3.9,
-        "d": 2.71,
-        "l": 2.66
+        "w": 2.74,
+        "d": 3.64,
+        "l": 2.76
       }
     },
     {
@@ -1938,14 +1876,14 @@
       "leagueName": "苏超",
       "leagueShort": "苏超",
       "status": "12/27 周日 01:45",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 4,
       "weight": 3,
       "odds": {
-        "w": 8.24,
-        "d": 5.58,
+        "w": 8.48,
+        "d": 5.66,
         "l": 1.28
       },
       "source": [
@@ -1957,9 +1895,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 2.38,
-        "d": 8.61,
-        "l": 2.15
+        "w": 2.83,
+        "d": 3.46,
+        "l": 2.78
       }
     },
     {
@@ -1973,15 +1911,15 @@
       "leagueName": "比甲",
       "leagueShort": "比甲",
       "status": "12/27 周日 03:45",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 3,
       "weight": 3,
       "odds": {
-        "w": 5.66,
-        "d": 4.28,
-        "l": 1.49
+        "w": 5.96,
+        "d": 4.4,
+        "l": 1.46
       },
       "source": [
         "北单"
@@ -1992,9 +1930,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 3.53,
-        "d": 3.05,
-        "l": 2.56
+        "w": 3.23,
+        "d": 3.37,
+        "l": 2.53
       }
     },
     {
@@ -2008,37 +1946,28 @@
       "leagueName": "英超",
       "leagueShort": "英超",
       "status": "12/27 周日 04:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 2,
       "weight": 3,
       "odds": {
         "w": 3.73,
-        "d": 3.95,
-        "l": 1.84
+        "d": 3.8,
+        "l": 1.9
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周六017",
+      "jcNum": null,
       "bdNum": 26128,
       "handicap": 1,
-      "jcSP": {
-        "w": 3.86,
-        "d": 3.8,
-        "l": 1.62
-      },
-      "jcRqSP": {
-        "w": 1.96,
-        "d": 3.6,
-        "l": 2.85
-      },
+      "jcSP": null,
+      "jcRqSP": null,
       "bdSP": {
-        "w": 2.96,
-        "d": 3.65,
-        "l": 2.56
+        "w": 2.35,
+        "d": 3.72,
+        "l": 3.25
       }
     },
     {
@@ -2052,37 +1981,28 @@
       "leagueName": "澳超",
       "leagueShort": "澳超",
       "status": "12/27 周日 15:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 3,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 1.96,
-        "d": 3.5,
-        "l": 3.5
+        "w": 1.75,
+        "d": 3.73,
+        "l": 4.26
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周日001",
+      "jcNum": null,
       "bdNum": 26128,
-      "handicap": -1,
-      "jcSP": {
-        "w": 1.76,
-        "d": 3.3,
-        "l": 3.73
-      },
-      "jcRqSP": {
-        "w": 3.52,
-        "d": 3.45,
-        "l": 1.77
-      },
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
       "bdSP": {
-        "w": 1.37,
-        "d": 3.68,
-        "l": 0.0
+        "w": 2.44,
+        "d": 3.5,
+        "l": 3.27
       }
     },
     {
@@ -2096,37 +2016,28 @@
       "leagueName": "澳超",
       "leagueShort": "澳超",
       "status": "12/27 周日 17:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 3,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 1.73,
+        "w": 1.74,
         "d": 4.12,
-        "l": 3.86
+        "l": 3.84
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周日002",
+      "jcNum": null,
       "bdNum": 26128,
       "handicap": -1,
-      "jcSP": {
-        "w": 1.66,
-        "d": 3.92,
-        "l": 3.55
-      },
-      "jcRqSP": {
-        "w": 2.9,
-        "d": 3.76,
-        "l": 1.89
-      },
+      "jcSP": null,
+      "jcRqSP": null,
       "bdSP": {
-        "w": 252.5,
-        "d": 0.0,
-        "l": 1.0
+        "w": 3.43,
+        "d": 4.05,
+        "l": 2.16
       }
     },
     {
@@ -2140,15 +2051,15 @@
       "leagueName": "葡甲",
       "leagueShort": "葡甲",
       "status": "12/27 周日 19:00",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 2,
       "weight": 3,
       "odds": {
-        "w": 2.4,
-        "d": 3.16,
-        "l": 2.67
+        "w": 2.6,
+        "d": 3.07,
+        "l": 2.53
       },
       "source": [
         "北单"
@@ -2159,9 +2070,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.71,
-        "d": 2.4,
-        "l": 0.0
+        "w": 2.74,
+        "d": 3.67,
+        "l": 2.74
       }
     },
     {
@@ -2175,15 +2086,15 @@
       "leagueName": "意乙",
       "leagueShort": "意乙",
       "status": "12/27 周日 19:30",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 2.19,
-        "d": 3.2,
-        "l": 3.16
+        "w": 2.26,
+        "d": 3.15,
+        "l": 3.08
       },
       "source": [
         "北单"
@@ -2194,9 +2105,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 95.6,
-        "d": 95.6,
-        "l": 1.02
+        "w": 2.73,
+        "d": 3.09,
+        "l": 3.21
       }
     },
     {
@@ -2210,15 +2121,15 @@
       "leagueName": "苏超",
       "leagueShort": "苏超",
       "status": "12/27 周日 20:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 1.55,
-        "d": 4.2,
-        "l": 5.06
+        "w": 1.53,
+        "d": 4.3,
+        "l": 5.21
       },
       "source": [
         "北单"
@@ -2229,9 +2140,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.0,
-        "d": 0.0,
-        "l": 0.0
+        "w": 2.16,
+        "d": 3.77,
+        "l": 3.65
       }
     },
     {
@@ -2245,15 +2156,15 @@
       "leagueName": "比甲",
       "leagueShort": "比甲",
       "status": "12/27 周日 20:30",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
+      "awayScore": 2,
       "weight": 3,
       "odds": {
-        "w": 1.83,
-        "d": 3.85,
-        "l": 3.67
+        "w": 1.9,
+        "d": 3.75,
+        "l": 3.51
       },
       "source": [
         "北单"
@@ -2264,9 +2175,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 2.46,
-        "d": 3.46,
-        "l": 3.26
+        "w": 2.88,
+        "d": 3.28,
+        "l": 2.86
       }
     },
     {
@@ -2280,37 +2191,28 @@
       "leagueName": "英超",
       "leagueShort": "英超",
       "status": "12/27 周日 22:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 3,
       "weight": 3,
       "odds": {
-        "w": 4.64,
-        "d": 4.24,
-        "l": 1.63
+        "w": 5.32,
+        "d": 4.2,
+        "l": 1.58
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周日003",
+      "jcNum": null,
       "bdNum": 26128,
       "handicap": 1,
-      "jcSP": {
-        "w": 4.55,
-        "d": 4.1,
-        "l": 1.48
-      },
-      "jcRqSP": {
-        "w": 2.2,
-        "d": 3.55,
-        "l": 2.48
-      },
+      "jcSP": null,
+      "jcRqSP": null,
       "bdSP": {
-        "w": 4.37,
-        "d": 7.29,
-        "l": 1.57
+        "w": 3.0,
+        "d": 3.39,
+        "l": 2.68
       }
     },
     {
@@ -2324,15 +2226,15 @@
       "leagueName": "意乙",
       "leagueShort": "意乙",
       "status": "12/27 周日 22:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 2.17,
-        "d": 3.13,
-        "l": 3.26
+        "w": 2.13,
+        "d": 3.1,
+        "l": 3.42
       },
       "source": [
         "北单"
@@ -2343,9 +2245,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 0.0,
-        "d": 1.0,
-        "l": 0.0
+        "w": 2.15,
+        "d": 3.15,
+        "l": 4.55
       }
     },
     {
@@ -2359,15 +2261,15 @@
       "leagueName": "意乙",
       "leagueShort": "意乙",
       "status": "12/27 周日 22:00",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 1.78,
-        "d": 3.65,
-        "l": 4.0
+        "w": 1.71,
+        "d": 3.73,
+        "l": 4.4
       },
       "source": [
         "北单"
@@ -2378,9 +2280,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 0.0,
-        "d": 22.0,
-        "l": 1.04
+        "w": 4.04,
+        "d": 3.03,
+        "l": 2.36
       }
     },
     {
@@ -2394,15 +2296,15 @@
       "leagueName": "意乙",
       "leagueShort": "意乙",
       "status": "12/27 周日 22:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 2.01,
-        "d": 3.49,
-        "l": 3.33
+        "w": 1.89,
+        "d": 3.51,
+        "l": 3.72
       },
       "source": [
         "北单"
@@ -2413,9 +2315,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.0,
-        "d": 241.0,
-        "l": 0.0
+        "w": 2.01,
+        "d": 3.48,
+        "l": 4.59
       }
     },
     {
@@ -2429,15 +2331,15 @@
       "leagueName": "意乙",
       "leagueShort": "意乙",
       "status": "12/27 周日 22:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 1.49,
-        "d": 4.26,
-        "l": 5.62
+        "w": 1.42,
+        "d": 4.36,
+        "l": 6.48
       },
       "source": [
         "北单"
@@ -2448,9 +2350,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.11,
-        "d": 10.0,
-        "l": 0.0
+        "w": 2.38,
+        "d": 2.9,
+        "l": 4.23
       }
     },
     {
@@ -2464,15 +2366,15 @@
       "leagueName": "意乙",
       "leagueShort": "意乙",
       "status": "12/27 周日 22:00",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 3,
       "weight": 3,
       "odds": {
-        "w": 2.79,
-        "d": 2.9,
-        "l": 2.62
+        "w": 3.04,
+        "d": 2.81,
+        "l": 2.5
       },
       "source": [
         "北单"
@@ -2483,9 +2385,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 22.5,
-        "d": 1.04,
-        "l": 0.0
+        "w": 3.61,
+        "d": 2.5,
+        "l": 3.08
       }
     },
     {
@@ -2499,15 +2401,15 @@
       "leagueName": "意乙",
       "leagueShort": "意乙",
       "status": "12/27 周日 22:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 3.36,
-        "d": 3.17,
-        "l": 2.12
+        "w": 2.95,
+        "d": 3.04,
+        "l": 2.41
       },
       "source": [
         "北单"
@@ -2518,9 +2420,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 0.0,
-        "d": 1.66,
-        "l": 2.5
+        "w": 3.72,
+        "d": 3.36,
+        "l": 2.3
       }
     },
     {
@@ -2534,15 +2436,15 @@
       "leagueName": "葡甲",
       "leagueShort": "葡甲",
       "status": "12/27 周日 22:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
+      "awayScore": 3,
       "weight": 3,
       "odds": {
-        "w": 2.22,
-        "d": 3.37,
-        "l": 2.77
+        "w": 2.21,
+        "d": 3.34,
+        "l": 2.85
       },
       "source": [
         "北单"
@@ -2553,9 +2455,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 0.0,
-        "d": 1.11,
-        "l": 10.0
+        "w": 2.51,
+        "d": 3.73,
+        "l": 2.98
       }
     },
     {
@@ -2569,15 +2471,15 @@
       "leagueName": "比甲",
       "leagueShort": "比甲",
       "status": "12/27 周日 23:00",
-      "statusClass": "scheduled",
-      "completed": false,
+      "statusClass": "completed",
+      "completed": true,
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 1.35,
-        "d": 5.17,
-        "l": 6.86
+        "w": 1.3,
+        "d": 5.42,
+        "l": 7.81
       },
       "source": [
         "北单"
@@ -2588,9 +2490,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.03,
-        "d": 0.0,
-        "l": 31.5
+        "w": 1.88,
+        "d": 3.73,
+        "l": 4.97
       }
     },
     {
@@ -2604,37 +2506,28 @@
       "leagueName": "葡超",
       "leagueShort": "葡超",
       "status": "12/27 周日 23:30",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 4,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 1.98,
-        "d": 3.37,
-        "l": 3.64
+        "w": 1.91,
+        "d": 3.34,
+        "l": 3.92
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周日004",
+      "jcNum": null,
       "bdNum": 26128,
-      "handicap": -1,
-      "jcSP": {
-        "w": 1.73,
-        "d": 3.25,
-        "l": 3.95
-      },
-      "jcRqSP": {
-        "w": 3.5,
-        "d": 3.35,
-        "l": 1.8
-      },
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
       "bdSP": {
-        "w": 1.33,
-        "d": 4.0,
-        "l": 0.0
+        "w": 2.01,
+        "d": 3.1,
+        "l": 5.5
       }
     },
     {
@@ -2648,15 +2541,15 @@
       "leagueName": "意乙",
       "leagueShort": "意乙",
       "status": "12/28 周一 00:15",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 3.16,
-        "d": 3.37,
-        "l": 2.12
+        "w": 2.71,
+        "d": 3.22,
+        "l": 2.49
       },
       "source": [
         "北单"
@@ -2667,9 +2560,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 0.0,
-        "d": 0.0,
-        "l": 0.0
+        "w": 3.48,
+        "d": 3.24,
+        "l": 2.47
       }
     },
     {
@@ -2683,37 +2576,28 @@
       "leagueName": "英超",
       "leagueShort": "英超",
       "status": "12/28 周一 00:30",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 2.03,
-        "d": 3.68,
-        "l": 3.33
+        "w": 1.95,
+        "d": 3.73,
+        "l": 3.58
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周日005",
+      "jcNum": null,
       "bdNum": 26128,
-      "handicap": -1,
-      "jcSP": {
-        "w": 1.95,
-        "d": 3.35,
-        "l": 3.05
-      },
-      "jcRqSP": {
-        "w": 3.85,
-        "d": 3.75,
-        "l": 1.63
-      },
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
       "bdSP": {
-        "w": 1.65,
-        "d": 3.7,
-        "l": 7.9
+        "w": 1.98,
+        "d": 3.97,
+        "l": 4.08
       }
     },
     {
@@ -2727,15 +2611,15 @@
       "leagueName": "比甲",
       "leagueShort": "比甲",
       "status": "12/28 周一 01:30",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 3,
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 1.67,
-        "d": 3.79,
-        "l": 4.56
+        "w": 1.56,
+        "d": 3.99,
+        "l": 5.25
       },
       "source": [
         "北单"
@@ -2746,9 +2630,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 2.0,
-        "d": 0.0,
-        "l": 2.0
+        "w": 2.94,
+        "d": 3.16,
+        "l": 2.9
       }
     },
     {
@@ -2762,15 +2646,15 @@
       "leagueName": "葡甲",
       "leagueShort": "葡甲",
       "status": "12/28 周一 02:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 2.11,
-        "d": 3.15,
-        "l": 3.2
+        "w": 2.2,
+        "d": 3.12,
+        "l": 3.05
       },
       "source": [
         "北单"
@@ -2781,9 +2665,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 2.0,
-        "d": 0.0,
-        "l": 2.0
+        "w": 3.09,
+        "d": 3.22,
+        "l": 2.73
       }
     },
     {
@@ -2797,15 +2681,15 @@
       "leagueName": "意乙",
       "leagueShort": "意乙",
       "status": "12/28 周一 02:30",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 2,
+      "awayScore": 3,
       "weight": 3,
       "odds": {
-        "w": 2.81,
-        "d": 3.07,
-        "l": 2.48
+        "w": 2.5,
+        "d": 2.97,
+        "l": 2.88
       },
       "source": [
         "北单"
@@ -2816,9 +2700,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 1.47,
-        "d": 3.12,
-        "l": 0.0
+        "w": 2.5,
+        "d": 3.46,
+        "l": 3.2
       }
     },
     {
@@ -2832,37 +2716,28 @@
       "leagueName": "英超",
       "leagueShort": "英超",
       "status": "12/28 周一 03:00",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 7.01,
-        "d": 4.84,
-        "l": 1.4
+        "w": 7.08,
+        "d": 4.73,
+        "l": 1.42
       },
       "source": [
-        "竞彩",
         "北单"
       ],
-      "jcNum": "周日006",
+      "jcNum": null,
       "bdNum": 26128,
       "handicap": 1,
-      "jcSP": {
-        "w": 6.9,
-        "d": 4.55,
-        "l": 1.29
-      },
-      "jcRqSP": {
-        "w": 2.85,
-        "d": 3.6,
-        "l": 1.96
-      },
+      "jcSP": null,
+      "jcRqSP": null,
       "bdSP": {
-        "w": 2.24,
-        "d": 4.63,
-        "l": 2.94
+        "w": 3.95,
+        "d": 3.09,
+        "l": 2.35
       }
     },
     {
@@ -2876,15 +2751,15 @@
       "leagueName": "葡甲",
       "leagueShort": "葡甲",
       "status": "12/28 周一 04:30",
-      "statusClass": "scheduled",
-      "completed": false,
-      "homeScore": 0,
-      "awayScore": 0,
+      "statusClass": "completed",
+      "completed": true,
+      "homeScore": 1,
+      "awayScore": 1,
       "weight": 3,
       "odds": {
-        "w": 2.17,
-        "d": 3.03,
-        "l": 3.17
+        "w": 2.26,
+        "d": 2.96,
+        "l": 3.09
       },
       "source": [
         "北单"
@@ -2895,9 +2770,9 @@
       "jcSP": null,
       "jcRqSP": null,
       "bdSP": {
-        "w": 0.0,
-        "d": 1.9,
-        "l": 2.11
+        "w": 3.01,
+        "d": 2.89,
+        "l": 3.09
       }
     },
     {
@@ -2917,9 +2792,9 @@
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 1.85,
-        "d": 3.66,
-        "l": 3.75
+        "w": 1.82,
+        "d": 3.67,
+        "l": 3.91
       },
       "source": [
         "竞彩",
@@ -2927,13 +2802,21 @@
       ],
       "jcNum": "周一001",
       "bdNum": 26128,
-      "handicap": 0,
-      "jcSP": null,
-      "jcRqSP": null,
+      "handicap": -1,
+      "jcSP": {
+        "w": 1.7,
+        "d": 3.52,
+        "l": 3.75
+      },
+      "jcRqSP": {
+        "w": 3.15,
+        "d": 3.45,
+        "l": 1.88
+      },
       "bdSP": {
-        "w": 1.0,
-        "d": 0.0,
-        "l": 0.0
+        "w": 3.14,
+        "d": 3.01,
+        "l": 2.86
       }
     },
     {
@@ -2953,9 +2836,9 @@
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 5.04,
-        "d": 3.72,
-        "l": 1.64
+        "w": 4.93,
+        "d": 3.76,
+        "l": 1.66
       },
       "source": [
         "竞彩",
@@ -2963,13 +2846,21 @@
       ],
       "jcNum": "周一002",
       "bdNum": 26128,
-      "handicap": 0,
-      "jcSP": null,
-      "jcRqSP": null,
+      "handicap": 1,
+      "jcSP": {
+        "w": 4.95,
+        "d": 3.65,
+        "l": 1.51
+      },
+      "jcRqSP": {
+        "w": 2.14,
+        "d": 3.2,
+        "l": 2.78
+      },
       "bdSP": {
-        "w": 0.0,
-        "d": 1.36,
-        "l": 3.75
+        "w": 1.19,
+        "d": 14.76,
+        "l": 10.2
       }
     },
     {
@@ -2989,9 +2880,9 @@
       "awayScore": 0,
       "weight": 3,
       "odds": {
-        "w": 2.05,
-        "d": 3.27,
-        "l": 3.53
+        "w": 2.08,
+        "d": 3.26,
+        "l": 3.49
       },
       "source": [
         "竞彩",
@@ -2999,13 +2890,21 @@
       ],
       "jcNum": "周一003",
       "bdNum": 26128,
-      "handicap": 0,
-      "jcSP": null,
-      "jcRqSP": null,
+      "handicap": -1,
+      "jcSP": {
+        "w": 1.9,
+        "d": 2.95,
+        "l": 3.65
+      },
+      "jcRqSP": {
+        "w": 4.0,
+        "d": 3.4,
+        "l": 1.68
+      },
       "bdSP": {
-        "w": 0.0,
-        "d": 1.0,
-        "l": 0.0
+        "w": 2.37,
+        "d": 3.79,
+        "l": 3.17
       }
     },
     {
@@ -3026,8 +2925,8 @@
       "weight": 3,
       "odds": {
         "w": 1.09,
-        "d": 9.93,
-        "l": 20.97
+        "d": 9.81,
+        "l": 20.4
       },
       "source": [
         "竞彩",
@@ -3035,14 +2934,824 @@
       ],
       "jcNum": "周一004",
       "bdNum": 26128,
+      "handicap": -2,
+      "jcSP": null,
+      "jcRqSP": {
+        "w": 1.86,
+        "d": 3.8,
+        "l": 2.95
+      },
+      "bdSP": {
+        "w": 3.28,
+        "d": 8.29,
+        "l": 1.74
+      }
+    },
+    {
+      "id": "fd3bc08cc",
+      "home": "墨胜利",
+      "away": "惠灵顿",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-29T16:45:00+08:00",
+      "league": "aus.1",
+      "leagueName": "澳超",
+      "leagueShort": "澳超",
+      "status": "12/29 周二 16:45",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 2.26,
+        "d": 3.46,
+        "l": 2.88
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二001",
+      "bdNum": null,
       "handicap": 0,
       "jcSP": null,
       "jcRqSP": null,
-      "bdSP": {
-        "w": 2.09,
-        "d": 49.75,
+      "bdSP": null
+    },
+    {
+      "id": "e091af108",
+      "home": "雷克瑟姆",
+      "away": "布莱克本",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T02:00:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/30 周三 02:00",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 1.77,
+        "d": 3.51,
+        "l": 4.39
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二002",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "aa15ea4f4",
+      "home": "卡沙比亚",
+      "away": "法马利康",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T02:45:00+08:00",
+      "league": "por.1",
+      "leagueName": "葡超",
+      "leagueShort": "葡超",
+      "status": "12/30 周三 02:45",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 2.99,
+        "d": 3.25,
+        "l": 2.3
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二003",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "37396b951",
+      "home": "赫尔城",
+      "away": "利兹联",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T03:30:00+08:00",
+      "league": "eng.1",
+      "leagueName": "英超",
+      "leagueShort": "英超",
+      "status": "12/30 周三 03:30",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 4.47,
+        "d": 3.52,
+        "l": 1.8
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二004",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "e63a0849f",
+      "home": "伯恩利",
+      "away": "林肯城",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T03:45:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/30 周三 03:45",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 2.19,
+        "d": 3.36,
+        "l": 3.12
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二005",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "402c71a5f",
+      "home": "米堡",
+      "away": "博尔顿",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T03:45:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/30 周三 03:45",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 1.35,
+        "d": 5.24,
+        "l": 7.04
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二006",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "7ca28f5aa",
+      "home": "诺维奇",
+      "away": "查尔顿",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T03:45:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/30 周三 03:45",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 1.48,
+        "d": 4.41,
+        "l": 5.69
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二007",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "929ea86d8",
+      "home": "斯旺西",
+      "away": "女王巡游",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T03:45:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/30 周三 03:45",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 2.21,
+        "d": 3.49,
+        "l": 2.93
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二008",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "434830bb1",
+      "home": "德比郡",
+      "away": "谢菲联",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T03:45:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/30 周三 03:45",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 3.15,
+        "d": 3.3,
+        "l": 2.18
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二009",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "c42a7abf0",
+      "home": "布城",
+      "away": "斯托克城",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T03:45:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/30 周三 03:45",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 3.0,
+        "d": 3.25,
+        "l": 2.3
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二010",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "45431022c",
+      "home": "米尔沃尔",
+      "away": "朴茨茅斯",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T03:45:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/30 周三 03:45",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 2.05,
+        "d": 3.3,
+        "l": 3.48
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二011",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "298bf9605",
+      "home": "沃特福德",
+      "away": "狼队",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T03:45:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/30 周三 03:45",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 5.82,
+        "d": 4.28,
+        "l": 1.49
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二012",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "2411bf211",
+      "home": "伯明翰",
+      "away": "卡迪夫城",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T04:00:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/30 周三 04:00",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 1.81,
+        "d": 3.94,
+        "l": 3.66
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二013",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "8d2c382d2",
+      "home": "埃弗顿",
+      "away": "曼城",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T04:15:00+08:00",
+      "league": "eng.1",
+      "leagueName": "英超",
+      "leagueShort": "英超",
+      "status": "12/30 周三 04:15",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 4.86,
+        "d": 4.15,
+        "l": 1.62
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二014",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "6c32bff1c",
+      "home": "南安普敦",
+      "away": "西汉姆联",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T04:15:00+08:00",
+      "league": "eng.2",
+      "leagueName": "英冠",
+      "leagueShort": "英冠",
+      "status": "12/30 周三 04:15",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 2.56,
+        "d": 3.65,
+        "l": 2.41
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二015",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "fbaccaa17",
+      "home": "本菲卡",
+      "away": "里斯本",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T04:45:00+08:00",
+      "league": "por.1",
+      "leagueName": "葡超",
+      "leagueShort": "葡超",
+      "status": "12/30 周三 04:45",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 1.67,
+        "d": 4.04,
+        "l": 4.28
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周二016",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "c4f507f7d",
+      "home": "布里斯班",
+      "away": "珀斯光荣",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-30T16:40:00+08:00",
+      "league": "aus.1",
+      "leagueName": "澳超",
+      "leagueShort": "澳超",
+      "status": "12/30 周三 16:40",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 1.88,
+        "d": 3.65,
+        "l": 3.67
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周三001",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "5c035a0c4",
+      "home": "曼联",
+      "away": "桑德兰",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-31T03:30:00+08:00",
+      "league": "eng.1",
+      "leagueName": "英超",
+      "leagueShort": "英超",
+      "status": "12/31 周四 03:30",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 1.58,
+        "d": 4.25,
+        "l": 5.16
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周三002",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "2eeb557be",
+      "home": "考文垂",
+      "away": "布伦特",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-31T03:30:00+08:00",
+      "league": "eng.1",
+      "leagueName": "英超",
+      "leagueShort": "英超",
+      "status": "12/31 周四 03:30",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 3.96,
+        "d": 3.92,
+        "l": 1.8
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周三003",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "98354ae59",
+      "home": "水晶宫",
+      "away": "伯恩茅斯",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-31T03:30:00+08:00",
+      "league": "eng.1",
+      "leagueName": "英超",
+      "leagueShort": "英超",
+      "status": "12/31 周四 03:30",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 3.45,
+        "d": 3.69,
         "l": 1.99
-      }
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周三004",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "836db1887",
+      "home": "纽卡斯尔",
+      "away": "诺丁汉",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-31T03:30:00+08:00",
+      "league": "eng.1",
+      "leagueName": "英超",
+      "leagueShort": "英超",
+      "status": "12/31 周四 03:30",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 2.1,
+        "d": 3.5,
+        "l": 3.33
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周三005",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "692f4359d",
+      "home": "富勒姆",
+      "away": "阿森纳",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-31T03:30:00+08:00",
+      "league": "eng.1",
+      "leagueName": "英超",
+      "leagueShort": "英超",
+      "status": "12/31 周四 03:30",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 6.25,
+        "d": 4.43,
+        "l": 1.48
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周三006",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "f9007fe18",
+      "home": "维拉",
+      "away": "利物浦",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-31T04:15:00+08:00",
+      "league": "eng.1",
+      "leagueName": "英超",
+      "leagueShort": "英超",
+      "status": "12/31 周四 04:15",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 2.56,
+        "d": 3.83,
+        "l": 2.42
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周三007",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "bfebf15b8",
+      "home": "伊维奇",
+      "away": "切尔西",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-31T04:15:00+08:00",
+      "league": "eng.1",
+      "leagueName": "英超",
+      "leagueShort": "英超",
+      "status": "12/31 周四 04:15",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 5.02,
+        "d": 4.33,
+        "l": 1.59
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周三008",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "5d3496858",
+      "home": "埃斯托里",
+      "away": "阿维卡",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-31T04:15:00+08:00",
+      "league": "por.1",
+      "leagueName": "葡超",
+      "leagueShort": "葡超",
+      "status": "12/31 周四 04:15",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 2.56,
+        "d": 3.34,
+        "l": 2.58
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周三009",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
+    },
+    {
+      "id": "3e41c36a0",
+      "home": "中央海岸",
+      "away": "墨尔本城",
+      "homeEN": "",
+      "awayEN": "",
+      "date": "2026-12-31T16:00:00+08:00",
+      "league": "aus.1",
+      "leagueName": "澳超",
+      "leagueShort": "澳超",
+      "status": "12/31 周四 16:00",
+      "statusClass": "scheduled",
+      "completed": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "weight": 3,
+      "odds": {
+        "w": 4.31,
+        "d": 3.84,
+        "l": 1.7
+      },
+      "source": [
+        "竞彩"
+      ],
+      "jcNum": "周四001",
+      "bdNum": null,
+      "handicap": 0,
+      "jcSP": null,
+      "jcRqSP": null,
+      "bdSP": null
     }
   ]
 }
