@@ -1,6 +1,6 @@
 {
   "date": "20270102",
-  "scrape_time": "2027-01-02 20:03:56",
+  "scrape_time": "2027-01-02 20:33:46",
   "source": "500.com_local",
   "total_matches": 116,
   "matches": {
@@ -108,6 +108,115 @@
           "initial_away_water": 0.95,
           "latest_home_water": 0.93,
           "latest_away_water": 0.91
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1428307": {
+      "match_name": "巴列卡诺 vs 马竞",
+      "home": "巴列卡诺",
+      "away": "马竞",
+      "league": "西甲",
+      "match_time": "01-02 21:00",
+      "jingcai_id": "周六003",
+      "beidan_id": "",
+      "fixture_id": "1428307",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            4.75,
+            4.0,
+            1.7
+          ],
+          "initial_odds": [
+            4.33,
+            3.9,
+            1.7
+          ],
+          "kelly": [
+            0.92,
+            0.95,
+            0.97
+          ],
+          "payout": 0.9535
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            4.75,
+            3.8,
+            1.62
+          ],
+          "initial_odds": [
+            3.9,
+            3.7,
+            1.75
+          ],
+          "kelly": [
+            0.92,
+            0.9,
+            0.92
+          ],
+          "payout": 0.9166
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            4.8,
+            3.9,
+            1.67
+          ],
+          "initial_odds": [
+            4.2,
+            3.9,
+            1.75
+          ],
+          "kelly": [
+            0.93,
+            0.92,
+            0.95
+          ],
+          "payout": 0.9403
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            4.75,
+            3.9,
+            1.65
+          ],
+          "initial_odds": [
+            4.2,
+            3.8,
+            1.73
+          ],
+          "kelly": [
+            0.92,
+            0.92,
+            0.94
+          ],
+          "payout": 0.932
+        },
+        "macau": {
+          "initial_handicap_str": "受半球/一球",
+          "latest_handicap_str": "受半球/一球",
+          "initial_handicap_val": -0.75,
+          "latest_handicap_val": -0.75,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "受半球/一球",
+          "latest_handicap_str": "受半球/一球",
+          "initial_handicap_val": -0.75,
+          "latest_handicap_val": -0.75,
+          "initial_home_water": 0.9,
+          "initial_away_water": 0.94,
+          "latest_home_water": 0.99,
+          "latest_away_water": 0.85
         }
       },
       "is_realtime": true,
@@ -222,115 +331,6 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
-    "1428307": {
-      "match_name": "巴列卡诺 vs 马竞",
-      "home": "巴列卡诺",
-      "away": "马竞",
-      "league": "西甲",
-      "match_time": "01-02 21:00",
-      "jingcai_id": "周六003",
-      "beidan_id": "",
-      "fixture_id": "1428307",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            5.0,
-            4.0,
-            1.65
-          ],
-          "initial_odds": [
-            4.33,
-            3.9,
-            1.7
-          ],
-          "kelly": [
-            0.96,
-            0.95,
-            0.94
-          ],
-          "payout": 0.9469
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            4.75,
-            3.8,
-            1.62
-          ],
-          "initial_odds": [
-            3.9,
-            3.7,
-            1.75
-          ],
-          "kelly": [
-            0.91,
-            0.9,
-            0.93
-          ],
-          "payout": 0.9166
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            5.0,
-            3.9,
-            1.65
-          ],
-          "initial_odds": [
-            4.2,
-            3.9,
-            1.75
-          ],
-          "kelly": [
-            0.96,
-            0.92,
-            0.94
-          ],
-          "payout": 0.9412
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            4.75,
-            3.9,
-            1.65
-          ],
-          "initial_odds": [
-            4.2,
-            3.8,
-            1.73
-          ],
-          "kelly": [
-            0.91,
-            0.92,
-            0.94
-          ],
-          "payout": 0.932
-        },
-        "macau": {
-          "initial_handicap_str": "受半球/一球",
-          "latest_handicap_str": "受半球/一球",
-          "initial_handicap_val": -0.75,
-          "latest_handicap_val": -0.75,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "受半球/一球",
-          "latest_handicap_str": "受半球/一球",
-          "initial_handicap_val": -0.75,
-          "latest_handicap_val": -0.75,
-          "initial_home_water": 0.9,
-          "initial_away_water": 0.94,
-          "latest_home_water": 1.03,
-          "latest_away_water": 0.81
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
     "1414287": {
       "match_name": "都灵 vs 威尼斯",
       "home": "都灵",
@@ -440,6 +440,115 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
+    "1420621": {
+      "match_name": "阿森纳 vs 伊普斯",
+      "home": "阿森纳",
+      "away": "伊普斯",
+      "league": "英超",
+      "match_time": "01-02 23:00",
+      "jingcai_id": "周六006",
+      "beidan_id": "",
+      "fixture_id": "1420621",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            1.14,
+            8.5,
+            17.0
+          ],
+          "initial_odds": [
+            1.14,
+            8.0,
+            15.0
+          ],
+          "kelly": [
+            0.94,
+            1.02,
+            0.9
+          ],
+          "payout": 0.9491
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            1.13,
+            7.5,
+            17.0
+          ],
+          "initial_odds": [
+            1.12,
+            8.0,
+            18.0
+          ],
+          "kelly": [
+            0.93,
+            0.9,
+            0.9
+          ],
+          "payout": 0.9284
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            1.17,
+            7.5,
+            15.0
+          ],
+          "initial_odds": [
+            1.2,
+            7.5,
+            11.0
+          ],
+          "kelly": [
+            0.97,
+            0.9,
+            0.8
+          ],
+          "payout": 0.9481
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            1.15,
+            7.5,
+            17.0
+          ],
+          "initial_odds": [
+            1.14,
+            8.0,
+            15.0
+          ],
+          "kelly": [
+            0.95,
+            0.9,
+            0.9
+          ],
+          "payout": 0.9419
+        },
+        "macau": {
+          "initial_handicap_str": "两球",
+          "latest_handicap_str": "两球",
+          "initial_handicap_val": 2.0,
+          "latest_handicap_val": 2.0,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "两球",
+          "latest_handicap_str": "两球",
+          "initial_handicap_val": 2.0,
+          "latest_handicap_val": 2.0,
+          "initial_home_water": 0.94,
+          "initial_away_water": 0.9,
+          "latest_home_water": 0.83,
+          "latest_away_water": 1.01
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
     "1414297": {
       "match_name": "佛罗伦萨 vs 拉齐奥",
       "home": "佛罗伦萨",
@@ -463,8 +572,8 @@
             2.35
           ],
           "kelly": [
-            0.97,
-            0.97,
+            0.96,
+            0.96,
             0.93
           ],
           "payout": 0.9479
@@ -483,7 +592,7 @@
           ],
           "kelly": [
             0.91,
-            0.97,
+            0.96,
             0.93
           ],
           "payout": 0.9326
@@ -503,7 +612,7 @@
           "kelly": [
             0.94,
             0.94,
-            0.95
+            0.96
           ],
           "payout": 0.9458
         },
@@ -549,115 +658,6 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
-    "1420621": {
-      "match_name": "阿森纳 vs 伊普斯",
-      "home": "阿森纳",
-      "away": "伊普斯",
-      "league": "英超",
-      "match_time": "01-02 23:00",
-      "jingcai_id": "周六006",
-      "beidan_id": "",
-      "fixture_id": "1420621",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            1.14,
-            8.5,
-            17.0
-          ],
-          "initial_odds": [
-            1.14,
-            8.0,
-            15.0
-          ],
-          "kelly": [
-            0.94,
-            1.01,
-            0.9
-          ],
-          "payout": 0.9491
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            1.13,
-            7.5,
-            17.0
-          ],
-          "initial_odds": [
-            1.12,
-            8.0,
-            18.0
-          ],
-          "kelly": [
-            0.94,
-            0.89,
-            0.9
-          ],
-          "payout": 0.9284
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            1.17,
-            8.0,
-            15.0
-          ],
-          "initial_odds": [
-            1.2,
-            7.5,
-            11.0
-          ],
-          "kelly": [
-            0.97,
-            0.95,
-            0.79
-          ],
-          "payout": 0.9557
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            1.15,
-            7.5,
-            17.0
-          ],
-          "initial_odds": [
-            1.14,
-            8.0,
-            15.0
-          ],
-          "kelly": [
-            0.95,
-            0.89,
-            0.9
-          ],
-          "payout": 0.9419
-        },
-        "macau": {
-          "initial_handicap_str": "两球",
-          "latest_handicap_str": "两球",
-          "initial_handicap_val": 2.0,
-          "latest_handicap_val": 2.0,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "两球",
-          "latest_handicap_str": "两球",
-          "initial_handicap_val": 2.0,
-          "latest_handicap_val": 2.0,
-          "initial_home_water": 0.94,
-          "initial_away_water": 0.9,
-          "latest_home_water": 0.83,
-          "latest_away_water": 1.01
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
     "1420623": {
       "match_name": "布伦特 vs 水晶宫",
       "home": "布伦特",
@@ -683,7 +683,7 @@
           "kelly": [
             0.95,
             0.93,
-            1.0
+            1.01
           ],
           "payout": 0.9525
         },
@@ -760,8 +760,8 @@
           "latest_handicap_val": 1.0,
           "initial_home_water": 0.8,
           "initial_away_water": 1.04,
-          "latest_home_water": 0.95,
-          "latest_away_water": 0.89
+          "latest_home_water": 0.92,
+          "latest_away_water": 0.92
         }
       },
       "is_realtime": true,
@@ -792,7 +792,7 @@
           "kelly": [
             0.93,
             1.06,
-            1.02
+            1.03
           ],
           "payout": 0.9579
         },
@@ -811,7 +811,7 @@
           "kelly": [
             0.93,
             0.92,
-            0.93
+            0.94
           ],
           "payout": 0.9315
         },
@@ -830,7 +830,7 @@
           "kelly": [
             0.96,
             0.92,
-            0.74
+            0.75
           ],
           "payout": 0.9269
         },
@@ -849,28 +849,28 @@
           "kelly": [
             0.96,
             0.85,
-            0.88
+            0.89
           ],
           "payout": 0.9329
         },
         "macau": {
           "initial_handicap_str": "球半/两球",
-          "latest_handicap_str": "两球升",
+          "latest_handicap_str": "球半/两球",
           "initial_handicap_val": 1.75,
-          "latest_handicap_val": 2.0,
+          "latest_handicap_val": 1.75,
           "handicap_path": []
         }
       },
       "asian_handicap": {
         "macau": {
           "initial_handicap_str": "球半/两球",
-          "latest_handicap_str": "两球升",
+          "latest_handicap_str": "球半/两球",
           "initial_handicap_val": 1.75,
-          "latest_handicap_val": 2.0,
+          "latest_handicap_val": 1.75,
           "initial_home_water": 0.88,
           "initial_away_water": 0.96,
-          "latest_home_water": 1.05,
-          "latest_away_water": 0.79
+          "latest_home_water": 0.83,
+          "latest_away_water": 1.01
         }
       },
       "is_realtime": true,
@@ -899,7 +899,7 @@
             3.7
           ],
           "kelly": [
-            0.96,
+            0.95,
             0.94,
             0.95
           ],
@@ -937,7 +937,7 @@
             3.9
           ],
           "kelly": [
-            0.96,
+            0.95,
             0.94,
             0.87
           ],
@@ -1017,9 +1017,9 @@
         "weide": {
           "name": "weide",
           "latest_odds": [
-            1.85,
+            1.83,
             3.4,
-            4.1
+            4.2
           ],
           "initial_odds": [
             2.0,
@@ -1027,16 +1027,16 @@
             3.7
           ],
           "kelly": [
+            0.92,
             0.93,
-            0.93,
-            0.92
+            0.94
           ],
-          "payout": 0.9272
+          "payout": 0.9271
         },
         "libo": {
           "name": "libo",
           "latest_odds": [
-            1.91,
+            1.85,
             3.4,
             4.2
           ],
@@ -1046,11 +1046,11 @@
             3.9
           ],
           "kelly": [
-            0.96,
+            0.93,
             0.93,
             0.94
           ],
-          "payout": 0.9472
+          "payout": 0.9322
         },
         "william_hill": {
           "name": "william_hill",
@@ -1067,7 +1067,7 @@
           "kelly": [
             0.93,
             0.93,
-            0.9
+            0.89
           ],
           "payout": 0.9219
         },
@@ -1089,6 +1089,115 @@
           "initial_away_water": 0.9,
           "latest_home_water": 0.88,
           "latest_away_water": 0.96
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1428304": {
+      "match_name": "莱万特 vs 巴伦西亚",
+      "home": "莱万特",
+      "away": "巴伦西亚",
+      "league": "西甲",
+      "match_time": "01-02 23:15",
+      "jingcai_id": "周六011",
+      "beidan_id": "",
+      "fixture_id": "1428304",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            2.63,
+            3.25,
+            2.7
+          ],
+          "initial_odds": [
+            2.4,
+            3.4,
+            2.75
+          ],
+          "kelly": [
+            0.93,
+            0.96,
+            0.94
+          ],
+          "payout": 0.9449
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            2.55,
+            3.2,
+            2.6
+          ],
+          "initial_odds": [
+            2.38,
+            3.25,
+            2.8
+          ],
+          "kelly": [
+            0.91,
+            0.94,
+            0.91
+          ],
+          "payout": 0.918
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            2.62,
+            3.2,
+            2.7
+          ],
+          "initial_odds": [
+            2.6,
+            3.4,
+            2.62
+          ],
+          "kelly": [
+            0.93,
+            0.94,
+            0.94
+          ],
+          "payout": 0.9394
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            2.63,
+            3.1,
+            2.63
+          ],
+          "initial_odds": [
+            2.4,
+            3.3,
+            2.75
+          ],
+          "kelly": [
+            0.93,
+            0.91,
+            0.92
+          ],
+          "payout": 0.9233
+        },
+        "macau": {
+          "initial_handicap_str": "平手",
+          "latest_handicap_str": "平手",
+          "initial_handicap_val": 0.0,
+          "latest_handicap_val": 0.0,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "平手",
+          "latest_handicap_str": "平手",
+          "initial_handicap_val": 0.0,
+          "latest_handicap_val": 0.0,
+          "initial_home_water": 0.84,
+          "initial_away_water": 1.0,
+          "latest_home_water": 0.9,
+          "latest_away_water": 0.94
         }
       },
       "is_realtime": true,
@@ -1203,110 +1312,110 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
-    "1428304": {
-      "match_name": "莱万特 vs 巴伦西亚",
-      "home": "莱万特",
-      "away": "巴伦西亚",
-      "league": "西甲",
-      "match_time": "01-02 23:15",
-      "jingcai_id": "周六011",
+    "1420622": {
+      "match_name": "伯恩茅斯 vs 维拉",
+      "home": "伯恩茅斯",
+      "away": "维拉",
+      "league": "英超",
+      "match_time": "01-03 01:30",
+      "jingcai_id": "周六014",
       "beidan_id": "",
-      "fixture_id": "1428304",
+      "fixture_id": "1420622",
       "companies": {
         "bet365": {
           "name": "bet365",
           "latest_odds": [
-            2.63,
-            3.25,
-            2.7
+            2.15,
+            3.7,
+            3.2
           ],
           "initial_odds": [
-            2.4,
+            2.3,
             3.4,
-            2.75
+            2.8
           ],
           "kelly": [
-            0.93,
-            0.96,
+            0.95,
+            0.97,
             0.95
           ],
-          "payout": 0.9449
+          "payout": 0.9543
         },
         "weide": {
           "name": "weide",
           "latest_odds": [
-            2.55,
-            3.2,
-            2.6
+            2.1,
+            3.6,
+            3.13
           ],
           "initial_odds": [
-            2.38,
-            3.25,
-            2.8
+            2.25,
+            3.5,
+            2.88
           ],
           "kelly": [
-            0.9,
+            0.93,
             0.94,
-            0.92
+            0.93
           ],
-          "payout": 0.918
+          "payout": 0.9316
         },
         "libo": {
           "name": "libo",
           "latest_odds": [
-            2.62,
-            3.2,
-            2.7
+            2.1,
+            3.6,
+            3.2
           ],
           "initial_odds": [
-            2.6,
-            3.4,
-            2.62
+            2.25,
+            3.6,
+            2.9
           ],
           "kelly": [
-            0.92,
+            0.93,
             0.94,
             0.95
           ],
-          "payout": 0.9394
+          "payout": 0.9377
         },
         "william_hill": {
           "name": "william_hill",
           "latest_odds": [
-            2.63,
-            3.1,
-            2.63
+            2.1,
+            3.4,
+            3.3
           ],
           "initial_odds": [
-            2.4,
-            3.3,
-            2.75
+            2.25,
+            3.4,
+            2.88
           ],
           "kelly": [
             0.93,
-            0.91,
-            0.93
+            0.89,
+            0.98
           ],
-          "payout": 0.9233
+          "payout": 0.9317
         },
         "macau": {
-          "initial_handicap_str": "平手",
-          "latest_handicap_str": "平手",
-          "initial_handicap_val": 0.0,
-          "latest_handicap_val": 0.0,
+          "initial_handicap_str": "平手/半球",
+          "latest_handicap_str": "平手/半球",
+          "initial_handicap_val": 0.25,
+          "latest_handicap_val": 0.25,
           "handicap_path": []
         }
       },
       "asian_handicap": {
         "macau": {
-          "initial_handicap_str": "平手",
-          "latest_handicap_str": "平手",
-          "initial_handicap_val": 0.0,
-          "latest_handicap_val": 0.0,
-          "initial_home_water": 0.84,
-          "initial_away_water": 1.0,
-          "latest_home_water": 0.9,
-          "latest_away_water": 0.94
+          "initial_handicap_str": "平手/半球",
+          "latest_handicap_str": "平手/半球",
+          "initial_handicap_val": 0.25,
+          "latest_handicap_val": 0.25,
+          "initial_home_water": 0.94,
+          "initial_away_water": 0.9,
+          "latest_home_water": 0.86,
+          "latest_away_water": 0.98
         }
       },
       "is_realtime": true,
@@ -1325,9 +1434,9 @@
         "bet365": {
           "name": "bet365",
           "latest_odds": [
-            1.38,
+            1.4,
             5.75,
-            6.5
+            6.0
           ],
           "initial_odds": [
             1.38,
@@ -1335,11 +1444,11 @@
             6.5
           ],
           "kelly": [
-            0.93,
+            0.95,
             0.96,
-            1.01
+            0.93
           ],
-          "payout": 0.9502
+          "payout": 0.948
         },
         "weide": {
           "name": "weide",
@@ -1416,115 +1525,6 @@
           "initial_away_water": 1.01,
           "latest_home_water": 0.91,
           "latest_away_water": 0.93
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1420622": {
-      "match_name": "伯恩茅斯 vs 维拉",
-      "home": "伯恩茅斯",
-      "away": "维拉",
-      "league": "英超",
-      "match_time": "01-03 01:30",
-      "jingcai_id": "周六014",
-      "beidan_id": "",
-      "fixture_id": "1420622",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            2.15,
-            3.7,
-            3.2
-          ],
-          "initial_odds": [
-            2.3,
-            3.4,
-            2.8
-          ],
-          "kelly": [
-            0.95,
-            0.97,
-            0.94
-          ],
-          "payout": 0.9543
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            2.1,
-            3.6,
-            3.13
-          ],
-          "initial_odds": [
-            2.25,
-            3.5,
-            2.88
-          ],
-          "kelly": [
-            0.93,
-            0.94,
-            0.92
-          ],
-          "payout": 0.9316
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            2.1,
-            3.6,
-            3.2
-          ],
-          "initial_odds": [
-            2.25,
-            3.6,
-            2.9
-          ],
-          "kelly": [
-            0.93,
-            0.94,
-            0.94
-          ],
-          "payout": 0.9377
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            2.1,
-            3.4,
-            3.3
-          ],
-          "initial_odds": [
-            2.25,
-            3.4,
-            2.88
-          ],
-          "kelly": [
-            0.93,
-            0.89,
-            0.97
-          ],
-          "payout": 0.9317
-        },
-        "macau": {
-          "initial_handicap_str": "平手/半球",
-          "latest_handicap_str": "平手/半球",
-          "initial_handicap_val": 0.25,
-          "latest_handicap_val": 0.25,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "平手/半球",
-          "latest_handicap_str": "平手/半球",
-          "initial_handicap_val": 0.25,
-          "latest_handicap_val": 0.25,
-          "initial_home_water": 0.94,
-          "initial_away_water": 0.9,
-          "latest_home_water": 0.86,
-          "latest_away_water": 0.98
         }
       },
       "is_realtime": true,
@@ -1748,224 +1748,6 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
-    "1415210": {
-      "match_name": "图卢兹 vs 昂热",
-      "home": "图卢兹",
-      "away": "昂热",
-      "league": "法甲",
-      "match_time": "01-03 04:00",
-      "jingcai_id": "周六018",
-      "beidan_id": "",
-      "fixture_id": "1415210",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            1.48,
-            4.5,
-            6.5
-          ],
-          "initial_odds": [
-            1.5,
-            4.33,
-            5.75
-          ],
-          "kelly": [
-            0.94,
-            0.94,
-            1.0
-          ],
-          "payout": 0.9508
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            1.44,
-            4.33,
-            6.0
-          ],
-          "initial_odds": [
-            1.45,
-            4.33,
-            6.0
-          ],
-          "kelly": [
-            0.92,
-            0.91,
-            0.93
-          ],
-          "payout": 0.9157
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            1.5,
-            4.5,
-            6.0
-          ],
-          "initial_odds": [
-            1.5,
-            4.4,
-            5.75
-          ],
-          "kelly": [
-            0.95,
-            0.94,
-            0.93
-          ],
-          "payout": 0.9474
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            1.44,
-            4.2,
-            6.0
-          ],
-          "initial_odds": [
-            1.5,
-            4.2,
-            5.0
-          ],
-          "kelly": [
-            0.92,
-            0.88,
-            0.93
-          ],
-          "payout": 0.9097
-        },
-        "macau": {
-          "initial_handicap_str": "一球",
-          "latest_handicap_str": "一球",
-          "initial_handicap_val": 1.0,
-          "latest_handicap_val": 1.0,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "一球",
-          "latest_handicap_str": "一球",
-          "initial_handicap_val": 1.0,
-          "latest_handicap_val": 1.0,
-          "initial_home_water": 0.81,
-          "initial_away_water": 1.03,
-          "latest_home_water": 0.8,
-          "latest_away_water": 1.04
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1415211": {
-      "match_name": "特鲁瓦 vs 雷恩",
-      "home": "特鲁瓦",
-      "away": "雷恩",
-      "league": "法甲",
-      "match_time": "01-03 04:00",
-      "jingcai_id": "周六019",
-      "beidan_id": "",
-      "fixture_id": "1415211",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            3.5,
-            3.9,
-            1.95
-          ],
-          "initial_odds": [
-            4.1,
-            3.9,
-            1.73
-          ],
-          "kelly": [
-            0.95,
-            0.96,
-            0.94
-          ],
-          "payout": 0.9479
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            3.4,
-            3.8,
-            1.87
-          ],
-          "initial_odds": [
-            3.4,
-            3.6,
-            1.93
-          ],
-          "kelly": [
-            0.92,
-            0.93,
-            0.9
-          ],
-          "payout": 0.9157
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            3.4,
-            3.8,
-            1.95
-          ],
-          "initial_odds": [
-            3.3,
-            3.8,
-            2.0
-          ],
-          "kelly": [
-            0.92,
-            0.93,
-            0.94
-          ],
-          "payout": 0.9345
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            3.4,
-            3.6,
-            1.95
-          ],
-          "initial_odds": [
-            3.6,
-            3.7,
-            1.85
-          ],
-          "kelly": [
-            0.92,
-            0.88,
-            0.94
-          ],
-          "payout": 0.9219
-        },
-        "macau": {
-          "initial_handicap_str": "受半球",
-          "latest_handicap_str": "受半球",
-          "initial_handicap_val": -0.5,
-          "latest_handicap_val": -0.5,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "受半球",
-          "latest_handicap_str": "受半球",
-          "initial_handicap_val": -0.5,
-          "latest_handicap_val": -0.5,
-          "initial_home_water": 0.86,
-          "initial_away_water": 0.98,
-          "latest_home_water": 0.91,
-          "latest_away_water": 0.93
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
     "1428303": {
       "match_name": "西班牙人 vs 巴萨",
       "home": "西班牙人",
@@ -2075,110 +1857,110 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
-    "1415208": {
-      "match_name": "摩纳哥 vs 尼斯",
-      "home": "摩纳哥",
-      "away": "尼斯",
+    "1415210": {
+      "match_name": "图卢兹 vs 昂热",
+      "home": "图卢兹",
+      "away": "昂热",
       "league": "法甲",
       "match_time": "01-03 04:00",
-      "jingcai_id": "周六021",
+      "jingcai_id": "周六018",
       "beidan_id": "",
-      "fixture_id": "1415208",
+      "fixture_id": "1415210",
       "companies": {
         "bet365": {
           "name": "bet365",
           "latest_odds": [
-            2.0,
-            3.6,
-            3.6
+            1.5,
+            4.5,
+            6.25
           ],
           "initial_odds": [
-            1.73,
-            3.9,
-            4.2
+            1.5,
+            4.33,
+            5.75
           ],
           "kelly": [
             0.95,
             0.95,
-            0.95
+            0.99
           ],
-          "payout": 0.9474
+          "payout": 0.9534
         },
         "weide": {
           "name": "weide",
           "latest_odds": [
-            1.95,
-            3.5,
-            3.4
+            1.45,
+            4.33,
+            6.0
           ],
           "initial_odds": [
-            1.9,
-            3.6,
-            3.5
+            1.45,
+            4.33,
+            6.0
           ],
           "kelly": [
-            0.92,
-            0.92,
-            0.9
+            0.91,
+            0.91,
+            0.95
           ],
-          "payout": 0.9152
+          "payout": 0.9197
         },
         "libo": {
           "name": "libo",
           "latest_odds": [
-            2.0,
-            3.5,
-            3.6
+            1.5,
+            4.4,
+            5.75
           ],
           "initial_odds": [
-            1.95,
-            3.7,
-            3.5
+            1.5,
+            4.4,
+            5.75
           ],
           "kelly": [
             0.95,
-            0.92,
-            0.95
+            0.93,
+            0.91
           ],
-          "payout": 0.9403
+          "payout": 0.9365
         },
         "william_hill": {
           "name": "william_hill",
           "latest_odds": [
-            2.05,
-            3.5,
-            3.25
+            1.44,
+            4.2,
+            6.0
           ],
           "initial_odds": [
-            1.95,
-            3.5,
-            3.5
+            1.5,
+            4.2,
+            5.0
           ],
           "kelly": [
-            0.97,
-            0.92,
-            0.86
+            0.91,
+            0.89,
+            0.95
           ],
-          "payout": 0.9249
+          "payout": 0.9097
         },
         "macau": {
-          "initial_handicap_str": "半球",
-          "latest_handicap_str": "半球",
-          "initial_handicap_val": 0.5,
-          "latest_handicap_val": 0.5,
+          "initial_handicap_str": "一球",
+          "latest_handicap_str": "一球",
+          "initial_handicap_val": 1.0,
+          "latest_handicap_val": 1.0,
           "handicap_path": []
         }
       },
       "asian_handicap": {
         "macau": {
-          "initial_handicap_str": "半球",
-          "latest_handicap_str": "半球",
-          "initial_handicap_val": 0.5,
-          "latest_handicap_val": 0.5,
-          "initial_home_water": 0.95,
-          "initial_away_water": 0.89,
-          "latest_home_water": 1.05,
-          "latest_away_water": 0.79
+          "initial_handicap_str": "一球",
+          "latest_handicap_str": "一球",
+          "initial_handicap_val": 1.0,
+          "latest_handicap_val": 1.0,
+          "initial_home_water": 0.81,
+          "initial_away_water": 1.03,
+          "latest_home_water": 0.81,
+          "latest_away_water": 1.03
         }
       },
       "is_realtime": true,
@@ -2197,9 +1979,9 @@
         "bet365": {
           "name": "bet365",
           "latest_odds": [
-            1.7,
-            3.6,
-            5.5
+            1.62,
+            3.75,
+            5.75
           ],
           "initial_odds": [
             1.9,
@@ -2207,11 +1989,11 @@
             4.0
           ],
           "kelly": [
-            0.97,
-            0.91,
-            0.97
+            0.92,
+            0.95,
+            1.01
           ],
-          "payout": 0.9544
+          "payout": 0.9453
         },
         "weide": {
           "name": "weide",
@@ -2293,6 +2075,224 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
+    "1415211": {
+      "match_name": "特鲁瓦 vs 雷恩",
+      "home": "特鲁瓦",
+      "away": "雷恩",
+      "league": "法甲",
+      "match_time": "01-03 04:00",
+      "jingcai_id": "周六019",
+      "beidan_id": "",
+      "fixture_id": "1415211",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            3.5,
+            3.9,
+            1.95
+          ],
+          "initial_odds": [
+            4.1,
+            3.9,
+            1.73
+          ],
+          "kelly": [
+            0.95,
+            0.96,
+            0.94
+          ],
+          "payout": 0.9479
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            3.3,
+            3.8,
+            1.91
+          ],
+          "initial_odds": [
+            3.4,
+            3.6,
+            1.93
+          ],
+          "kelly": [
+            0.9,
+            0.93,
+            0.92
+          ],
+          "payout": 0.9176
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            3.4,
+            3.8,
+            1.95
+          ],
+          "initial_odds": [
+            3.3,
+            3.8,
+            2.0
+          ],
+          "kelly": [
+            0.92,
+            0.93,
+            0.94
+          ],
+          "payout": 0.9345
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            3.4,
+            3.6,
+            1.95
+          ],
+          "initial_odds": [
+            3.6,
+            3.7,
+            1.85
+          ],
+          "kelly": [
+            0.92,
+            0.88,
+            0.94
+          ],
+          "payout": 0.9219
+        },
+        "macau": {
+          "initial_handicap_str": "受半球",
+          "latest_handicap_str": "受半球",
+          "initial_handicap_val": -0.5,
+          "latest_handicap_val": -0.5,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "受半球",
+          "latest_handicap_str": "受半球",
+          "initial_handicap_val": -0.5,
+          "latest_handicap_val": -0.5,
+          "initial_home_water": 0.86,
+          "initial_away_water": 0.98,
+          "latest_home_water": 0.91,
+          "latest_away_water": 0.93
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1415208": {
+      "match_name": "摩纳哥 vs 尼斯",
+      "home": "摩纳哥",
+      "away": "尼斯",
+      "league": "法甲",
+      "match_time": "01-03 04:00",
+      "jingcai_id": "周六021",
+      "beidan_id": "",
+      "fixture_id": "1415208",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            2.05,
+            3.6,
+            3.5
+          ],
+          "initial_odds": [
+            1.73,
+            3.9,
+            4.2
+          ],
+          "kelly": [
+            0.96,
+            0.95,
+            0.94
+          ],
+          "payout": 0.9512
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            2.0,
+            3.5,
+            3.3
+          ],
+          "initial_odds": [
+            1.9,
+            3.6,
+            3.5
+          ],
+          "kelly": [
+            0.94,
+            0.92,
+            0.88
+          ],
+          "payout": 0.9185
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            2.05,
+            3.5,
+            3.4
+          ],
+          "initial_odds": [
+            1.95,
+            3.7,
+            3.5
+          ],
+          "kelly": [
+            0.96,
+            0.92,
+            0.91
+          ],
+          "payout": 0.9366
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            1.95,
+            3.4,
+            3.5
+          ],
+          "initial_odds": [
+            1.95,
+            3.5,
+            3.5
+          ],
+          "kelly": [
+            0.91,
+            0.9,
+            0.94
+          ],
+          "payout": 0.9152
+        },
+        "macau": {
+          "initial_handicap_str": "半球",
+          "latest_handicap_str": "半球",
+          "initial_handicap_val": 0.5,
+          "latest_handicap_val": 0.5,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "半球",
+          "latest_handicap_str": "半球",
+          "initial_handicap_val": 0.5,
+          "latest_handicap_val": 0.5,
+          "initial_home_water": 0.95,
+          "initial_away_water": 0.89,
+          "latest_home_water": 1.06,
+          "latest_away_water": 0.78
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
     "1438294": {
       "match_name": "里斯本 vs 圣克拉拉",
       "home": "里斯本",
@@ -2326,7 +2326,7 @@
           "name": "weide",
           "latest_odds": [
             1.33,
-            4.75,
+            4.6,
             7.5
           ],
           "initial_odds": [
@@ -2336,10 +2336,10 @@
           ],
           "kelly": [
             0.92,
-            0.9,
+            0.87,
             0.91
           ],
-          "payout": 0.9126
+          "payout": 0.9069
         },
         "libo": {
           "name": "libo",
@@ -2511,115 +2511,6 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
-    "1428310": {
-      "match_name": "比利亚雷 vs 塞维利亚",
-      "home": "比利亚雷",
-      "away": "塞维利亚",
-      "league": "西甲",
-      "match_time": "01-03 21:00",
-      "jingcai_id": "周日003",
-      "beidan_id": "",
-      "fixture_id": "1428310",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            1.9,
-            3.9,
-            3.6
-          ],
-          "initial_odds": [
-            1.8,
-            3.8,
-            3.9
-          ],
-          "kelly": [
-            0.94,
-            0.96,
-            0.93
-          ],
-          "payout": 0.9429
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            1.85,
-            3.75,
-            3.5
-          ],
-          "initial_odds": [
-            1.85,
-            3.6,
-            3.7
-          ],
-          "kelly": [
-            0.91,
-            0.92,
-            0.91
-          ],
-          "payout": 0.915
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            1.91,
-            3.9,
-            3.6
-          ],
-          "initial_odds": [
-            1.95,
-            3.75,
-            3.5
-          ],
-          "kelly": [
-            0.94,
-            0.96,
-            0.93
-          ],
-          "payout": 0.9454
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            1.91,
-            3.7,
-            3.6
-          ],
-          "initial_odds": [
-            1.85,
-            3.7,
-            3.8
-          ],
-          "kelly": [
-            0.94,
-            0.91,
-            0.93
-          ],
-          "payout": 0.9332
-        },
-        "macau": {
-          "initial_handicap_str": "半球",
-          "latest_handicap_str": "半球",
-          "initial_handicap_val": 0.5,
-          "latest_handicap_val": 0.5,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "半球",
-          "latest_handicap_str": "半球",
-          "initial_handicap_val": 0.5,
-          "latest_handicap_val": 0.5,
-          "initial_home_water": 0.93,
-          "initial_away_water": 0.91,
-          "latest_home_water": 0.89,
-          "latest_away_water": 0.95
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
     "1414316": {
       "match_name": "国际米兰 vs 萨索洛",
       "home": "国际米兰",
@@ -2724,6 +2615,115 @@
           "initial_away_water": 0.85,
           "latest_home_water": 1.02,
           "latest_away_water": 0.82
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1428310": {
+      "match_name": "比利亚雷 vs 塞维利亚",
+      "home": "比利亚雷",
+      "away": "塞维利亚",
+      "league": "西甲",
+      "match_time": "01-03 21:00",
+      "jingcai_id": "周日003",
+      "beidan_id": "",
+      "fixture_id": "1428310",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            1.9,
+            3.9,
+            3.6
+          ],
+          "initial_odds": [
+            1.8,
+            3.8,
+            3.9
+          ],
+          "kelly": [
+            0.94,
+            0.96,
+            0.93
+          ],
+          "payout": 0.9429
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            1.85,
+            3.75,
+            3.5
+          ],
+          "initial_odds": [
+            1.85,
+            3.6,
+            3.7
+          ],
+          "kelly": [
+            0.91,
+            0.92,
+            0.91
+          ],
+          "payout": 0.915
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            1.91,
+            3.9,
+            3.6
+          ],
+          "initial_odds": [
+            1.95,
+            3.75,
+            3.5
+          ],
+          "kelly": [
+            0.94,
+            0.96,
+            0.93
+          ],
+          "payout": 0.9454
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            1.91,
+            3.7,
+            3.6
+          ],
+          "initial_odds": [
+            1.85,
+            3.7,
+            3.8
+          ],
+          "kelly": [
+            0.94,
+            0.91,
+            0.93
+          ],
+          "payout": 0.9332
+        },
+        "macau": {
+          "initial_handicap_str": "半球",
+          "latest_handicap_str": "半球",
+          "initial_handicap_val": 0.5,
+          "latest_handicap_val": 0.5,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "半球",
+          "latest_handicap_str": "半球",
+          "initial_handicap_val": 0.5,
+          "latest_handicap_val": 0.5,
+          "initial_home_water": 0.93,
+          "initial_away_water": 0.91,
+          "latest_home_water": 0.89,
+          "latest_away_water": 0.95
         }
       },
       "is_realtime": true,
@@ -3165,115 +3165,6 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
-    "1438275": {
-      "match_name": "摩雷伦斯 vs 维塞乌",
-      "home": "摩雷伦斯",
-      "away": "维塞乌",
-      "league": "葡超",
-      "match_time": "01-03 23:30",
-      "jingcai_id": "周日008",
-      "beidan_id": "",
-      "fixture_id": "1438275",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            2.6,
-            3.25,
-            2.7
-          ],
-          "initial_odds": [
-            2.65,
-            3.25,
-            2.5
-          ],
-          "kelly": [
-            0.94,
-            0.95,
-            0.93
-          ],
-          "payout": 0.941
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            2.5,
-            3.2,
-            2.63
-          ],
-          "initial_odds": [
-            2.7,
-            3.13,
-            2.5
-          ],
-          "kelly": [
-            0.91,
-            0.93,
-            0.91
-          ],
-          "payout": 0.9151
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            2.6,
-            3.25,
-            2.7
-          ],
-          "initial_odds": [
-            2.6,
-            3.25,
-            2.7
-          ],
-          "kelly": [
-            0.94,
-            0.95,
-            0.93
-          ],
-          "payout": 0.941
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            2.5,
-            3.0,
-            2.8
-          ],
-          "initial_odds": [
-            2.5,
-            3.0,
-            2.8
-          ],
-          "kelly": [
-            0.91,
-            0.88,
-            0.97
-          ],
-          "payout": 0.917
-        },
-        "macau": {
-          "initial_handicap_str": "平手",
-          "latest_handicap_str": "平手",
-          "initial_handicap_val": 0.0,
-          "latest_handicap_val": 0.0,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "平手",
-          "latest_handicap_str": "平手",
-          "initial_handicap_val": 0.0,
-          "latest_handicap_val": 0.0,
-          "initial_home_water": 0.82,
-          "initial_away_water": 0.96,
-          "latest_home_water": 0.82,
-          "latest_away_water": 0.96
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
     "1415209": {
       "match_name": "巴黎FC vs 勒阿弗尔",
       "home": "巴黎FC",
@@ -3383,219 +3274,110 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
-    "1420633": {
-      "match_name": "曼城 vs 热刺",
-      "home": "曼城",
-      "away": "热刺",
-      "league": "英超",
-      "match_time": "01-04 00:30",
-      "jingcai_id": "周日011",
+    "1438275": {
+      "match_name": "摩雷伦斯 vs 维塞乌",
+      "home": "摩雷伦斯",
+      "away": "维塞乌",
+      "league": "葡超",
+      "match_time": "01-03 23:30",
+      "jingcai_id": "周日008",
       "beidan_id": "",
-      "fixture_id": "1420633",
+      "fixture_id": "1438275",
       "companies": {
         "bet365": {
           "name": "bet365",
           "latest_odds": [
-            1.65,
-            4.1,
-            4.75
+            2.6,
+            3.25,
+            2.7
           ],
           "initial_odds": [
-            1.6,
-            4.2,
-            5.0
+            2.65,
+            3.25,
+            2.5
           ],
           "kelly": [
-            0.93,
+            0.94,
             0.95,
-            0.97
+            0.93
           ],
-          "payout": 0.943
+          "payout": 0.941
         },
         "weide": {
           "name": "weide",
           "latest_odds": [
-            1.65,
-            4.0,
-            4.6
+            2.5,
+            3.2,
+            2.63
           ],
           "initial_odds": [
-            1.57,
-            4.33,
-            5.0
+            2.7,
+            3.13,
+            2.5
           ],
           "kelly": [
+            0.91,
             0.93,
-            0.93,
-            0.94
-          ],
-          "payout": 0.9316
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            1.67,
-            4.0,
-            4.6
-          ],
-          "initial_odds": [
-            1.6,
-            4.33,
-            4.8
-          ],
-          "kelly": [
-            0.94,
-            0.93,
-            0.94
-          ],
-          "payout": 0.9379
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            1.67,
-            4.0,
-            4.5
-          ],
-          "initial_odds": [
-            1.62,
-            4.0,
-            4.8
-          ],
-          "kelly": [
-            0.94,
-            0.93,
-            0.92
-          ],
-          "payout": 0.9337
-        },
-        "macau": {
-          "initial_handicap_str": "一球",
-          "latest_handicap_str": "半球/一球降",
-          "initial_handicap_val": 1.0,
-          "latest_handicap_val": 0.75,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "一球",
-          "latest_handicap_str": "半球/一球降",
-          "initial_handicap_val": 1.0,
-          "latest_handicap_val": 0.75,
-          "initial_home_water": 1.0,
-          "initial_away_water": 0.84,
-          "latest_home_water": 0.87,
-          "latest_away_water": 0.97
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1414309": {
-      "match_name": "帕尔马 vs 那不勒斯",
-      "home": "帕尔马",
-      "away": "那不勒斯",
-      "league": "意甲",
-      "match_time": "01-04 01:00",
-      "jingcai_id": "周日012",
-      "beidan_id": "",
-      "fixture_id": "1414309",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            7.5,
-            4.75,
-            1.42
-          ],
-          "initial_odds": [
-            7.0,
-            4.33,
-            1.42
-          ],
-          "kelly": [
-            0.99,
-            0.94,
-            0.95
-          ],
-          "payout": 0.9541
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            7.5,
-            4.75,
-            1.36
-          ],
-          "initial_odds": [
-            7.5,
-            4.8,
-            1.36
-          ],
-          "kelly": [
-            0.99,
-            0.94,
             0.91
           ],
-          "payout": 0.9267
+          "payout": 0.9151
         },
         "libo": {
           "name": "libo",
           "latest_odds": [
-            7.0,
-            4.8,
-            1.4
+            2.6,
+            3.25,
+            2.7
           ],
           "initial_odds": [
-            7.0,
-            5.0,
-            1.4
+            2.6,
+            3.25,
+            2.7
           ],
           "kelly": [
-            0.92,
+            0.94,
             0.95,
-            0.94
+            0.93
           ],
-          "payout": 0.9385
+          "payout": 0.941
         },
         "william_hill": {
           "name": "william_hill",
           "latest_odds": [
-            7.0,
-            4.5,
-            1.4
+            2.5,
+            3.0,
+            2.8
           ],
           "initial_odds": [
-            6.0,
-            4.33,
-            1.44
+            2.5,
+            3.0,
+            2.8
           ],
           "kelly": [
-            0.92,
-            0.89,
-            0.94
+            0.91,
+            0.88,
+            0.97
           ],
-          "payout": 0.9265
+          "payout": 0.917
         },
         "macau": {
-          "initial_handicap_str": "受一球/球半",
-          "latest_handicap_str": "受一球/球半",
-          "initial_handicap_val": -1.25,
-          "latest_handicap_val": -1.25,
+          "initial_handicap_str": "平手",
+          "latest_handicap_str": "平手",
+          "initial_handicap_val": 0.0,
+          "latest_handicap_val": 0.0,
           "handicap_path": []
         }
       },
       "asian_handicap": {
         "macau": {
-          "initial_handicap_str": "受一球/球半",
-          "latest_handicap_str": "受一球/球半",
-          "initial_handicap_val": -1.25,
-          "latest_handicap_val": -1.25,
-          "initial_home_water": 0.96,
-          "initial_away_water": 0.88,
-          "latest_home_water": 0.96,
-          "latest_away_water": 0.88
+          "initial_handicap_str": "平手",
+          "latest_handicap_str": "平手",
+          "initial_handicap_val": 0.0,
+          "latest_handicap_val": 0.0,
+          "initial_home_water": 0.82,
+          "initial_away_water": 0.96,
+          "latest_home_water": 0.82,
+          "latest_away_water": 0.96
         }
       },
       "is_realtime": true,
@@ -3710,6 +3492,115 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
+    "1420633": {
+      "match_name": "曼城 vs 热刺",
+      "home": "曼城",
+      "away": "热刺",
+      "league": "英超",
+      "match_time": "01-04 00:30",
+      "jingcai_id": "周日011",
+      "beidan_id": "",
+      "fixture_id": "1420633",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            1.65,
+            4.1,
+            4.75
+          ],
+          "initial_odds": [
+            1.6,
+            4.2,
+            5.0
+          ],
+          "kelly": [
+            0.93,
+            0.95,
+            0.97
+          ],
+          "payout": 0.943
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            1.65,
+            4.0,
+            4.6
+          ],
+          "initial_odds": [
+            1.57,
+            4.33,
+            5.0
+          ],
+          "kelly": [
+            0.93,
+            0.93,
+            0.94
+          ],
+          "payout": 0.9316
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            1.67,
+            4.0,
+            4.6
+          ],
+          "initial_odds": [
+            1.6,
+            4.33,
+            4.8
+          ],
+          "kelly": [
+            0.94,
+            0.93,
+            0.94
+          ],
+          "payout": 0.9379
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            1.67,
+            4.0,
+            4.5
+          ],
+          "initial_odds": [
+            1.62,
+            4.0,
+            4.8
+          ],
+          "kelly": [
+            0.94,
+            0.93,
+            0.92
+          ],
+          "payout": 0.9337
+        },
+        "macau": {
+          "initial_handicap_str": "一球",
+          "latest_handicap_str": "半球/一球降",
+          "initial_handicap_val": 1.0,
+          "latest_handicap_val": 0.75,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "一球",
+          "latest_handicap_str": "半球/一球降",
+          "initial_handicap_val": 1.0,
+          "latest_handicap_val": 0.75,
+          "initial_home_water": 1.0,
+          "initial_away_water": 0.84,
+          "latest_home_water": 0.87,
+          "latest_away_water": 0.97
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
     "1428306": {
       "match_name": "桑坦德 vs 毕尔巴鄂",
       "home": "桑坦德",
@@ -3814,6 +3705,115 @@
           "initial_away_water": 0.94,
           "latest_home_water": 0.95,
           "latest_away_water": 0.89
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1414309": {
+      "match_name": "帕尔马 vs 那不勒斯",
+      "home": "帕尔马",
+      "away": "那不勒斯",
+      "league": "意甲",
+      "match_time": "01-04 01:00",
+      "jingcai_id": "周日012",
+      "beidan_id": "",
+      "fixture_id": "1414309",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            7.5,
+            4.75,
+            1.42
+          ],
+          "initial_odds": [
+            7.0,
+            4.33,
+            1.42
+          ],
+          "kelly": [
+            0.99,
+            0.94,
+            0.95
+          ],
+          "payout": 0.9541
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            7.5,
+            4.75,
+            1.36
+          ],
+          "initial_odds": [
+            7.5,
+            4.8,
+            1.36
+          ],
+          "kelly": [
+            0.99,
+            0.94,
+            0.91
+          ],
+          "payout": 0.9267
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            7.0,
+            4.8,
+            1.4
+          ],
+          "initial_odds": [
+            7.0,
+            5.0,
+            1.4
+          ],
+          "kelly": [
+            0.92,
+            0.95,
+            0.94
+          ],
+          "payout": 0.9385
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            7.0,
+            4.5,
+            1.4
+          ],
+          "initial_odds": [
+            6.0,
+            4.33,
+            1.44
+          ],
+          "kelly": [
+            0.92,
+            0.89,
+            0.94
+          ],
+          "payout": 0.9265
+        },
+        "macau": {
+          "initial_handicap_str": "受一球/球半",
+          "latest_handicap_str": "受一球/球半",
+          "initial_handicap_val": -1.25,
+          "latest_handicap_val": -1.25,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "受一球/球半",
+          "latest_handicap_str": "受一球/球半",
+          "initial_handicap_val": -1.25,
+          "latest_handicap_val": -1.25,
+          "initial_home_water": 0.96,
+          "initial_away_water": 0.88,
+          "latest_home_water": 0.96,
+          "latest_away_water": 0.88
         }
       },
       "is_realtime": true,
@@ -4037,6 +4037,115 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
+    "1415212": {
+      "match_name": "朗斯 vs 巴黎圣曼",
+      "home": "朗斯",
+      "away": "巴黎圣曼",
+      "league": "法甲",
+      "match_time": "01-04 03:45",
+      "jingcai_id": "周日016",
+      "beidan_id": "",
+      "fixture_id": "1415212",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            5.25,
+            4.2,
+            1.57
+          ],
+          "initial_odds": [
+            5.0,
+            4.5,
+            1.5
+          ],
+          "kelly": [
+            1.0,
+            0.87,
+            0.95
+          ],
+          "payout": 0.9385
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            5.0,
+            4.5,
+            1.5
+          ],
+          "initial_odds": [
+            4.5,
+            4.33,
+            1.57
+          ],
+          "kelly": [
+            0.96,
+            0.93,
+            0.9
+          ],
+          "payout": 0.9184
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            4.8,
+            4.6,
+            1.57
+          ],
+          "initial_odds": [
+            4.33,
+            4.33,
+            1.67
+          ],
+          "kelly": [
+            0.92,
+            0.95,
+            0.95
+          ],
+          "payout": 0.941
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            4.8,
+            4.4,
+            1.55
+          ],
+          "initial_odds": [
+            4.8,
+            4.33,
+            1.57
+          ],
+          "kelly": [
+            0.92,
+            0.91,
+            0.93
+          ],
+          "payout": 0.9253
+        },
+        "macau": {
+          "initial_handicap_str": "受一球",
+          "latest_handicap_str": "受一球",
+          "initial_handicap_val": -1.0,
+          "latest_handicap_val": -1.0,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "受一球",
+          "latest_handicap_str": "受一球",
+          "initial_handicap_val": -1.0,
+          "latest_handicap_val": -1.0,
+          "initial_home_water": 0.84,
+          "initial_away_water": 1.0,
+          "latest_home_water": 0.97,
+          "latest_away_water": 0.87
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
     "1428302": {
       "match_name": "塞尔塔 vs 拉科",
       "home": "塞尔塔",
@@ -4141,115 +4250,6 @@
           "initial_away_water": 0.95,
           "latest_home_water": 0.9,
           "latest_away_water": 0.94
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1415212": {
-      "match_name": "朗斯 vs 巴黎圣曼",
-      "home": "朗斯",
-      "away": "巴黎圣曼",
-      "league": "法甲",
-      "match_time": "01-04 03:45",
-      "jingcai_id": "周日016",
-      "beidan_id": "",
-      "fixture_id": "1415212",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            5.5,
-            4.33,
-            1.57
-          ],
-          "initial_odds": [
-            5.0,
-            4.5,
-            1.5
-          ],
-          "kelly": [
-            1.06,
-            0.89,
-            0.94
-          ],
-          "payout": 0.9526
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            4.8,
-            4.33,
-            1.53
-          ],
-          "initial_odds": [
-            4.5,
-            4.33,
-            1.57
-          ],
-          "kelly": [
-            0.92,
-            0.89,
-            0.92
-          ],
-          "payout": 0.915
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            4.8,
-            4.6,
-            1.57
-          ],
-          "initial_odds": [
-            4.33,
-            4.33,
-            1.67
-          ],
-          "kelly": [
-            0.92,
-            0.95,
-            0.94
-          ],
-          "payout": 0.941
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            4.8,
-            4.4,
-            1.55
-          ],
-          "initial_odds": [
-            4.8,
-            4.33,
-            1.57
-          ],
-          "kelly": [
-            0.92,
-            0.91,
-            0.93
-          ],
-          "payout": 0.9253
-        },
-        "macau": {
-          "initial_handicap_str": "受一球",
-          "latest_handicap_str": "受一球",
-          "initial_handicap_val": -1.0,
-          "latest_handicap_val": -1.0,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "受一球",
-          "latest_handicap_str": "受一球",
-          "initial_handicap_val": -1.0,
-          "latest_handicap_val": -1.0,
-          "initial_home_water": 0.84,
-          "initial_away_water": 1.0,
-          "latest_home_water": 0.97,
-          "latest_away_water": 0.87
         }
       },
       "is_realtime": true,
@@ -4483,6 +4483,82 @@
       "beidan_id": "",
       "fixture_id": "1416992",
       "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            3.0,
+            3.2,
+            2.15
+          ],
+          "initial_odds": [
+            2.8,
+            3.1,
+            2.3
+          ],
+          "kelly": [
+            0.91,
+            0.89,
+            0.9
+          ],
+          "payout": 0.9001
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            3.0,
+            3.25,
+            2.2
+          ],
+          "initial_odds": [
+            3.0,
+            3.3,
+            2.2
+          ],
+          "kelly": [
+            0.91,
+            0.9,
+            0.92
+          ],
+          "payout": 0.9128
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            2.9,
+            3.2,
+            2.2
+          ],
+          "initial_odds": [
+            2.9,
+            3.2,
+            2.2
+          ],
+          "kelly": [
+            0.88,
+            0.89,
+            0.92
+          ],
+          "payout": 0.8994
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            3.0,
+            3.25,
+            2.2
+          ],
+          "initial_odds": [
+            3.0,
+            3.2,
+            2.25
+          ],
+          "kelly": [
+            0.91,
+            0.9,
+            0.92
+          ],
+          "payout": 0.9128
+        },
         "macau": {
           "initial_handicap_str": "受平手/半球",
           "latest_handicap_str": "受平手/半球",
@@ -4516,6 +4592,82 @@
       "beidan_id": "",
       "fixture_id": "1416994",
       "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            1.67,
+            3.4,
+            4.33
+          ],
+          "initial_odds": [
+            1.67,
+            3.4,
+            4.33
+          ],
+          "kelly": [
+            0.9,
+            0.83,
+            0.94
+          ],
+          "payout": 0.8898
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            1.73,
+            3.7,
+            4.1
+          ],
+          "initial_odds": [
+            1.6,
+            3.8,
+            4.8
+          ],
+          "kelly": [
+            0.93,
+            0.91,
+            0.89
+          ],
+          "payout": 0.9156
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            1.73,
+            3.6,
+            3.9
+          ],
+          "initial_odds": [
+            1.73,
+            3.6,
+            3.9
+          ],
+          "kelly": [
+            0.93,
+            0.88,
+            0.85
+          ],
+          "payout": 0.8991
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            1.73,
+            3.75,
+            4.0
+          ],
+          "initial_odds": [
+            1.65,
+            3.8,
+            4.6
+          ],
+          "kelly": [
+            0.93,
+            0.92,
+            0.87
+          ],
+          "payout": 0.9135
+        },
         "macau": {
           "initial_handicap_str": "半球/一球",
           "latest_handicap_str": "半球/一球",
@@ -4549,6 +4701,82 @@
       "beidan_id": "",
       "fixture_id": "1428301",
       "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            1.7,
+            3.9,
+            4.75
+          ],
+          "initial_odds": [
+            1.62,
+            4.0,
+            4.75
+          ],
+          "kelly": [
+            0.95,
+            0.91,
+            0.98
+          ],
+          "payout": 0.9477
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            1.62,
+            3.9,
+            4.6
+          ],
+          "initial_odds": [
+            1.6,
+            4.0,
+            4.6
+          ],
+          "kelly": [
+            0.91,
+            0.91,
+            0.95
+          ],
+          "payout": 0.9165
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            1.67,
+            4.0,
+            4.5
+          ],
+          "initial_odds": [
+            1.65,
+            4.2,
+            4.6
+          ],
+          "kelly": [
+            0.94,
+            0.93,
+            0.93
+          ],
+          "payout": 0.9337
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            1.65,
+            4.0,
+            4.6
+          ],
+          "initial_odds": [
+            1.62,
+            4.0,
+            4.6
+          ],
+          "kelly": [
+            0.93,
+            0.93,
+            0.95
+          ],
+          "payout": 0.9316
+        },
         "macau": {
           "initial_handicap_str": "半球/一球",
           "latest_handicap_str": "半球/一球",
@@ -4681,188 +4909,6 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
-    "1426109": {
-      "match_name": "科尔切斯特联 vs 罗瑟汉姆",
-      "home": "科尔切斯特联",
-      "away": "罗瑟汉姆",
-      "league": "英乙",
-      "match_time": "01-01 22:45",
-      "jingcai_id": "",
-      "beidan_id": "北单026",
-      "fixture_id": "1426109",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            2.5,
-            3.3,
-            2.7
-          ],
-          "initial_odds": [
-            2.05,
-            3.4,
-            3.2
-          ],
-          "kelly": [
-            0.92,
-            0.95,
-            0.93
-          ],
-          "payout": 0.9316
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            2.5,
-            3.2,
-            2.6
-          ],
-          "initial_odds": [
-            2.1,
-            3.3,
-            3.25
-          ],
-          "kelly": [
-            0.92,
-            0.93,
-            0.89
-          ],
-          "payout": 0.9115
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            2.5,
-            3.3,
-            2.7
-          ],
-          "initial_odds": [
-            2.1,
-            3.5,
-            3.3
-          ],
-          "kelly": [
-            0.92,
-            0.95,
-            0.93
-          ],
-          "payout": 0.9316
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            2.6,
-            3.1,
-            2.7
-          ],
-          "initial_odds": [
-            2.05,
-            3.25,
-            3.3
-          ],
-          "kelly": [
-            0.96,
-            0.9,
-            0.93
-          ],
-          "payout": 0.928
-        }
-      },
-      "asian_handicap": {},
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1426118": {
-      "match_name": "格林斯比 vs 特兰米尔流浪",
-      "home": "格林斯比",
-      "away": "特兰米尔流浪",
-      "league": "英乙",
-      "match_time": "01-01 22:45",
-      "jingcai_id": "",
-      "beidan_id": "北单028",
-      "fixture_id": "1426118",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            1.7,
-            3.8,
-            4.5
-          ],
-          "initial_odds": [
-            1.83,
-            3.6,
-            3.7
-          ],
-          "kelly": [
-            0.92,
-            0.9,
-            1.0
-          ],
-          "payout": 0.9314
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            1.7,
-            3.9,
-            4.0
-          ],
-          "initial_odds": [
-            1.8,
-            3.6,
-            3.8
-          ],
-          "kelly": [
-            0.92,
-            0.92,
-            0.89
-          ],
-          "payout": 0.9135
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            1.73,
-            4.0,
-            4.2
-          ],
-          "initial_odds": [
-            1.85,
-            3.75,
-            3.9
-          ],
-          "kelly": [
-            0.94,
-            0.94,
-            0.94
-          ],
-          "payout": 0.938
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            1.7,
-            3.9,
-            4.0
-          ],
-          "initial_odds": [
-            1.85,
-            3.5,
-            3.75
-          ],
-          "kelly": [
-            0.92,
-            0.92,
-            0.89
-          ],
-          "payout": 0.9135
-        }
-      },
-      "asian_handicap": {},
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
     "1426111": {
       "match_name": "克鲁 vs 奥尔德姆",
       "home": "克鲁",
@@ -4948,9 +4994,235 @@
             0.91
           ],
           "payout": 0.915
+        },
+        "macau": {
+          "initial_handicap_str": "平手",
+          "latest_handicap_str": "平手",
+          "initial_handicap_val": 0.0,
+          "latest_handicap_val": 0.0,
+          "handicap_path": []
         }
       },
-      "asian_handicap": {},
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "平手",
+          "latest_handicap_str": "平手",
+          "initial_handicap_val": 0.0,
+          "latest_handicap_val": 0.0,
+          "initial_home_water": 0.96,
+          "initial_away_water": 0.82,
+          "latest_home_water": 0.8,
+          "latest_away_water": 0.98
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1426109": {
+      "match_name": "科尔切斯特联 vs 罗瑟汉姆",
+      "home": "科尔切斯特联",
+      "away": "罗瑟汉姆",
+      "league": "英乙",
+      "match_time": "01-01 22:45",
+      "jingcai_id": "",
+      "beidan_id": "北单026",
+      "fixture_id": "1426109",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            2.5,
+            3.3,
+            2.7
+          ],
+          "initial_odds": [
+            2.05,
+            3.4,
+            3.2
+          ],
+          "kelly": [
+            0.92,
+            0.95,
+            0.93
+          ],
+          "payout": 0.9316
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            2.5,
+            3.2,
+            2.6
+          ],
+          "initial_odds": [
+            2.1,
+            3.3,
+            3.25
+          ],
+          "kelly": [
+            0.92,
+            0.93,
+            0.89
+          ],
+          "payout": 0.9115
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            2.5,
+            3.3,
+            2.7
+          ],
+          "initial_odds": [
+            2.1,
+            3.5,
+            3.3
+          ],
+          "kelly": [
+            0.92,
+            0.95,
+            0.93
+          ],
+          "payout": 0.9316
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            2.6,
+            3.1,
+            2.7
+          ],
+          "initial_odds": [
+            2.05,
+            3.25,
+            3.3
+          ],
+          "kelly": [
+            0.96,
+            0.9,
+            0.93
+          ],
+          "payout": 0.928
+        },
+        "macau": {
+          "initial_handicap_str": "平手/半球",
+          "latest_handicap_str": "平手降",
+          "initial_handicap_val": 0.25,
+          "latest_handicap_val": 0.0,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "平手/半球",
+          "latest_handicap_str": "平手降",
+          "initial_handicap_val": 0.25,
+          "latest_handicap_val": 0.0,
+          "initial_home_water": 0.8,
+          "initial_away_water": 0.98,
+          "latest_home_water": 0.86,
+          "latest_away_water": 0.92
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1426118": {
+      "match_name": "格林斯比 vs 特兰米尔流浪",
+      "home": "格林斯比",
+      "away": "特兰米尔流浪",
+      "league": "英乙",
+      "match_time": "01-01 22:45",
+      "jingcai_id": "",
+      "beidan_id": "北单028",
+      "fixture_id": "1426118",
+      "companies": {
+        "macau": {
+          "initial_handicap_str": "半球/一球",
+          "latest_handicap_str": "半球/一球",
+          "initial_handicap_val": 0.75,
+          "latest_handicap_val": 0.75,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "半球/一球",
+          "latest_handicap_str": "半球/一球",
+          "initial_handicap_val": 0.75,
+          "latest_handicap_val": 0.75,
+          "initial_home_water": 1.02,
+          "initial_away_water": 0.76,
+          "latest_home_water": 0.9,
+          "latest_away_water": 0.88
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1426124": {
+      "match_name": "维尔港 vs 弗利特伍德",
+      "home": "维尔港",
+      "away": "弗利特伍德",
+      "league": "英乙",
+      "match_time": "01-01 22:45",
+      "jingcai_id": "",
+      "beidan_id": "北单030",
+      "fixture_id": "1426124",
+      "companies": {
+        "macau": {
+          "initial_handicap_str": "平手/半球",
+          "latest_handicap_str": "平手/半球",
+          "initial_handicap_val": 0.25,
+          "latest_handicap_val": 0.25,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "平手/半球",
+          "latest_handicap_str": "平手/半球",
+          "initial_handicap_val": 0.25,
+          "latest_handicap_val": 0.25,
+          "initial_home_water": 0.72,
+          "initial_away_water": 1.06,
+          "latest_home_water": 0.76,
+          "latest_away_water": 1.02
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1426139": {
+      "match_name": "纽波特郡 vs 巴尼特",
+      "home": "纽波特郡",
+      "away": "巴尼特",
+      "league": "英乙",
+      "match_time": "01-01 22:45",
+      "jingcai_id": "",
+      "beidan_id": "北单029",
+      "fixture_id": "1426139",
+      "companies": {
+        "macau": {
+          "initial_handicap_str": "受平手/半球",
+          "latest_handicap_str": "平手升",
+          "initial_handicap_val": -0.25,
+          "latest_handicap_val": 0.0,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "受平手/半球",
+          "latest_handicap_str": "平手升",
+          "initial_handicap_val": -0.25,
+          "latest_handicap_val": 0.0,
+          "initial_home_water": 0.83,
+          "initial_away_water": 0.95,
+          "latest_home_water": 1.0,
+          "latest_away_water": 0.78
+        }
+      },
       "is_realtime": true,
       "data_quality": "realtime"
     },
@@ -5039,206 +5311,6 @@
             0.93
           ],
           "payout": 0.9219
-        },
-        "macau": {
-          "initial_handicap_str": "受半球/一球",
-          "latest_handicap_str": "受半球/一球",
-          "initial_handicap_val": -0.75,
-          "latest_handicap_val": -0.75,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "受半球/一球",
-          "latest_handicap_str": "受半球/一球",
-          "initial_handicap_val": -0.75,
-          "latest_handicap_val": -0.75,
-          "initial_home_water": 0.96,
-          "initial_away_water": 0.82,
-          "latest_home_water": 0.95,
-          "latest_away_water": 0.83
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1426139": {
-      "match_name": "纽波特郡 vs 巴尼特",
-      "home": "纽波特郡",
-      "away": "巴尼特",
-      "league": "英乙",
-      "match_time": "01-01 22:45",
-      "jingcai_id": "",
-      "beidan_id": "北单029",
-      "fixture_id": "1426139",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            2.62,
-            3.3,
-            2.55
-          ],
-          "initial_odds": [
-            2.9,
-            3.4,
-            2.2
-          ],
-          "kelly": [
-            0.9,
-            0.92,
-            0.96
-          ],
-          "payout": 0.9286
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            2.7,
-            3.3,
-            2.38
-          ],
-          "initial_odds": [
-            2.9,
-            3.3,
-            2.25
-          ],
-          "kelly": [
-            0.93,
-            0.92,
-            0.9
-          ],
-          "payout": 0.9144
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            2.7,
-            3.4,
-            2.5
-          ],
-          "initial_odds": [
-            2.9,
-            3.5,
-            2.25
-          ],
-          "kelly": [
-            0.93,
-            0.95,
-            0.94
-          ],
-          "payout": 0.9394
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            2.7,
-            3.2,
-            2.5
-          ],
-          "initial_odds": [
-            2.9,
-            3.25,
-            2.25
-          ],
-          "kelly": [
-            0.93,
-            0.89,
-            0.94
-          ],
-          "payout": 0.9235
-        }
-      },
-      "asian_handicap": {},
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1426124": {
-      "match_name": "维尔港 vs 弗利特伍德",
-      "home": "维尔港",
-      "away": "弗利特伍德",
-      "league": "英乙",
-      "match_time": "01-01 22:45",
-      "jingcai_id": "",
-      "beidan_id": "北单030",
-      "fixture_id": "1426124",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            2.05,
-            3.3,
-            3.5
-          ],
-          "initial_odds": [
-            2.0,
-            3.25,
-            3.5
-          ],
-          "kelly": [
-            0.93,
-            0.93,
-            0.93
-          ],
-          "payout": 0.9289
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            2.05,
-            3.25,
-            3.4
-          ],
-          "initial_odds": [
-            2.05,
-            3.2,
-            3.4
-          ],
-          "kelly": [
-            0.93,
-            0.92,
-            0.9
-          ],
-          "payout": 0.9178
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            2.1,
-            3.3,
-            3.5
-          ],
-          "initial_odds": [
-            2.05,
-            3.4,
-            3.6
-          ],
-          "kelly": [
-            0.95,
-            0.93,
-            0.93
-          ],
-          "payout": 0.939
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            2.05,
-            3.25,
-            3.5
-          ],
-          "initial_odds": [
-            2.0,
-            3.2,
-            3.5
-          ],
-          "kelly": [
-            0.93,
-            0.92,
-            0.93
-          ],
-          "payout": 0.9249
         }
       },
       "asian_handicap": {},
@@ -5255,114 +5327,81 @@
       "beidan_id": "北单032",
       "fixture_id": "1426131",
       "companies": {
-        "macau": {
-          "initial_handicap_str": "平手/半球",
-          "latest_handicap_str": "半球升",
-          "initial_handicap_val": 0.25,
-          "latest_handicap_val": 0.5,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "平手/半球",
-          "latest_handicap_str": "半球升",
-          "initial_handicap_val": 0.25,
-          "latest_handicap_val": 0.5,
-          "initial_home_water": 0.72,
-          "initial_away_water": 1.06,
-          "latest_home_water": 0.99,
-          "latest_away_water": 0.79
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1426137": {
-      "match_name": "约克城 vs 索尔福德市",
-      "home": "约克城",
-      "away": "索尔福德市",
-      "league": "英乙",
-      "match_time": "01-01 22:45",
-      "jingcai_id": "",
-      "beidan_id": "北单034",
-      "fixture_id": "1426137",
-      "companies": {
         "bet365": {
           "name": "bet365",
           "latest_odds": [
-            2.45,
-            3.7,
-            2.55
+            2.0,
+            3.5,
+            3.5
           ],
           "initial_odds": [
-            2.15,
+            1.95,
             3.6,
-            2.88
+            3.3
           ],
           "kelly": [
-            0.96,
-            0.95,
-            0.9
+            0.93,
+            0.94,
+            0.93
           ],
-          "payout": 0.9341
+          "payout": 0.9333
         },
         "weide": {
           "name": "weide",
           "latest_odds": [
-            2.15,
-            3.6,
-            2.88
+            1.95,
+            3.5,
+            3.4
           ],
           "initial_odds": [
-            2.2,
+            1.95,
             3.5,
-            2.8
+            3.3
           ],
           "kelly": [
-            0.85,
-            0.92,
-            1.01
+            0.91,
+            0.94,
+            0.91
           ],
-          "payout": 0.9173
+          "payout": 0.9152
         },
         "libo": {
           "name": "libo",
           "latest_odds": [
-            2.4,
-            3.6,
-            2.7
+            2.05,
+            3.5,
+            3.5
           ],
           "initial_odds": [
-            2.2,
-            3.75,
-            2.9
+            2.0,
+            3.7,
+            3.5
           ],
           "kelly": [
+            0.95,
             0.94,
-            0.92,
-            0.95
+            0.93
           ],
-          "payout": 0.9391
+          "payout": 0.9441
         },
         "william_hill": {
           "name": "william_hill",
           "latest_odds": [
-            2.3,
-            3.6,
-            2.63
+            2.0,
+            3.3,
+            3.5
           ],
           "initial_odds": [
-            2.2,
+            1.95,
             3.5,
-            2.8
+            3.3
           ],
           "kelly": [
-            0.9,
-            0.92,
-            0.92
+            0.93,
+            0.88,
+            0.93
           ],
-          "payout": 0.9151
+          "payout": 0.9185
         }
       },
       "asian_handicap": {},
@@ -5379,84 +5418,26 @@
       "beidan_id": "北单033",
       "fixture_id": "1426133",
       "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            1.66,
-            4.1,
-            4.2
-          ],
-          "initial_odds": [
-            1.6,
-            4.0,
-            4.6
-          ],
-          "kelly": [
-            0.92,
-            0.92,
-            0.93
-          ],
-          "payout": 0.9222
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            1.5,
-            4.2,
-            5.25
-          ],
-          "initial_odds": [
-            1.55,
-            4.0,
-            5.0
-          ],
-          "kelly": [
-            0.83,
-            0.95,
-            1.16
-          ],
-          "payout": 0.913
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            1.7,
-            4.2,
-            4.33
-          ],
-          "initial_odds": [
-            1.61,
-            4.2,
-            4.8
-          ],
-          "kelly": [
-            0.94,
-            0.95,
-            0.96
-          ],
-          "payout": 0.9458
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            1.67,
-            4.0,
-            4.2
-          ],
-          "initial_odds": [
-            1.62,
-            3.9,
-            4.8
-          ],
-          "kelly": [
-            0.92,
-            0.9,
-            0.93
-          ],
-          "payout": 0.92
+        "macau": {
+          "initial_handicap_str": "一球",
+          "latest_handicap_str": "半球/一球降",
+          "initial_handicap_val": 1.0,
+          "latest_handicap_val": 0.75,
+          "handicap_path": []
         }
       },
-      "asian_handicap": {},
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "一球",
+          "latest_handicap_str": "半球/一球降",
+          "initial_handicap_val": 1.0,
+          "latest_handicap_val": 0.75,
+          "initial_home_water": 1.01,
+          "initial_away_water": 0.77,
+          "latest_home_water": 0.84,
+          "latest_away_water": 0.94
+        }
+      },
       "is_realtime": true,
       "data_quality": "realtime"
     },
@@ -5545,9 +5526,60 @@
             0.92
           ],
           "payout": 0.9172
+        },
+        "macau": {
+          "initial_handicap_str": "平手",
+          "latest_handicap_str": "受平手/半球降",
+          "initial_handicap_val": 0.0,
+          "latest_handicap_val": -0.25,
+          "handicap_path": []
         }
       },
-      "asian_handicap": {},
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "平手",
+          "latest_handicap_str": "受平手/半球降",
+          "initial_handicap_val": 0.0,
+          "latest_handicap_val": -0.25,
+          "initial_home_water": 1.0,
+          "initial_away_water": 0.78,
+          "latest_home_water": 0.84,
+          "latest_away_water": 0.94
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1426137": {
+      "match_name": "约克城 vs 索尔福德市",
+      "home": "约克城",
+      "away": "索尔福德市",
+      "league": "英乙",
+      "match_time": "01-01 22:45",
+      "jingcai_id": "",
+      "beidan_id": "北单034",
+      "fixture_id": "1426137",
+      "companies": {
+        "macau": {
+          "initial_handicap_str": "平手/半球",
+          "latest_handicap_str": "平手降",
+          "initial_handicap_val": 0.25,
+          "latest_handicap_val": 0.0,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "平手/半球",
+          "latest_handicap_str": "平手降",
+          "initial_handicap_val": 0.25,
+          "latest_handicap_val": 0.0,
+          "initial_home_water": 0.91,
+          "initial_away_water": 0.87,
+          "latest_home_water": 0.77,
+          "latest_away_water": 1.01
+        }
+      },
       "is_realtime": true,
       "data_quality": "realtime"
     },
@@ -5636,27 +5668,9 @@
             0.95
           ],
           "payout": 0.9354
-        },
-        "macau": {
-          "initial_handicap_str": "半球",
-          "latest_handicap_str": "半球/一球升",
-          "initial_handicap_val": 0.5,
-          "latest_handicap_val": 0.75,
-          "handicap_path": []
         }
       },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "半球",
-          "latest_handicap_str": "半球/一球升",
-          "initial_handicap_val": 0.5,
-          "latest_handicap_val": 0.75,
-          "initial_home_water": 0.89,
-          "initial_away_water": 0.95,
-          "latest_home_water": 1.06,
-          "latest_away_water": 0.78
-        }
-      },
+      "asian_handicap": {},
       "is_realtime": true,
       "data_quality": "realtime"
     },
@@ -5670,82 +5684,6 @@
       "beidan_id": "北单037",
       "fixture_id": "1450924",
       "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            1.95,
-            4.2,
-            3.25
-          ],
-          "initial_odds": [
-            1.75,
-            4.1,
-            3.9
-          ],
-          "kelly": [
-            0.98,
-            0.94,
-            0.9
-          ],
-          "payout": 0.9446
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            1.75,
-            4.2,
-            3.8
-          ],
-          "initial_odds": [
-            1.73,
-            4.1,
-            4.0
-          ],
-          "kelly": [
-            0.88,
-            0.94,
-            1.05
-          ],
-          "payout": 0.9322
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            1.95,
-            4.2,
-            3.25
-          ],
-          "initial_odds": [
-            1.75,
-            4.2,
-            3.9
-          ],
-          "kelly": [
-            0.98,
-            0.94,
-            0.9
-          ],
-          "payout": 0.9446
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            1.85,
-            4.0,
-            3.3
-          ],
-          "initial_odds": [
-            1.73,
-            4.0,
-            3.8
-          ],
-          "kelly": [
-            0.93,
-            0.89,
-            0.91
-          ],
-          "payout": 0.9144
-        },
         "macau": {
           "initial_handicap_str": "半球/一球",
           "latest_handicap_str": "半球降",
@@ -5769,6 +5707,224 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
+    "1420987": {
+      "match_name": "邓迪FC vs 邓迪联",
+      "home": "邓迪FC",
+      "away": "邓迪联",
+      "league": "苏超",
+      "match_time": "01-02 20:20",
+      "jingcai_id": "",
+      "beidan_id": "北单040",
+      "fixture_id": "1420987",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            3.1,
+            3.5,
+            2.2
+          ],
+          "initial_odds": [
+            2.8,
+            3.6,
+            2.3
+          ],
+          "kelly": [
+            0.94,
+            0.96,
+            0.93
+          ],
+          "payout": 0.9409
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            3.0,
+            3.4,
+            2.15
+          ],
+          "initial_odds": [
+            2.8,
+            3.5,
+            2.25
+          ],
+          "kelly": [
+            0.91,
+            0.94,
+            0.91
+          ],
+          "payout": 0.9153
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            3.1,
+            3.4,
+            2.2
+          ],
+          "initial_odds": [
+            2.75,
+            3.7,
+            2.3
+          ],
+          "kelly": [
+            0.94,
+            0.94,
+            0.93
+          ],
+          "payout": 0.9335
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            3.1,
+            3.3,
+            2.15
+          ],
+          "initial_odds": [
+            2.75,
+            3.5,
+            2.25
+          ],
+          "kelly": [
+            0.94,
+            0.91,
+            0.91
+          ],
+          "payout": 0.9168
+        },
+        "macau": {
+          "initial_handicap_str": "受平手/半球",
+          "latest_handicap_str": "受平手/半球",
+          "initial_handicap_val": -0.25,
+          "latest_handicap_val": -0.25,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "受平手/半球",
+          "latest_handicap_str": "受平手/半球",
+          "initial_handicap_val": -0.25,
+          "latest_handicap_val": -0.25,
+          "initial_home_water": 0.8,
+          "initial_away_water": 0.98,
+          "latest_home_water": 0.86,
+          "latest_away_water": 0.92
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1430456": {
+      "match_name": "埃瓦尔 vs 皇家社会B队",
+      "home": "埃瓦尔",
+      "away": "皇家社会B队",
+      "league": "西乙",
+      "match_time": "01-02 20:50",
+      "jingcai_id": "",
+      "beidan_id": "北单042",
+      "fixture_id": "1430456",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            1.67,
+            3.7,
+            5.0
+          ],
+          "initial_odds": [
+            1.62,
+            3.8,
+            5.0
+          ],
+          "kelly": [
+            0.93,
+            0.89,
+            1.02
+          ],
+          "payout": 0.9354
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            1.65,
+            3.75,
+            4.5
+          ],
+          "initial_odds": [
+            1.62,
+            3.8,
+            4.6
+          ],
+          "kelly": [
+            0.92,
+            0.91,
+            0.92
+          ],
+          "payout": 0.9133
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            1.65,
+            3.7,
+            4.2
+          ],
+          "initial_odds": [
+            1.75,
+            3.3,
+            4.0
+          ],
+          "kelly": [
+            0.92,
+            0.89,
+            0.85
+          ],
+          "payout": 0.8973
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            1.67,
+            3.8,
+            4.5
+          ],
+          "initial_odds": [
+            1.67,
+            3.7,
+            4.5
+          ],
+          "kelly": [
+            0.93,
+            0.92,
+            0.92
+          ],
+          "payout": 0.9224
+        },
+        "macau": {
+          "initial_handicap_str": "半球/一球",
+          "latest_handicap_str": "半球/一球",
+          "initial_handicap_val": 0.75,
+          "latest_handicap_val": 0.75,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "半球/一球",
+          "latest_handicap_str": "半球/一球",
+          "initial_handicap_val": 0.75,
+          "latest_handicap_val": 0.75,
+          "initial_home_water": 0.84,
+          "initial_away_water": 0.94,
+          "latest_home_water": 0.86,
+          "latest_away_water": 0.92
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
     "1426103": {
       "match_name": "剑桥联 vs 曼斯菲尔德",
       "home": "剑桥联",
@@ -5782,9 +5938,9 @@
         "bet365": {
           "name": "bet365",
           "latest_odds": [
-            2.2,
-            3.25,
-            3.2
+            2.15,
+            3.3,
+            3.25
           ],
           "initial_odds": [
             2.25,
@@ -5792,11 +5948,11 @@
             3.0
           ],
           "kelly": [
-            0.92,
-            0.93,
-            0.94
+            0.91,
+            0.95,
+            0.95
           ],
-          "payout": 0.9305
+          "payout": 0.9295
         },
         "weide": {
           "name": "weide",
@@ -5811,18 +5967,18 @@
             3.0
           ],
           "kelly": [
-            0.9,
+            0.91,
             0.92,
-            0.92
+            0.91
           ],
           "payout": 0.9115
         },
         "libo": {
           "name": "libo",
           "latest_odds": [
-            2.25,
+            2.2,
             3.25,
-            3.2
+            3.25
           ],
           "initial_odds": [
             2.3,
@@ -5830,11 +5986,11 @@
             3.1
           ],
           "kelly": [
-            0.95,
             0.93,
-            0.94
+            0.93,
+            0.95
           ],
-          "payout": 0.9393
+          "payout": 0.9346
         },
         "william_hill": {
           "name": "william_hill",
@@ -5849,9 +6005,9 @@
             3.0
           ],
           "kelly": [
-            0.92,
+            0.93,
             0.89,
-            0.94
+            0.93
           ],
           "payout": 0.9177
         },
@@ -5873,115 +6029,6 @@
           "initial_away_water": 0.87,
           "latest_home_water": 0.88,
           "latest_away_water": 0.9
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1426108": {
-      "match_name": "普利茅斯 vs 卢顿",
-      "home": "普利茅斯",
-      "away": "卢顿",
-      "league": "英甲",
-      "match_time": "01-02 22:50",
-      "jingcai_id": "",
-      "beidan_id": "北单051",
-      "fixture_id": "1426108",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            3.75,
-            3.75,
-            1.85
-          ],
-          "initial_odds": [
-            3.0,
-            3.4,
-            2.15
-          ],
-          "kelly": [
-            0.98,
-            0.92,
-            0.92
-          ],
-          "payout": 0.9312
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            3.5,
-            3.75,
-            1.83
-          ],
-          "initial_odds": [
-            2.9,
-            3.5,
-            2.15
-          ],
-          "kelly": [
-            0.91,
-            0.92,
-            0.91
-          ],
-          "payout": 0.9101
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            3.7,
-            3.8,
-            1.91
-          ],
-          "initial_odds": [
-            3.0,
-            3.6,
-            2.2
-          ],
-          "kelly": [
-            0.97,
-            0.93,
-            0.94
-          ],
-          "payout": 0.9461
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            3.5,
-            3.8,
-            1.85
-          ],
-          "initial_odds": [
-            3.0,
-            3.4,
-            2.2
-          ],
-          "kelly": [
-            0.91,
-            0.93,
-            0.92
-          ],
-          "payout": 0.9179
-        },
-        "macau": {
-          "initial_handicap_str": "受半球",
-          "latest_handicap_str": "受半球",
-          "initial_handicap_val": -0.5,
-          "latest_handicap_val": -0.5,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "受半球",
-          "latest_handicap_str": "受半球",
-          "initial_handicap_val": -0.5,
-          "latest_handicap_val": -0.5,
-          "initial_home_water": 0.87,
-          "initial_away_water": 0.91,
-          "latest_home_water": 0.95,
-          "latest_away_water": 0.83
         }
       },
       "is_realtime": true,
@@ -6096,219 +6143,110 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
-    "1426115": {
-      "match_name": "吉林汉姆 vs 埃克塞特城",
-      "home": "吉林汉姆",
-      "away": "埃克塞特城",
-      "league": "英乙",
+    "1426108": {
+      "match_name": "普利茅斯 vs 卢顿",
+      "home": "普利茅斯",
+      "away": "卢顿",
+      "league": "英甲",
       "match_time": "01-02 22:50",
       "jingcai_id": "",
-      "beidan_id": "北单053",
-      "fixture_id": "1426115",
+      "beidan_id": "北单051",
+      "fixture_id": "1426108",
       "companies": {
         "bet365": {
           "name": "bet365",
           "latest_odds": [
-            2.15,
-            3.4,
-            3.25
+            3.75,
+            3.75,
+            1.85
           ],
           "initial_odds": [
-            2.15,
-            3.2,
-            3.2
+            3.0,
+            3.4,
+            2.15
           ],
           "kelly": [
+            0.98,
             0.92,
-            0.94,
-            0.96
+            0.92
           ],
-          "payout": 0.9373
+          "payout": 0.9312
         },
         "weide": {
           "name": "weide",
           "latest_odds": [
-            2.1,
-            3.3,
-            3.13
+            3.5,
+            3.75,
+            1.83
           ],
           "initial_odds": [
-            2.15,
-            3.25,
-            3.1
+            2.9,
+            3.5,
+            2.15
           ],
           "kelly": [
-            0.9,
             0.91,
-            0.92
+            0.92,
+            0.91
           ],
-          "payout": 0.9102
+          "payout": 0.9101
         },
         "libo": {
           "name": "libo",
           "latest_odds": [
-            2.2,
-            3.4,
-            3.2
+            3.7,
+            3.8,
+            1.91
           ],
           "initial_odds": [
-            2.2,
-            3.25,
-            3.25
+            3.0,
+            3.6,
+            2.2
           ],
           "kelly": [
-            0.95,
-            0.94,
+            0.97,
+            0.93,
             0.94
           ],
-          "payout": 0.9424
+          "payout": 0.9461
         },
         "william_hill": {
           "name": "william_hill",
           "latest_odds": [
-            2.15,
-            3.3,
-            3.1
+            3.5,
+            3.8,
+            1.85
           ],
           "initial_odds": [
-            2.2,
-            3.1,
-            3.1
+            3.0,
+            3.4,
+            2.2
           ],
           "kelly": [
-            0.92,
             0.91,
-            0.91
-          ],
-          "payout": 0.9168
-        },
-        "macau": {
-          "initial_handicap_str": "平手/半球",
-          "latest_handicap_str": "平手/半球",
-          "initial_handicap_val": 0.25,
-          "latest_handicap_val": 0.25,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "平手/半球",
-          "latest_handicap_str": "平手/半球",
-          "initial_handicap_val": 0.25,
-          "latest_handicap_val": 0.25,
-          "initial_home_water": 0.93,
-          "initial_away_water": 0.85,
-          "latest_home_water": 0.86,
-          "latest_away_water": 0.92
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1426121": {
-      "match_name": "北安普顿 vs 布里斯托流浪",
-      "home": "北安普顿",
-      "away": "布里斯托流浪",
-      "league": "英乙",
-      "match_time": "01-02 22:50",
-      "jingcai_id": "",
-      "beidan_id": "北单054",
-      "fixture_id": "1426121",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            2.63,
-            3.2,
-            2.63
-          ],
-          "initial_odds": [
-            2.5,
-            3.2,
-            2.63
-          ],
-          "kelly": [
-            0.94,
-            0.96,
-            0.9
-          ],
-          "payout": 0.932
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            2.55,
-            3.1,
-            2.7
-          ],
-          "initial_odds": [
-            2.55,
-            3.13,
-            2.63
-          ],
-          "kelly": [
-            0.92,
             0.93,
             0.92
           ],
-          "payout": 0.9216
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            2.62,
-            3.2,
-            2.7
-          ],
-          "initial_odds": [
-            2.6,
-            3.25,
-            2.7
-          ],
-          "kelly": [
-            0.94,
-            0.96,
-            0.92
-          ],
-          "payout": 0.9394
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            2.63,
-            3.0,
-            2.7
-          ],
-          "initial_odds": [
-            2.6,
-            3.1,
-            2.63
-          ],
-          "kelly": [
-            0.94,
-            0.9,
-            0.92
-          ],
-          "payout": 0.9226
+          "payout": 0.9179
         },
         "macau": {
-          "initial_handicap_str": "平手",
-          "latest_handicap_str": "平手",
-          "initial_handicap_val": 0.0,
-          "latest_handicap_val": 0.0,
+          "initial_handicap_str": "受半球",
+          "latest_handicap_str": "受半球",
+          "initial_handicap_val": -0.5,
+          "latest_handicap_val": -0.5,
           "handicap_path": []
         }
       },
       "asian_handicap": {
         "macau": {
-          "initial_handicap_str": "平手",
-          "latest_handicap_str": "平手",
-          "initial_handicap_val": 0.0,
-          "latest_handicap_val": 0.0,
-          "initial_home_water": 0.89,
-          "initial_away_water": 0.89,
-          "latest_home_water": 0.85,
-          "latest_away_water": 0.93
+          "initial_handicap_str": "受半球",
+          "latest_handicap_str": "受半球",
+          "initial_handicap_val": -0.5,
+          "latest_handicap_val": -0.5,
+          "initial_home_water": 0.87,
+          "initial_away_water": 0.91,
+          "latest_home_water": 0.95,
+          "latest_away_water": 0.83
         }
       },
       "is_realtime": true,
@@ -6346,9 +6284,9 @@
         "weide": {
           "name": "weide",
           "latest_odds": [
-            2.88,
+            2.6,
             3.4,
-            2.25
+            2.45
           ],
           "initial_odds": [
             2.88,
@@ -6356,11 +6294,11 @@
             2.25
           ],
           "kelly": [
-            1.01,
+            0.91,
             0.92,
-            0.85
+            0.92
           ],
-          "payout": 0.921
+          "payout": 0.9201
         },
         "libo": {
           "name": "libo",
@@ -6418,181 +6356,6 @@
           "initial_away_water": 0.98,
           "latest_home_water": 0.93,
           "latest_away_water": 0.85
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1420987": {
-      "match_name": "邓迪FC vs 邓迪联",
-      "home": "邓迪FC",
-      "away": "邓迪联",
-      "league": "苏超",
-      "match_time": "01-02 20:20",
-      "jingcai_id": "",
-      "beidan_id": "北单040",
-      "fixture_id": "1420987",
-      "companies": {
-        "macau": {
-          "initial_handicap_str": "受平手/半球",
-          "latest_handicap_str": "受平手/半球",
-          "initial_handicap_val": -0.25,
-          "latest_handicap_val": -0.25,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "受平手/半球",
-          "latest_handicap_str": "受平手/半球",
-          "initial_handicap_val": -0.25,
-          "latest_handicap_val": -0.25,
-          "initial_home_water": 0.8,
-          "initial_away_water": 0.98,
-          "latest_home_water": 0.86,
-          "latest_away_water": 0.92
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1430456": {
-      "match_name": "埃瓦尔 vs 皇家社会B队",
-      "home": "埃瓦尔",
-      "away": "皇家社会B队",
-      "league": "西乙",
-      "match_time": "01-02 20:50",
-      "jingcai_id": "",
-      "beidan_id": "北单042",
-      "fixture_id": "1430456",
-      "companies": {
-        "macau": {
-          "initial_handicap_str": "半球/一球",
-          "latest_handicap_str": "半球/一球",
-          "initial_handicap_val": 0.75,
-          "latest_handicap_val": 0.75,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "半球/一球",
-          "latest_handicap_str": "半球/一球",
-          "initial_handicap_val": 0.75,
-          "latest_handicap_val": 0.75,
-          "initial_home_water": 0.84,
-          "initial_away_water": 0.94,
-          "latest_home_water": 0.87,
-          "latest_away_water": 0.91
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1420998": {
-      "match_name": "马瑟韦尔 vs 圣约翰斯通",
-      "home": "马瑟韦尔",
-      "away": "圣约翰斯通",
-      "league": "苏超",
-      "match_time": "01-02 22:50",
-      "jingcai_id": "",
-      "beidan_id": "北单057",
-      "fixture_id": "1420998",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            2.1,
-            3.5,
-            3.25
-          ],
-          "initial_odds": [
-            1.85,
-            3.7,
-            3.7
-          ],
-          "kelly": [
-            0.93,
-            0.96,
-            0.92
-          ],
-          "payout": 0.9349
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            3.4,
-            3.4,
-            2.0
-          ],
-          "initial_odds": [
-            1.83,
-            3.6,
-            3.7
-          ],
-          "kelly": [
-            1.51,
-            0.93,
-            0.57
-          ],
-          "payout": 0.9189
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            2.1,
-            3.4,
-            3.4
-          ],
-          "initial_odds": [
-            1.85,
-            3.8,
-            3.8
-          ],
-          "kelly": [
-            0.93,
-            0.93,
-            0.96
-          ],
-          "payout": 0.9395
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            2.1,
-            3.3,
-            3.25
-          ],
-          "initial_odds": [
-            1.85,
-            3.6,
-            3.75
-          ],
-          "kelly": [
-            0.93,
-            0.9,
-            0.92
-          ],
-          "payout": 0.92
-        },
-        "macau": {
-          "initial_handicap_str": "半球/一球",
-          "latest_handicap_str": "平手/半球降",
-          "initial_handicap_val": 0.75,
-          "latest_handicap_val": 0.25,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "半球/一球",
-          "latest_handicap_str": "平手/半球降",
-          "initial_handicap_val": 0.75,
-          "latest_handicap_val": 0.25,
-          "initial_home_water": 1.08,
-          "initial_away_water": 0.7,
-          "latest_home_water": 0.79,
-          "latest_away_water": 0.99
         }
       },
       "is_realtime": true,
@@ -6683,9 +6446,136 @@
             0.9
           ],
           "payout": 0.907
+        },
+        "macau": {
+          "initial_handicap_str": "一球/球半",
+          "latest_handicap_str": "球半升",
+          "initial_handicap_val": 1.25,
+          "latest_handicap_val": 1.5,
+          "handicap_path": []
         }
       },
-      "asian_handicap": {},
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "一球/球半",
+          "latest_handicap_str": "球半升",
+          "initial_handicap_val": 1.25,
+          "latest_handicap_val": 1.5,
+          "initial_home_water": 0.78,
+          "initial_away_water": 1.0,
+          "latest_home_water": 0.86,
+          "latest_away_water": 0.92
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1420998": {
+      "match_name": "马瑟韦尔 vs 圣约翰斯通",
+      "home": "马瑟韦尔",
+      "away": "圣约翰斯通",
+      "league": "苏超",
+      "match_time": "01-02 22:50",
+      "jingcai_id": "",
+      "beidan_id": "北单057",
+      "fixture_id": "1420998",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            2.1,
+            3.5,
+            3.25
+          ],
+          "initial_odds": [
+            1.85,
+            3.7,
+            3.7
+          ],
+          "kelly": [
+            0.94,
+            0.96,
+            0.91
+          ],
+          "payout": 0.9349
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            2.1,
+            3.3,
+            3.25
+          ],
+          "initial_odds": [
+            1.83,
+            3.6,
+            3.7
+          ],
+          "kelly": [
+            0.94,
+            0.9,
+            0.91
+          ],
+          "payout": 0.92
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            2.1,
+            3.4,
+            3.4
+          ],
+          "initial_odds": [
+            1.85,
+            3.8,
+            3.8
+          ],
+          "kelly": [
+            0.94,
+            0.93,
+            0.95
+          ],
+          "payout": 0.9395
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            2.1,
+            3.3,
+            3.25
+          ],
+          "initial_odds": [
+            1.85,
+            3.6,
+            3.75
+          ],
+          "kelly": [
+            0.94,
+            0.9,
+            0.91
+          ],
+          "payout": 0.92
+        },
+        "macau": {
+          "initial_handicap_str": "半球/一球",
+          "latest_handicap_str": "平手/半球降",
+          "initial_handicap_val": 0.75,
+          "latest_handicap_val": 0.25,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "半球/一球",
+          "latest_handicap_str": "平手/半球降",
+          "initial_handicap_val": 0.75,
+          "latest_handicap_val": 0.25,
+          "initial_home_water": 1.08,
+          "initial_away_water": 0.7,
+          "latest_home_water": 0.79,
+          "latest_away_water": 0.99
+        }
+      },
       "is_realtime": true,
       "data_quality": "realtime"
     },
@@ -6699,6 +6589,82 @@
       "beidan_id": "北单058",
       "fixture_id": "1421222",
       "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            4.75,
+            3.8,
+            1.57
+          ],
+          "initial_odds": [
+            5.0,
+            3.9,
+            1.53
+          ],
+          "kelly": [
+            0.85,
+            0.92,
+            0.91
+          ],
+          "payout": 0.9004
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            5.0,
+            3.8,
+            1.57
+          ],
+          "initial_odds": [
+            5.75,
+            3.9,
+            1.5
+          ],
+          "kelly": [
+            0.9,
+            0.92,
+            0.91
+          ],
+          "payout": 0.909
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            4.8,
+            3.7,
+            1.57
+          ],
+          "initial_odds": [
+            4.8,
+            3.8,
+            1.55
+          ],
+          "kelly": [
+            0.86,
+            0.9,
+            0.91
+          ],
+          "payout": 0.8964
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            5.0,
+            3.5,
+            1.62
+          ],
+          "initial_odds": [
+            5.5,
+            3.9,
+            1.5
+          ],
+          "kelly": [
+            0.9,
+            0.85,
+            0.94
+          ],
+          "payout": 0.9066
+        },
         "macau": {
           "initial_handicap_str": "受一球",
           "latest_handicap_str": "受一球",
@@ -6732,6 +6698,82 @@
       "beidan_id": "北单059",
       "fixture_id": "1421227",
       "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            2.6,
+            3.3,
+            2.35
+          ],
+          "initial_odds": [
+            2.7,
+            3.25,
+            2.3
+          ],
+          "kelly": [
+            0.84,
+            0.96,
+            0.91
+          ],
+          "payout": 0.8983
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            2.8,
+            3.2,
+            2.38
+          ],
+          "initial_odds": [
+            3.0,
+            3.2,
+            2.25
+          ],
+          "kelly": [
+            0.9,
+            0.93,
+            0.92
+          ],
+          "payout": 0.9176
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            2.75,
+            3.1,
+            2.3
+          ],
+          "initial_odds": [
+            2.9,
+            3.0,
+            2.25
+          ],
+          "kelly": [
+            0.89,
+            0.9,
+            0.89
+          ],
+          "payout": 0.8921
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            2.88,
+            2.9,
+            2.4
+          ],
+          "initial_odds": [
+            2.63,
+            2.9,
+            2.6
+          ],
+          "kelly": [
+            0.93,
+            0.85,
+            0.93
+          ],
+          "payout": 0.9019
+        },
         "macau": {
           "initial_handicap_str": "受平手/半球",
           "latest_handicap_str": "受平手/半球",
@@ -6748,8 +6790,477 @@
           "latest_handicap_val": -0.25,
           "initial_home_water": 0.8,
           "initial_away_water": 0.98,
-          "latest_home_water": 0.74,
-          "latest_away_water": 1.04
+          "latest_home_water": 0.73,
+          "latest_away_water": 1.05
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1426115": {
+      "match_name": "吉林汉姆 vs 埃克塞特城",
+      "home": "吉林汉姆",
+      "away": "埃克塞特城",
+      "league": "英乙",
+      "match_time": "01-02 22:50",
+      "jingcai_id": "",
+      "beidan_id": "北单053",
+      "fixture_id": "1426115",
+      "companies": {
+        "macau": {
+          "initial_handicap_str": "平手/半球",
+          "latest_handicap_str": "平手/半球",
+          "initial_handicap_val": 0.25,
+          "latest_handicap_val": 0.25,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "平手/半球",
+          "latest_handicap_str": "平手/半球",
+          "initial_handicap_val": 0.25,
+          "latest_handicap_val": 0.25,
+          "initial_home_water": 0.93,
+          "initial_away_water": 0.85,
+          "latest_home_water": 0.86,
+          "latest_away_water": 0.92
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1421235": {
+      "match_name": "拉茨流浪者 vs 阿布罗斯",
+      "home": "拉茨流浪者",
+      "away": "阿布罗斯",
+      "league": "苏冠",
+      "match_time": "01-02 22:50",
+      "jingcai_id": "",
+      "beidan_id": "北单061",
+      "fixture_id": "1421235",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            1.65,
+            3.3,
+            4.75
+          ],
+          "initial_odds": [
+            1.57,
+            3.6,
+            5.0
+          ],
+          "kelly": [
+            0.92,
+            0.86,
+            0.86
+          ],
+          "payout": 0.8932
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            1.62,
+            3.6,
+            5.0
+          ],
+          "initial_odds": [
+            1.57,
+            3.6,
+            5.5
+          ],
+          "kelly": [
+            0.9,
+            0.94,
+            0.91
+          ],
+          "payout": 0.9132
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            1.65,
+            3.4,
+            4.6
+          ],
+          "initial_odds": [
+            1.57,
+            3.7,
+            4.8
+          ],
+          "kelly": [
+            0.92,
+            0.89,
+            0.83
+          ],
+          "payout": 0.8948
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            1.7,
+            3.2,
+            4.8
+          ],
+          "initial_odds": [
+            1.65,
+            3.4,
+            5.0
+          ],
+          "kelly": [
+            0.95,
+            0.84,
+            0.87
+          ],
+          "payout": 0.9017
+        },
+        "macau": {
+          "initial_handicap_str": "半球/一球",
+          "latest_handicap_str": "半球/一球",
+          "initial_handicap_val": 0.75,
+          "latest_handicap_val": 0.75,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "半球/一球",
+          "latest_handicap_str": "半球/一球",
+          "initial_handicap_val": 0.75,
+          "latest_handicap_val": 0.75,
+          "initial_home_water": 0.76,
+          "initial_away_water": 1.02,
+          "latest_home_water": 0.87,
+          "latest_away_water": 0.91
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1421238": {
+      "match_name": "斯坦豪斯摩尔 vs 帕尔蒂克",
+      "home": "斯坦豪斯摩尔",
+      "away": "帕尔蒂克",
+      "league": "苏冠",
+      "match_time": "01-02 22:50",
+      "jingcai_id": "",
+      "beidan_id": "北单062",
+      "fixture_id": "1421238",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            5.75,
+            3.9,
+            1.48
+          ],
+          "initial_odds": [
+            6.0,
+            3.9,
+            1.45
+          ],
+          "kelly": [
+            0.89,
+            0.86,
+            0.92
+          ],
+          "payout": 0.9042
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            6.0,
+            4.1,
+            1.45
+          ],
+          "initial_odds": [
+            5.75,
+            3.9,
+            1.5
+          ],
+          "kelly": [
+            0.93,
+            0.9,
+            0.91
+          ],
+          "payout": 0.9089
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            5.5,
+            4.0,
+            1.44
+          ],
+          "initial_odds": [
+            5.25,
+            4.0,
+            1.48
+          ],
+          "kelly": [
+            0.85,
+            0.88,
+            0.9
+          ],
+          "payout": 0.8879
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            6.0,
+            4.0,
+            1.44
+          ],
+          "initial_odds": [
+            5.0,
+            3.8,
+            1.53
+          ],
+          "kelly": [
+            0.93,
+            0.88,
+            0.9
+          ],
+          "payout": 0.9
+        },
+        "macau": {
+          "initial_handicap_str": "受一球",
+          "latest_handicap_str": "受一球",
+          "initial_handicap_val": -1.0,
+          "latest_handicap_val": -1.0,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "受一球",
+          "latest_handicap_str": "受一球",
+          "initial_handicap_val": -1.0,
+          "latest_handicap_val": -1.0,
+          "initial_home_water": 0.93,
+          "initial_away_water": 0.85,
+          "latest_home_water": 0.99,
+          "latest_away_water": 0.79
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1430471": {
+      "match_name": "赫罗纳 vs 萨瓦德尔",
+      "home": "赫罗纳",
+      "away": "萨瓦德尔",
+      "league": "西乙",
+      "match_time": "01-02 23:05",
+      "jingcai_id": "",
+      "beidan_id": "北单064",
+      "fixture_id": "1430471",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            2.0,
+            3.6,
+            3.4
+          ],
+          "initial_odds": [
+            1.7,
+            3.4,
+            5.0
+          ],
+          "kelly": [
+            0.93,
+            1.01,
+            0.86
+          ],
+          "payout": 0.9329
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            1.95,
+            3.25,
+            3.6
+          ],
+          "initial_odds": [
+            1.85,
+            3.3,
+            4.0
+          ],
+          "kelly": [
+            0.91,
+            0.91,
+            0.91
+          ],
+          "payout": 0.9105
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            1.95,
+            3.1,
+            3.5
+          ],
+          "initial_odds": [
+            1.83,
+            3.2,
+            3.9
+          ],
+          "kelly": [
+            0.91,
+            0.87,
+            0.89
+          ],
+          "payout": 0.892
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            1.95,
+            3.25,
+            3.6
+          ],
+          "initial_odds": [
+            1.83,
+            3.4,
+            4.0
+          ],
+          "kelly": [
+            0.91,
+            0.91,
+            0.91
+          ],
+          "payout": 0.9105
+        },
+        "macau": {
+          "initial_handicap_str": "半球",
+          "latest_handicap_str": "半球",
+          "initial_handicap_val": 0.5,
+          "latest_handicap_val": 0.5,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "半球",
+          "latest_handicap_str": "半球",
+          "initial_handicap_val": 0.5,
+          "latest_handicap_val": 0.5,
+          "initial_home_water": 0.87,
+          "initial_away_water": 0.91,
+          "latest_home_water": 1.01,
+          "latest_away_water": 0.77
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1430516": {
+      "match_name": "巴拉多利德 vs 布尔戈斯",
+      "home": "巴拉多利德",
+      "away": "布尔戈斯",
+      "league": "西乙",
+      "match_time": "01-02 01:20",
+      "jingcai_id": "",
+      "beidan_id": "北单069",
+      "fixture_id": "1430516",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            1.75,
+            3.7,
+            4.33
+          ],
+          "initial_odds": [
+            1.8,
+            3.3,
+            4.33
+          ],
+          "kelly": [
+            0.91,
+            0.97,
+            0.95
+          ],
+          "payout": 0.9323
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            1.73,
+            3.5,
+            4.33
+          ],
+          "initial_odds": [
+            1.87,
+            3.4,
+            3.8
+          ],
+          "kelly": [
+            0.9,
+            0.92,
+            0.95
+          ],
+          "payout": 0.9135
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            1.75,
+            3.3,
+            4.0
+          ],
+          "initial_odds": [
+            1.83,
+            3.25,
+            3.8
+          ],
+          "kelly": [
+            0.91,
+            0.87,
+            0.87
+          ],
+          "payout": 0.8893
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            1.75,
+            3.4,
+            4.2
+          ],
+          "initial_odds": [
+            1.8,
+            3.3,
+            4.33
+          ],
+          "kelly": [
+            0.91,
+            0.89,
+            0.92
+          ],
+          "payout": 0.9061
+        },
+        "macau": {
+          "initial_handicap_str": "半球",
+          "latest_handicap_str": "半球/一球升",
+          "initial_handicap_val": 0.5,
+          "latest_handicap_val": 0.75,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "半球",
+          "latest_handicap_str": "半球/一球升",
+          "initial_handicap_val": 0.5,
+          "latest_handicap_val": 0.75,
+          "initial_home_water": 0.88,
+          "initial_away_water": 0.9,
+          "latest_home_water": 1.0,
+          "latest_away_water": 0.78
         }
       },
       "is_realtime": true,
@@ -6840,217 +7351,9 @@
             0.89
           ],
           "payout": 0.9012
-        },
-        "macau": {
-          "initial_handicap_str": "受半球/一球",
-          "latest_handicap_str": "受半球/一球",
-          "initial_handicap_val": -0.75,
-          "latest_handicap_val": -0.75,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "受半球/一球",
-          "latest_handicap_str": "受半球/一球",
-          "initial_handicap_val": -0.75,
-          "latest_handicap_val": -0.75,
-          "initial_home_water": 0.82,
-          "initial_away_water": 0.96,
-          "latest_home_water": 0.81,
-          "latest_away_water": 0.97
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1421238": {
-      "match_name": "斯坦豪斯摩尔 vs 帕尔蒂克",
-      "home": "斯坦豪斯摩尔",
-      "away": "帕尔蒂克",
-      "league": "苏冠",
-      "match_time": "01-02 22:50",
-      "jingcai_id": "",
-      "beidan_id": "北单062",
-      "fixture_id": "1421238",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            5.75,
-            3.9,
-            1.48
-          ],
-          "initial_odds": [
-            6.0,
-            3.9,
-            1.45
-          ],
-          "kelly": [
-            0.9,
-            0.86,
-            0.92
-          ],
-          "payout": 0.9042
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            6.0,
-            4.1,
-            1.45
-          ],
-          "initial_odds": [
-            5.75,
-            3.9,
-            1.5
-          ],
-          "kelly": [
-            0.94,
-            0.91,
-            0.9
-          ],
-          "payout": 0.9089
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            5.5,
-            4.0,
-            1.44
-          ],
-          "initial_odds": [
-            5.25,
-            4.0,
-            1.48
-          ],
-          "kelly": [
-            0.86,
-            0.88,
-            0.9
-          ],
-          "payout": 0.8879
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            6.0,
-            4.0,
-            1.44
-          ],
-          "initial_odds": [
-            5.0,
-            3.8,
-            1.53
-          ],
-          "kelly": [
-            0.94,
-            0.88,
-            0.9
-          ],
-          "payout": 0.9
         }
       },
       "asian_handicap": {},
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1421235": {
-      "match_name": "拉茨流浪者 vs 阿布罗斯",
-      "home": "拉茨流浪者",
-      "away": "阿布罗斯",
-      "league": "苏冠",
-      "match_time": "01-02 22:50",
-      "jingcai_id": "",
-      "beidan_id": "北单061",
-      "fixture_id": "1421235",
-      "companies": {
-        "macau": {
-          "initial_handicap_str": "半球/一球",
-          "latest_handicap_str": "半球/一球",
-          "initial_handicap_val": 0.75,
-          "latest_handicap_val": 0.75,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "半球/一球",
-          "latest_handicap_str": "半球/一球",
-          "initial_handicap_val": 0.75,
-          "latest_handicap_val": 0.75,
-          "initial_home_water": 0.76,
-          "initial_away_water": 1.02,
-          "latest_home_water": 0.84,
-          "latest_away_water": 0.94
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1430471": {
-      "match_name": "赫罗纳 vs 萨瓦德尔",
-      "home": "赫罗纳",
-      "away": "萨瓦德尔",
-      "league": "西乙",
-      "match_time": "01-02 23:05",
-      "jingcai_id": "",
-      "beidan_id": "北单064",
-      "fixture_id": "1430471",
-      "companies": {
-        "macau": {
-          "initial_handicap_str": "半球",
-          "latest_handicap_str": "半球",
-          "initial_handicap_val": 0.5,
-          "latest_handicap_val": 0.5,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "半球",
-          "latest_handicap_str": "半球",
-          "initial_handicap_val": 0.5,
-          "latest_handicap_val": 0.5,
-          "initial_home_water": 0.87,
-          "initial_away_water": 0.91,
-          "latest_home_water": 1.01,
-          "latest_away_water": 0.77
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1430516": {
-      "match_name": "巴拉多利德 vs 布尔戈斯",
-      "home": "巴拉多利德",
-      "away": "布尔戈斯",
-      "league": "西乙",
-      "match_time": "01-02 01:20",
-      "jingcai_id": "",
-      "beidan_id": "北单069",
-      "fixture_id": "1430516",
-      "companies": {
-        "macau": {
-          "initial_handicap_str": "半球",
-          "latest_handicap_str": "半球/一球升",
-          "initial_handicap_val": 0.5,
-          "latest_handicap_val": 0.75,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "半球",
-          "latest_handicap_str": "半球/一球升",
-          "initial_handicap_val": 0.5,
-          "latest_handicap_val": 0.75,
-          "initial_home_water": 0.88,
-          "initial_away_water": 0.9,
-          "latest_home_water": 1.0,
-          "latest_away_water": 0.78
-        }
-      },
       "is_realtime": true,
       "data_quality": "realtime"
     },
@@ -7064,6 +7367,82 @@
       "beidan_id": "北单070",
       "fixture_id": "1416988",
       "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            2.88,
+            3.1,
+            2.3
+          ],
+          "initial_odds": [
+            2.75,
+            3.0,
+            2.4
+          ],
+          "kelly": [
+            0.91,
+            0.9,
+            0.91
+          ],
+          "payout": 0.9053
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            2.88,
+            3.2,
+            2.3
+          ],
+          "initial_odds": [
+            3.0,
+            3.25,
+            2.2
+          ],
+          "kelly": [
+            0.91,
+            0.93,
+            0.91
+          ],
+          "payout": 0.9137
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            2.8,
+            3.1,
+            2.3
+          ],
+          "initial_odds": [
+            2.9,
+            3.2,
+            2.15
+          ],
+          "kelly": [
+            0.88,
+            0.9,
+            0.91
+          ],
+          "payout": 0.8973
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            2.8,
+            3.1,
+            2.4
+          ],
+          "initial_odds": [
+            2.9,
+            3.0,
+            2.4
+          ],
+          "kelly": [
+            0.88,
+            0.9,
+            0.95
+          ],
+          "payout": 0.9121
+        },
         "macau": {
           "initial_handicap_str": "受平手/半球",
           "latest_handicap_str": "受平手/半球",
@@ -7097,6 +7476,82 @@
       "beidan_id": "北单071",
       "fixture_id": "1416989",
       "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            2.5,
+            3.2,
+            2.55
+          ],
+          "initial_odds": [
+            2.7,
+            3.1,
+            2.38
+          ],
+          "kelly": [
+            0.89,
+            0.92,
+            0.91
+          ],
+          "payout": 0.9053
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            2.6,
+            3.2,
+            2.5
+          ],
+          "initial_odds": [
+            2.62,
+            3.3,
+            2.45
+          ],
+          "kelly": [
+            0.92,
+            0.92,
+            0.9
+          ],
+          "payout": 0.9115
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            2.5,
+            3.1,
+            2.5
+          ],
+          "initial_odds": [
+            2.6,
+            3.25,
+            2.3
+          ],
+          "kelly": [
+            0.89,
+            0.89,
+            0.9
+          ],
+          "payout": 0.8908
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            2.6,
+            3.1,
+            2.63
+          ],
+          "initial_odds": [
+            2.75,
+            3.25,
+            2.4
+          ],
+          "kelly": [
+            0.92,
+            0.89,
+            0.94
+          ],
+          "payout": 0.9196
+        },
         "macau": {
           "initial_handicap_str": "平手",
           "latest_handicap_str": "平手",
@@ -7120,6 +7575,188 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
+    "1416990": {
+      "match_name": "敦刻尔克 vs 布洛涅",
+      "home": "敦刻尔克",
+      "away": "布洛涅",
+      "league": "法乙",
+      "match_time": "01-02 01:50",
+      "jingcai_id": "",
+      "beidan_id": "北单072",
+      "fixture_id": "1416990",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            2.63,
+            3.0,
+            2.5
+          ],
+          "initial_odds": [
+            2.1,
+            3.1,
+            3.25
+          ],
+          "kelly": [
+            0.93,
+            0.84,
+            0.91
+          ],
+          "payout": 0.898
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            2.6,
+            3.3,
+            2.45
+          ],
+          "initial_odds": [
+            2.3,
+            3.3,
+            2.75
+          ],
+          "kelly": [
+            0.92,
+            0.93,
+            0.89
+          ],
+          "payout": 0.9126
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            2.6,
+            3.2,
+            2.4
+          ],
+          "initial_odds": [
+            2.25,
+            3.2,
+            2.7
+          ],
+          "kelly": [
+            0.92,
+            0.9,
+            0.88
+          ],
+          "payout": 0.8978
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            2.6,
+            3.25,
+            2.5
+          ],
+          "initial_odds": [
+            2.25,
+            3.1,
+            3.1
+          ],
+          "kelly": [
+            0.92,
+            0.91,
+            0.91
+          ],
+          "payout": 0.9155
+        }
+      },
+      "asian_handicap": {},
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1416991": {
+      "match_name": "格勒诺布尔 vs 索肖",
+      "home": "格勒诺布尔",
+      "away": "索肖",
+      "league": "法乙",
+      "match_time": "01-02 01:50",
+      "jingcai_id": "",
+      "beidan_id": "北单073",
+      "fixture_id": "1416991",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            2.55,
+            2.88,
+            2.63
+          ],
+          "initial_odds": [
+            2.5,
+            2.9,
+            2.63
+          ],
+          "kelly": [
+            0.94,
+            0.88,
+            0.86
+          ],
+          "payout": 0.8932
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            2.5,
+            3.0,
+            2.75
+          ],
+          "initial_odds": [
+            2.4,
+            3.0,
+            2.88
+          ],
+          "kelly": [
+            0.92,
+            0.92,
+            0.9
+          ],
+          "payout": 0.9116
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            2.45,
+            3.0,
+            2.7
+          ],
+          "initial_odds": [
+            2.37,
+            3.0,
+            2.8
+          ],
+          "kelly": [
+            0.9,
+            0.92,
+            0.88
+          ],
+          "payout": 0.8994
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            2.5,
+            2.9,
+            2.88
+          ],
+          "initial_odds": [
+            2.6,
+            2.88,
+            2.8
+          ],
+          "kelly": [
+            0.92,
+            0.89,
+            0.94
+          ],
+          "payout": 0.9157
+        }
+      },
+      "asian_handicap": {},
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
     "1416993": {
       "match_name": "蒙彼利埃 vs 甘冈",
       "home": "蒙彼利埃",
@@ -7130,82 +7767,6 @@
       "beidan_id": "北单074",
       "fixture_id": "1416993",
       "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            1.85,
-            3.25,
-            3.7
-          ],
-          "initial_odds": [
-            1.8,
-            3.25,
-            4.1
-          ],
-          "kelly": [
-            0.88,
-            0.86,
-            0.96
-          ],
-          "payout": 0.8941
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            1.9,
-            3.4,
-            3.6
-          ],
-          "initial_odds": [
-            1.92,
-            3.5,
-            3.5
-          ],
-          "kelly": [
-            0.9,
-            0.9,
-            0.93
-          ],
-          "payout": 0.9106
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            1.91,
-            3.3,
-            3.4
-          ],
-          "initial_odds": [
-            1.91,
-            3.3,
-            3.4
-          ],
-          "kelly": [
-            0.91,
-            0.88,
-            0.88
-          ],
-          "payout": 0.8923
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            1.95,
-            3.4,
-            3.6
-          ],
-          "initial_odds": [
-            1.91,
-            3.3,
-            3.8
-          ],
-          "kelly": [
-            0.93,
-            0.9,
-            0.93
-          ],
-          "payout": 0.9219
-        },
         "macau": {
           "initial_handicap_str": "半球",
           "latest_handicap_str": "半球",
@@ -7242,9 +7803,9 @@
         "bet365": {
           "name": "bet365",
           "latest_odds": [
-            2.5,
+            2.45,
             3.3,
-            2.4
+            2.45
           ],
           "initial_odds": [
             2.4,
@@ -7252,11 +7813,11 @@
             2.6
           ],
           "kelly": [
-            0.91,
+            0.89,
             0.9,
-            0.87
+            0.89
           ],
-          "payout": 0.8931
+          "payout": 0.8934
         },
         "weide": {
           "name": "weide",
@@ -7400,8 +7961,8 @@
           ],
           "kelly": [
             0.88,
-            0.9,
-            0.89
+            0.89,
+            0.9
           ],
           "payout": 0.8908
         },
@@ -7419,7 +7980,7 @@
           ],
           "kelly": [
             0.93,
-            0.87,
+            0.86,
             0.94
           ],
           "payout": 0.9143
@@ -7490,7 +8051,7 @@
           ],
           "kelly": [
             0.91,
-            0.92,
+            0.91,
             0.93
           ],
           "payout": 0.9164
@@ -7518,8 +8079,8 @@
           "name": "william_hill",
           "latest_odds": [
             1.75,
-            3.6,
-            4.0
+            3.9,
+            3.9
           ],
           "initial_odds": [
             2.0,
@@ -7528,10 +8089,10 @@
           ],
           "kelly": [
             0.92,
-            0.87,
-            0.93
+            0.94,
+            0.9
           ],
-          "payout": 0.9097
+          "payout": 0.9223
         },
         "macau": {
           "initial_handicap_str": "平手/半球",
@@ -7551,297 +8112,6 @@
           "initial_away_water": 1.1,
           "latest_home_water": 0.95,
           "latest_away_water": 0.83
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1416991": {
-      "match_name": "格勒诺布尔 vs 索肖",
-      "home": "格勒诺布尔",
-      "away": "索肖",
-      "league": "法乙",
-      "match_time": "01-02 01:50",
-      "jingcai_id": "",
-      "beidan_id": "北单073",
-      "fixture_id": "1416991",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            2.55,
-            2.88,
-            2.63
-          ],
-          "initial_odds": [
-            2.5,
-            2.9,
-            2.63
-          ],
-          "kelly": [
-            0.94,
-            0.88,
-            0.86
-          ],
-          "payout": 0.8932
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            2.5,
-            3.0,
-            2.75
-          ],
-          "initial_odds": [
-            2.4,
-            3.0,
-            2.88
-          ],
-          "kelly": [
-            0.92,
-            0.92,
-            0.89
-          ],
-          "payout": 0.9116
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            2.45,
-            3.0,
-            2.7
-          ],
-          "initial_odds": [
-            2.37,
-            3.0,
-            2.8
-          ],
-          "kelly": [
-            0.9,
-            0.92,
-            0.88
-          ],
-          "payout": 0.8994
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            2.5,
-            2.9,
-            2.88
-          ],
-          "initial_odds": [
-            2.6,
-            2.88,
-            2.8
-          ],
-          "kelly": [
-            0.92,
-            0.89,
-            0.94
-          ],
-          "payout": 0.9157
-        }
-      },
-      "asian_handicap": {},
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1416990": {
-      "match_name": "敦刻尔克 vs 布洛涅",
-      "home": "敦刻尔克",
-      "away": "布洛涅",
-      "league": "法乙",
-      "match_time": "01-02 01:50",
-      "jingcai_id": "",
-      "beidan_id": "北单072",
-      "fixture_id": "1416990",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            2.63,
-            3.0,
-            2.5
-          ],
-          "initial_odds": [
-            2.1,
-            3.1,
-            3.25
-          ],
-          "kelly": [
-            0.93,
-            0.84,
-            0.92
-          ],
-          "payout": 0.898
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            2.6,
-            3.3,
-            2.45
-          ],
-          "initial_odds": [
-            2.3,
-            3.3,
-            2.75
-          ],
-          "kelly": [
-            0.92,
-            0.93,
-            0.9
-          ],
-          "payout": 0.9126
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            2.6,
-            3.2,
-            2.4
-          ],
-          "initial_odds": [
-            2.25,
-            3.2,
-            2.7
-          ],
-          "kelly": [
-            0.92,
-            0.9,
-            0.88
-          ],
-          "payout": 0.8978
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            2.63,
-            3.25,
-            2.45
-          ],
-          "initial_odds": [
-            2.25,
-            3.1,
-            3.1
-          ],
-          "kelly": [
-            0.93,
-            0.91,
-            0.9
-          ],
-          "payout": 0.9123
-        }
-      },
-      "asian_handicap": {},
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1430523": {
-      "match_name": "科尔多瓦 vs 安道尔FC",
-      "home": "科尔多瓦",
-      "away": "安道尔FC",
-      "league": "西乙",
-      "match_time": "01-03 20:50",
-      "jingcai_id": "",
-      "beidan_id": "北单088",
-      "fixture_id": "1430523",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            1.9,
-            3.6,
-            3.9
-          ],
-          "initial_odds": [
-            1.75,
-            3.6,
-            4.1
-          ],
-          "kelly": [
-            0.94,
-            0.87,
-            1.02
-          ],
-          "payout": 0.9429
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            1.85,
-            3.8,
-            3.4
-          ],
-          "initial_odds": [
-            1.72,
-            3.9,
-            3.9
-          ],
-          "kelly": [
-            0.92,
-            0.92,
-            0.89
-          ],
-          "payout": 0.9109
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            1.83,
-            3.7,
-            3.3
-          ],
-          "initial_odds": [
-            1.73,
-            3.7,
-            3.7
-          ],
-          "kelly": [
-            0.91,
-            0.9,
-            0.87
-          ],
-          "payout": 0.8931
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            1.85,
-            3.7,
-            3.4
-          ],
-          "initial_odds": [
-            1.75,
-            3.75,
-            4.0
-          ],
-          "kelly": [
-            0.92,
-            0.9,
-            0.89
-          ],
-          "payout": 0.905
-        },
-        "macau": {
-          "initial_handicap_str": "半球",
-          "latest_handicap_str": "半球",
-          "initial_handicap_val": 0.5,
-          "latest_handicap_val": 0.5,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "半球",
-          "latest_handicap_str": "半球",
-          "initial_handicap_val": 0.5,
-          "latest_handicap_val": 0.5,
-          "initial_home_water": 0.78,
-          "initial_away_water": 1.0,
-          "latest_home_water": 0.86,
-          "latest_away_water": 0.92
         }
       },
       "is_realtime": true,
@@ -7891,7 +8161,7 @@
           "kelly": [
             0.93,
             0.93,
-            0.9
+            0.91
           ],
           "payout": 0.922
         },
@@ -7951,115 +8221,6 @@
           "initial_away_water": 0.76,
           "latest_home_water": 0.74,
           "latest_away_water": 1.04
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "2299854": {
-      "match_name": "法鲁人 vs 科英布拉大学",
-      "home": "法鲁人",
-      "away": "科英布拉大学",
-      "league": "葡萄牙杯",
-      "match_time": "01-03 23:20",
-      "jingcai_id": "",
-      "beidan_id": "北单096",
-      "fixture_id": "2299854",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            2.1,
-            3.4,
-            3.4
-          ],
-          "initial_odds": [
-            2.3,
-            3.6,
-            2.88
-          ],
-          "kelly": [
-            0.93,
-            0.93,
-            0.97
-          ],
-          "payout": 0.9395
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            2.25,
-            3.6,
-            2.7
-          ],
-          "initial_odds": [
-            2.37,
-            3.6,
-            2.55
-          ],
-          "kelly": [
-            0.99,
-            0.98,
-            0.77
-          ],
-          "payout": 0.9153
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            2.0,
-            3.3,
-            3.1
-          ],
-          "initial_odds": [
-            2.3,
-            3.9,
-            2.37
-          ],
-          "kelly": [
-            0.88,
-            0.9,
-            0.89
-          ],
-          "payout": 0.8884
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            2.0,
-            3.1,
-            3.1
-          ],
-          "initial_odds": [
-            2.25,
-            3.5,
-            2.5
-          ],
-          "kelly": [
-            0.88,
-            0.85,
-            0.89
-          ],
-          "payout": 0.8732
-        },
-        "macau": {
-          "initial_handicap_str": "平手/半球",
-          "latest_handicap_str": "平手/半球",
-          "initial_handicap_val": 0.25,
-          "latest_handicap_val": 0.25,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "平手/半球",
-          "latest_handicap_str": "平手/半球",
-          "initial_handicap_val": 0.25,
-          "latest_handicap_val": 0.25,
-          "initial_home_water": 0.96,
-          "initial_away_water": 0.74,
-          "latest_home_water": 0.75,
-          "latest_away_water": 0.95
         }
       },
       "is_realtime": true,
@@ -8174,203 +8335,36 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
-    "1430509": {
-      "match_name": "皇家奥维耶多 vs 卡斯特利翁",
-      "home": "皇家奥维耶多",
-      "away": "卡斯特利翁",
+    "1430523": {
+      "match_name": "科尔多瓦 vs 安道尔FC",
+      "home": "科尔多瓦",
+      "away": "安道尔FC",
       "league": "西乙",
-      "match_time": "01-03 01:20",
+      "match_time": "01-03 20:50",
       "jingcai_id": "",
-      "beidan_id": "北单105",
-      "fixture_id": "1430509",
+      "beidan_id": "北单088",
+      "fixture_id": "1430523",
       "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            3.9,
-            3.5,
-            1.9
-          ],
-          "initial_odds": [
-            3.5,
-            3.3,
-            2.0
-          ],
-          "kelly": [
-            0.98,
-            0.94,
-            0.91
-          ],
-          "payout": 0.9359
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            3.7,
-            3.4,
-            1.87
-          ],
-          "initial_odds": [
-            3.75,
-            3.4,
-            1.87
-          ],
-          "kelly": [
-            0.93,
-            0.91,
-            0.9
-          ],
-          "payout": 0.9098
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            3.5,
-            3.3,
-            1.91
-          ],
-          "initial_odds": [
-            3.6,
-            3.25,
-            1.85
-          ],
-          "kelly": [
-            0.88,
-            0.89,
-            0.92
-          ],
-          "payout": 0.899
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            3.75,
-            3.3,
-            1.91
-          ],
-          "initial_odds": [
-            3.7,
-            3.3,
-            1.91
-          ],
-          "kelly": [
-            0.94,
-            0.89,
-            0.92
-          ],
-          "payout": 0.9147
-        },
         "macau": {
-          "initial_handicap_str": "受半球",
-          "latest_handicap_str": "受半球",
-          "initial_handicap_val": -0.5,
-          "latest_handicap_val": -0.5,
+          "initial_handicap_str": "半球",
+          "latest_handicap_str": "半球",
+          "initial_handicap_val": 0.5,
+          "latest_handicap_val": 0.5,
           "handicap_path": []
         }
       },
       "asian_handicap": {
         "macau": {
-          "initial_handicap_str": "受半球",
-          "latest_handicap_str": "受半球",
-          "initial_handicap_val": -0.5,
-          "latest_handicap_val": -0.5,
-          "initial_home_water": 0.88,
-          "initial_away_water": 0.9,
+          "initial_handicap_str": "半球",
+          "latest_handicap_str": "半球",
+          "initial_handicap_val": 0.5,
+          "latest_handicap_val": 0.5,
+          "initial_home_water": 0.78,
+          "initial_away_water": 1.0,
           "latest_home_water": 0.86,
           "latest_away_water": 0.92
         }
       },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1438307": {
-      "match_name": "波尔图B队 vs 托伦斯",
-      "home": "波尔图B队",
-      "away": "托伦斯",
-      "league": "葡甲",
-      "match_time": "01-03 23:20",
-      "jingcai_id": "",
-      "beidan_id": "北单097",
-      "fixture_id": "1438307",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            3.5,
-            3.3,
-            1.9
-          ],
-          "initial_odds": [
-            3.1,
-            3.25,
-            2.05
-          ],
-          "kelly": [
-            0.92,
-            0.89,
-            0.89
-          ],
-          "payout": 0.8968
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            3.6,
-            3.4,
-            1.93
-          ],
-          "initial_odds": [
-            3.9,
-            3.7,
-            1.75
-          ],
-          "kelly": [
-            0.95,
-            0.91,
-            0.9
-          ],
-          "payout": 0.9174
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            3.3,
-            3.3,
-            1.95
-          ],
-          "initial_odds": [
-            3.7,
-            3.5,
-            1.75
-          ],
-          "kelly": [
-            0.87,
-            0.89,
-            0.91
-          ],
-          "payout": 0.8938
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            3.4,
-            3.25,
-            1.95
-          ],
-          "initial_odds": [
-            3.8,
-            3.5,
-            1.75
-          ],
-          "kelly": [
-            0.9,
-            0.87,
-            0.91
-          ],
-          "payout": 0.8972
-        }
-      },
-      "asian_handicap": {},
       "is_realtime": true,
       "data_quality": "realtime"
     },
@@ -8483,6 +8477,148 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
+    "2299854": {
+      "match_name": "法鲁人 vs 科英布拉大学",
+      "home": "法鲁人",
+      "away": "科英布拉大学",
+      "league": "葡萄牙杯",
+      "match_time": "01-03 23:20",
+      "jingcai_id": "",
+      "beidan_id": "北单096",
+      "fixture_id": "2299854",
+      "companies": {
+        "macau": {
+          "initial_handicap_str": "平手/半球",
+          "latest_handicap_str": "平手/半球",
+          "initial_handicap_val": 0.25,
+          "latest_handicap_val": 0.25,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "平手/半球",
+          "latest_handicap_str": "平手/半球",
+          "initial_handicap_val": 0.25,
+          "latest_handicap_val": 0.25,
+          "initial_home_water": 0.96,
+          "initial_away_water": 0.74,
+          "latest_home_water": 0.75,
+          "latest_away_water": 0.95
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1430509": {
+      "match_name": "皇家奥维耶多 vs 卡斯特利翁",
+      "home": "皇家奥维耶多",
+      "away": "卡斯特利翁",
+      "league": "西乙",
+      "match_time": "01-03 01:20",
+      "jingcai_id": "",
+      "beidan_id": "北单105",
+      "fixture_id": "1430509",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            3.9,
+            3.5,
+            1.9
+          ],
+          "initial_odds": [
+            3.5,
+            3.3,
+            2.0
+          ],
+          "kelly": [
+            0.98,
+            0.94,
+            0.91
+          ],
+          "payout": 0.9359
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            3.7,
+            3.4,
+            1.87
+          ],
+          "initial_odds": [
+            3.75,
+            3.4,
+            1.87
+          ],
+          "kelly": [
+            0.93,
+            0.91,
+            0.9
+          ],
+          "payout": 0.9098
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            3.5,
+            3.3,
+            1.91
+          ],
+          "initial_odds": [
+            3.6,
+            3.25,
+            1.85
+          ],
+          "kelly": [
+            0.88,
+            0.89,
+            0.92
+          ],
+          "payout": 0.899
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            3.75,
+            3.3,
+            1.91
+          ],
+          "initial_odds": [
+            3.7,
+            3.3,
+            1.91
+          ],
+          "kelly": [
+            0.94,
+            0.89,
+            0.92
+          ],
+          "payout": 0.9147
+        },
+        "macau": {
+          "initial_handicap_str": "受半球",
+          "latest_handicap_str": "受半球",
+          "initial_handicap_val": -0.5,
+          "latest_handicap_val": -0.5,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "受半球",
+          "latest_handicap_str": "受半球",
+          "initial_handicap_val": -0.5,
+          "latest_handicap_val": -0.5,
+          "initial_home_water": 0.88,
+          "initial_away_water": 0.9,
+          "latest_home_water": 0.86,
+          "latest_away_water": 0.92
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
     "2299853": {
       "match_name": "吉尔维森特 vs 布拉加",
       "home": "吉尔维森特",
@@ -8568,136 +8704,9 @@
             0.89
           ],
           "payout": 0.8912
-        },
-        "macau": {
-          "initial_handicap_str": "受平手/半球",
-          "latest_handicap_str": "受半球降",
-          "initial_handicap_val": -0.25,
-          "latest_handicap_val": -0.5,
-          "handicap_path": []
         }
       },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "受平手/半球",
-          "latest_handicap_str": "受半球降",
-          "initial_handicap_val": -0.25,
-          "latest_handicap_val": -0.5,
-          "initial_home_water": 0.9,
-          "initial_away_water": 0.8,
-          "latest_home_water": 0.89,
-          "latest_away_water": 0.81
-        }
-      },
-      "is_realtime": true,
-      "data_quality": "realtime"
-    },
-    "1430485": {
-      "match_name": "莱加内斯 vs 塞尔塔B队",
-      "home": "莱加内斯",
-      "away": "塞尔塔B队",
-      "league": "西乙",
-      "match_time": "01-04 01:50",
-      "jingcai_id": "",
-      "beidan_id": "北单112",
-      "fixture_id": "1430485",
-      "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            1.75,
-            3.6,
-            4.5
-          ],
-          "initial_odds": [
-            1.73,
-            3.6,
-            4.5
-          ],
-          "kelly": [
-            0.93,
-            0.91,
-            0.97
-          ],
-          "payout": 0.9333
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            1.7,
-            3.7,
-            4.2
-          ],
-          "initial_odds": [
-            1.73,
-            3.6,
-            4.33
-          ],
-          "kelly": [
-            0.9,
-            0.94,
-            0.91
-          ],
-          "payout": 0.9119
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            1.73,
-            3.5,
-            4.0
-          ],
-          "initial_odds": [
-            1.7,
-            3.6,
-            4.0
-          ],
-          "kelly": [
-            0.92,
-            0.89,
-            0.87
-          ],
-          "payout": 0.8979
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            1.75,
-            3.6,
-            4.2
-          ],
-          "initial_odds": [
-            1.75,
-            3.5,
-            4.2
-          ],
-          "kelly": [
-            0.93,
-            0.91,
-            0.91
-          ],
-          "payout": 0.9197
-        },
-        "macau": {
-          "initial_handicap_str": "半球/一球",
-          "latest_handicap_str": "半球/一球",
-          "initial_handicap_val": 0.75,
-          "latest_handicap_val": 0.75,
-          "handicap_path": []
-        }
-      },
-      "asian_handicap": {
-        "macau": {
-          "initial_handicap_str": "半球/一球",
-          "latest_handicap_str": "半球/一球",
-          "initial_handicap_val": 0.75,
-          "latest_handicap_val": 0.75,
-          "initial_home_water": 0.93,
-          "initial_away_water": 0.85,
-          "latest_home_water": 0.97,
-          "latest_away_water": 0.81
-        }
-      },
+      "asian_handicap": {},
       "is_realtime": true,
       "data_quality": "realtime"
     },
@@ -8711,82 +8720,6 @@
       "beidan_id": "北单110",
       "fixture_id": "1430501",
       "companies": {
-        "bet365": {
-          "name": "bet365",
-          "latest_odds": [
-            1.8,
-            3.4,
-            4.75
-          ],
-          "initial_odds": [
-            1.73,
-            3.4,
-            4.75
-          ],
-          "kelly": [
-            0.93,
-            0.92,
-            1.01
-          ],
-          "payout": 0.9432
-        },
-        "weide": {
-          "name": "weide",
-          "latest_odds": [
-            1.73,
-            3.4,
-            4.5
-          ],
-          "initial_odds": [
-            1.75,
-            3.4,
-            4.33
-          ],
-          "kelly": [
-            0.9,
-            0.92,
-            0.96
-          ],
-          "payout": 0.9138
-        },
-        "libo": {
-          "name": "libo",
-          "latest_odds": [
-            1.75,
-            3.25,
-            4.2
-          ],
-          "initial_odds": [
-            1.75,
-            3.25,
-            4.2
-          ],
-          "kelly": [
-            0.91,
-            0.87,
-            0.89
-          ],
-          "payout": 0.8951
-        },
-        "william_hill": {
-          "name": "william_hill",
-          "latest_odds": [
-            1.75,
-            3.4,
-            4.2
-          ],
-          "initial_odds": [
-            1.85,
-            3.3,
-            3.9
-          ],
-          "kelly": [
-            0.91,
-            0.92,
-            0.89
-          ],
-          "payout": 0.9061
-        },
         "macau": {
           "initial_handicap_str": "半球/一球",
           "latest_handicap_str": "半球/一球",
@@ -8810,15 +8743,15 @@
       "is_realtime": true,
       "data_quality": "realtime"
     },
-    "1430463": {
-      "match_name": "埃登斯 vs 休达",
-      "home": "埃登斯",
-      "away": "休达",
+    "1430485": {
+      "match_name": "莱加内斯 vs 塞尔塔B队",
+      "home": "莱加内斯",
+      "away": "塞尔塔B队",
       "league": "西乙",
-      "match_time": "01-04 03:50",
+      "match_time": "01-04 01:50",
       "jingcai_id": "",
-      "beidan_id": "北单118",
-      "fixture_id": "1430463",
+      "beidan_id": "北单112",
+      "fixture_id": "1430485",
       "companies": {
         "macau": {
           "initial_handicap_str": "半球/一球",
@@ -8834,12 +8767,103 @@
           "latest_handicap_str": "半球/一球",
           "initial_handicap_val": 0.75,
           "latest_handicap_val": 0.75,
-          "initial_home_water": 0.91,
-          "initial_away_water": 0.87,
-          "latest_home_water": 0.85,
-          "latest_away_water": 0.93
+          "initial_home_water": 0.93,
+          "initial_away_water": 0.85,
+          "latest_home_water": 0.97,
+          "latest_away_water": 0.81
         }
       },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1430463": {
+      "match_name": "埃登斯 vs 休达",
+      "home": "埃登斯",
+      "away": "休达",
+      "league": "西乙",
+      "match_time": "01-04 03:50",
+      "jingcai_id": "",
+      "beidan_id": "北单118",
+      "fixture_id": "1430463",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            1.67,
+            3.5,
+            5.5
+          ],
+          "initial_odds": [
+            1.75,
+            3.4,
+            4.5
+          ],
+          "kelly": [
+            0.92,
+            0.88,
+            1.08
+          ],
+          "payout": 0.9378
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            1.65,
+            3.6,
+            4.6
+          ],
+          "initial_odds": [
+            1.67,
+            3.6,
+            4.5
+          ],
+          "kelly": [
+            0.91,
+            0.9,
+            0.9
+          ],
+          "payout": 0.9081
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            1.65,
+            3.5,
+            4.4
+          ],
+          "initial_odds": [
+            1.7,
+            3.4,
+            4.33
+          ],
+          "kelly": [
+            0.91,
+            0.88,
+            0.86
+          ],
+          "payout": 0.8936
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            1.67,
+            3.6,
+            4.6
+          ],
+          "initial_odds": [
+            1.75,
+            3.4,
+            4.33
+          ],
+          "kelly": [
+            0.92,
+            0.9,
+            0.9
+          ],
+          "payout": 0.9141
+        }
+      },
+      "asian_handicap": {},
       "is_realtime": true,
       "data_quality": "realtime"
     },
@@ -8928,6 +8952,206 @@
             0.89
           ],
           "payout": 0.8893
+        }
+      },
+      "asian_handicap": {},
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1426121": {
+      "match_name": "北安普顿 vs 布里斯托流浪",
+      "home": "北安普顿",
+      "away": "布里斯托流浪",
+      "league": "英乙",
+      "match_time": "01-02 22:50",
+      "jingcai_id": "",
+      "beidan_id": "北单054",
+      "fixture_id": "1426121",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            2.63,
+            3.2,
+            2.63
+          ],
+          "initial_odds": [
+            2.5,
+            3.2,
+            2.63
+          ],
+          "kelly": [
+            0.94,
+            0.96,
+            0.9
+          ],
+          "payout": 0.932
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            2.55,
+            3.1,
+            2.7
+          ],
+          "initial_odds": [
+            2.55,
+            3.13,
+            2.63
+          ],
+          "kelly": [
+            0.92,
+            0.93,
+            0.92
+          ],
+          "payout": 0.9216
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            2.62,
+            3.2,
+            2.7
+          ],
+          "initial_odds": [
+            2.6,
+            3.25,
+            2.7
+          ],
+          "kelly": [
+            0.94,
+            0.96,
+            0.92
+          ],
+          "payout": 0.9394
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            2.63,
+            3.0,
+            2.7
+          ],
+          "initial_odds": [
+            2.6,
+            3.1,
+            2.63
+          ],
+          "kelly": [
+            0.94,
+            0.9,
+            0.92
+          ],
+          "payout": 0.9226
+        },
+        "macau": {
+          "initial_handicap_str": "平手",
+          "latest_handicap_str": "平手",
+          "initial_handicap_val": 0.0,
+          "latest_handicap_val": 0.0,
+          "handicap_path": []
+        }
+      },
+      "asian_handicap": {
+        "macau": {
+          "initial_handicap_str": "平手",
+          "latest_handicap_str": "平手",
+          "initial_handicap_val": 0.0,
+          "latest_handicap_val": 0.0,
+          "initial_home_water": 0.89,
+          "initial_away_water": 0.89,
+          "latest_home_water": 0.85,
+          "latest_away_water": 0.93
+        }
+      },
+      "is_realtime": true,
+      "data_quality": "realtime"
+    },
+    "1438307": {
+      "match_name": "波尔图B队 vs 托伦斯",
+      "home": "波尔图B队",
+      "away": "托伦斯",
+      "league": "葡甲",
+      "match_time": "01-03 23:20",
+      "jingcai_id": "",
+      "beidan_id": "北单097",
+      "fixture_id": "1438307",
+      "companies": {
+        "bet365": {
+          "name": "bet365",
+          "latest_odds": [
+            3.5,
+            3.3,
+            1.9
+          ],
+          "initial_odds": [
+            3.1,
+            3.25,
+            2.05
+          ],
+          "kelly": [
+            0.92,
+            0.89,
+            0.89
+          ],
+          "payout": 0.8968
+        },
+        "weide": {
+          "name": "weide",
+          "latest_odds": [
+            3.6,
+            3.4,
+            1.93
+          ],
+          "initial_odds": [
+            3.9,
+            3.7,
+            1.75
+          ],
+          "kelly": [
+            0.95,
+            0.91,
+            0.9
+          ],
+          "payout": 0.9174
+        },
+        "libo": {
+          "name": "libo",
+          "latest_odds": [
+            3.3,
+            3.3,
+            1.95
+          ],
+          "initial_odds": [
+            3.7,
+            3.5,
+            1.75
+          ],
+          "kelly": [
+            0.87,
+            0.89,
+            0.91
+          ],
+          "payout": 0.8938
+        },
+        "william_hill": {
+          "name": "william_hill",
+          "latest_odds": [
+            3.4,
+            3.25,
+            1.95
+          ],
+          "initial_odds": [
+            3.8,
+            3.5,
+            1.75
+          ],
+          "kelly": [
+            0.9,
+            0.87,
+            0.91
+          ],
+          "payout": 0.8972
         }
       },
       "asian_handicap": {},
@@ -11150,6 +11374,6 @@
     }
   },
   "is_realtime": true,
-  "scraped_at": "2027-01-02 20:03:56",
+  "scraped_at": "2027-01-02 20:33:46",
   "data_quality": "realtime"
 }
